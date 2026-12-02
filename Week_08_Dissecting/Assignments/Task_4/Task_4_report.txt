@@ -1,0 +1,3 @@
+Codex doesnt have a dropdown for switching between custom profiles, but it supports profiles in the config.toml file.
+I opened config.toml through Codex settings and created a new profile called code_review. I set the reasoning effort to high, approval policy to on-request, and sandbox mode to read-only.
+This profile is meant for reviewing code without changing files. I saved the configuration and took a screenshot.

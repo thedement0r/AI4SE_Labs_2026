@@ -1,0 +1,4 @@
+Codex supports AGENTS.md files as persistent repository instructions. 
+They can be generated using the /init command in Codex CLI or by asking Codex directly. 
+I asked Codex to analyze my repository and generate an AGENTS.md file using a natural-language prompt. Codex inspected the project structure, dependencies, execution commands, and tests. 
+Reviewed the generated file and preserved the existing instructions from previous tasks.

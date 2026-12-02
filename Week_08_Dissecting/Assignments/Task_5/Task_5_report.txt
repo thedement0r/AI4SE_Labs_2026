@@ -1,0 +1,3 @@
+Codex supports custom skills stored in the .agents/skills folder.
+Created a new skill called explain-code in the repository.
+Skill is stored in .agents/skills/explain-code/SKILL.md.

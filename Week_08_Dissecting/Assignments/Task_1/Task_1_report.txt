@@ -1,0 +1,4 @@
+I use OpenAI Codex as a coding assistant integrated into Visual Studio Code.
+Codex doesnt expose its built-in system prompt for direct editing.
+Instead, supports persistent instructions through AGENTS.md files, which guide the assistants behavior within a project. 
+So added a custom instruction requiring Codex to suggest relevant tests after modifying code.

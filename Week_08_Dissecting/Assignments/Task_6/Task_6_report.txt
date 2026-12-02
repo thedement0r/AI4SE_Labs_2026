@@ -1,0 +1,47 @@
+History:
+
+ME:
+I want to test real subagent delegation for my university assignment.
+
+Please spawn two subagents:
+
+1. Agent 1: Inspect the main folders of this repository and provide a short summary.
+2. Agent 2: Read the root AGENTS.md file and summarize its main instructions.
+
+Constraints:
+
+- Maximum 2 subagents.
+- Read-only tasks.
+- Do not modify any files.
+- Do not install dependencies or run tests.
+- Keep each agent's response under 150 words.
+
+Wait for both subagents to finish and collect their results.
+
+
+
+Show which tasks were delegated and provide the results from each subagent.
+
+
+
+If spawning subagents is unavailable, explain the limitation instead of simulating their responses.
+
+CODEX:
+Spawned **two real subagents** and waited for both to finish.
+
+**Agent 1 — Inspect main repository folders**
+
+- `Week_03_Prompting`: prompting experiments and SQL evaluation.
+- `Week_04_Requirements`: Python requirements-refinement workflow.
+- `Week_05_Designing`: architecture exercises, ADRs, and design skill.
+- `Week_06_Implementation`: chunking, embeddings, retrieval, RAG agent, and test modules.
+- `Week_08_Dissecting`: coding-assistant exercises, reports, instructions, and code-review skill.
+- `Assessments`: lecturer/model assessments.
+- `.agents`: the `explain-code` skill.
+- `AI4SE_Playground`: currently empty.
+
+**Agent 2 — Read root `AGENTS.md`**
+
+Reported that `AI4SE_Labs_2026/AGENTS.md` **does not currently exist**, so its instructions could not be summarized. The agent did not substitute a nested file.
+
+Both tasks remained read-only. No files were changed, dependencies installed, or tests run.

@@ -1,0 +1,33 @@
+Created a local MCP server in Python with one tool called count_python_files.
+The tool counts Python files in a selected directory. I connected the server to Codex using config.toml.
+
+At first, the tool was unavailable because of configuration and dependency issues. After fixing them, I successfully called the tool through Codex. It counted 1,579 Python files in the Week_08_Dissecting directory.
+
+Conversation:
+ME: 
+Check which MCP tools are available in this session.
+
+If python_counter.count_python_files is available, call it to count Python files in Week_08_Dissecting.
+
+Do not use terminal commands or estimate the result.
+
+If the tool is unavailable, explain whether the server failed to connect or the tool was not registered.
+
+Codex: 
+`python_counter.count_python_files` is registered and responds, so the server connected successfully.
+
+I called it for `Week_08_Dissecting`, but it returned **[WinError 2]: path not found**. No count was produced. No terminal commands or estimates were used.
+
+ME:
+
+Use the python_counter.count_python_files MCP tool to count Python files in this directory:
+
+C:/Users/Dima/Desktop/mAIN/ZS/SE4AI/du8/AI4SE_Labs_2026/Week_08_Dissecting
+
+Pass this exact absolute path as the directory argument.
+
+Do not use terminal commands or estimate the result. Show the count returned by the MCP tool.
+
+Codex: 
+
+The MCP tool returned **1,579 Python files**.

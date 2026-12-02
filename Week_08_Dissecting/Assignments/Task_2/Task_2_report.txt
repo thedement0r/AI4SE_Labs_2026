@@ -1,0 +1,4 @@
+Setup from task 1 is still VSC + Codex.
+Codex supports built-in slash commands, but the older custom slash-command feature has been removed from recent versions. 
+But Codex supports reusable Agent Skills defined in SKILL.md files. 
+I created a custom code-review skill that can be invoked when needed to review source code without modifying files.

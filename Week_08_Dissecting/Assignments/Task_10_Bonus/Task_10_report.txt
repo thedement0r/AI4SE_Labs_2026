@@ -1,0 +1,7 @@
+In everyday life, I mostly use LLMs through web-based chat interfaces. 
+At work, I use local models with different libraries, configure them, and adapt them to specific tasks using py scripts as tools. When writing code, I use either a coding assistant or a web based chat interface.
+I also use multiple LLMs and sometimes pass the output of one model as input to another. Its because of costs and usage limits, but I have also noticed that some models perform certain tasks better than others.
+Typical workflow with multiple models starts with brainstorming and defining the specifications using one model. Then I use another model for implementation. I use both models to test and review the result. 
+If the tests reveal an error, I send the results back to the model that implemented the solution, since it already has the relevant context, and repeat the process until the result is satisfactory.
+
+Based on that answer I ask to generate image, its not so good cause I am not using nano-banana for generation :) but still its quite ok i guess.

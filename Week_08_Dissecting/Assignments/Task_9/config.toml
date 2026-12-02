@@ -1,0 +1,19 @@
+model = "gpt-6.1-sol"
+model_reasoning_effort = "high"
+[profiles.code_review]
+model_reasoning_effort = "high"
+approval_policy = "on-request"
+sandbox_mode = "read-only"
+
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 2
+default_subagent_reasoning_effort = "low"
+
+[mcp_servers.python_counter]
+command = "C:/Users/Dima/Desktop/mAIN/ZS/SE4AI/du8/AI4SE_Labs_2026/Week_08_Dissecting/Assignments/Task_7/.venv/Scripts/python.exe"
+args = ["C:/Users/Dima/Desktop/mAIN/ZS/SE4AI/du8/AI4SE_Labs_2026/Week_08_Dissecting/Assignments/Task_7/server.py"]
+startup_timeout_sec = 20
+
+[windows]
+sandbox = "elevated"

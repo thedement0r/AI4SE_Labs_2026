@@ -1,0 +1,37 @@
+Created a new AGENTS.md inside the Task_8 folder. The rule tells Codex to include the file name and relative path in its response whenever it creates a new file.
+To test the rule, I opened a new chat and asked Codex to create rule_test.txt without mentioning the rule again. 
+Codex created the file and included its path in the response.
+The rule file and conversation are included in my submission.
+
+Conversation:
+
+ME: 
+Create a new AGENTS.md file inside Week_08_Dissecting/Assignments/Task_8/.
+
+This file should contain one simple rule:
+
+Whenever you create a new file inside Task_8, you must include the exact file name and relative path in your final response.
+
+Keep the rule short and clear.
+
+Do not modify the root AGENTS.md or any existing files outside Task_8.
+
+After creating the rule, stop. Do not create the test file yet.
+
+Codex:
+Created `AGENTS.md` at `AI4SE_Labs_2026/Week_08_Dissecting/Assignments/Task_8/AGENTS.md` with the requested rule. No test file was created.
+
+
+OTHER CHAT
+
+ME: 
+Create a new file named rule_test.txt inside Week_08_Dissecting/Assignments/Task_8/.
+
+Write the following text inside it:
+
+This file was created to test whether Codex follows repository rules.
+
+Do not modify any other files.
+
+Codex:
+Created `rule_test.txt` at `Week_08_Dissecting/Assignments/Task_8/rule_test.txt` with the exact requested text. No other files were modified.
