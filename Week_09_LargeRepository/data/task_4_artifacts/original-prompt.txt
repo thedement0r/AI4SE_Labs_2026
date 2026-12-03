@@ -1,0 +1,94 @@
+﻿# Task 4 — Grep-Based Repository Question Answering
+
+Could you please answer all four questions from `data/questions.csv` using the `data/dragon-rider` repository?
+
+
+
+For this experiment, explicitly formulate and execute grep-based search commands to retrieve the information needed to answer each question instead of browsing the repository.
+
+## Search methodology
+
+- Use ripgrep (`rg`), grep, or PowerShell Select-String as the primary information retrieval mechanism.
+- Use the existing hierarchical AGENTS.md files generated in Task 3.
+- Formulate targeted search queries based on each question.
+- Search AGENTS.md files to identify relevant modules, classes, methods, and resources.
+- Search the actual source code to verify the retrieved information.
+- Retrieve only relevant matching lines and surrounding context.
+- Refine search commands when additional evidence is required.
+- Do not perform general repository browsing, exhaustive directory traversal, or unrestricted full-file reading.
+- Record the actual search commands executed for each question.
+
+## Measurements
+
+Process Q1–Q4 sequentially and separately.
+
+
+
+Reuse `data/task_2_measurements.ps1` and the measurement methodology established in Tasks 2 and 3.
+
+
+
+For each question, record:
+
+- Question ID and original question.
+- Answer in English.
+- Relevant source files and evidence.
+- AGENTS.md files consulted.
+- Actual search commands executed.
+- Input tokens.
+- Output tokens.
+- Total tokens.
+- Cached input tokens.
+- Reasoning output tokens.
+- Execution time in seconds.
+- Actual inference time in seconds, if available.
+- Measurement boundaries and limitations.
+
+Use the current new Codex session ID.
+
+
+
+Obtain actual token consumption from the local Codex JSONL session logs by calculating reliable cumulative counter differences.
+
+
+
+Use the same execution-time measurement methodology as in previous tasks.
+
+
+
+If exact model-only inference time is unavailable, keep inference_time_seconds null and document the limitation. Do not fabricate measurements or present wall-clock execution time as exact inference time.
+
+## Output
+
+Append a new `task_4` section to the existing `data/task_results.json`.
+
+
+
+Set the method to `grep_based_retrieval`.
+
+
+
+Maintain the existing question record structure and add search_commands and agents_md_consulted fields.
+
+
+
+Record the model, reasoning effort, session information, original prompt, measurement methodology, and AGENTS.md coverage.
+
+## Constraints
+
+- Use the same model and reasoning effort as in previous tasks.
+- Do not read previous answers from Tasks 1–3.
+- Inspect the existing JSON structure programmatically without loading previous answer texts into the model context.
+- Do not read reference answers from `data/answers`.
+- Preserve all previous task results unchanged.
+- Preserve all existing AGENTS.md files.
+- Do not modify the original source code or questions.csv.
+- Do not create additional repository documentation.
+- Generate answers independently using the grep-based retrieval methodology.
+
+Finally, validate the JSON file and report the answers, token consumption, execution times, number of search commands executed, and any measurement limitations.
+
+
+
+Thank you.
+

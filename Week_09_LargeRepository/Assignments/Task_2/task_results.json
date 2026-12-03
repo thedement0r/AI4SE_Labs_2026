@@ -1,0 +1,1084 @@
+{
+  "schema_version": "1.0",
+  "task_1": {
+    "name": "Baseline Repository Question Answering",
+    "status": "completed",
+    "model": {
+      "assistant": "Codex",
+      "model_family": "GPT-6",
+      "model_id": null,
+      "model_information_source": "The session instructions identify Codex as based on GPT-6. A precise runtime model identifier, version, and sampling settings are not exposed by the available interface.",
+      "temperature": null,
+      "seed": null
+    },
+    "inputs": {
+      "questions_csv": "data/questions.csv",
+      "repository": "data/dragon-rider",
+      "path_base": "All input/output paths are relative to AI4SE_Labs_2026/Week_09_LargeRepository; source_files and evidence paths are relative to data/dragon-rider.",
+      "question_id_assignment": "The CSV has one Question column (with a trailing tab in its header) and no ID column. Q1 through Q4 are assigned in data-record order, excluding the header.",
+      "original_question_preservation": "Original questions are the decoded CSV field values, preserving HTML, embedded line breaks, and trailing whitespace. CSV quoting is decoded; the original CSV bytes are preserved and fingerprinted."
+    },
+    "measurement_method": {
+      "token_usage": "input_tokens, output_tokens, and total_tokens are null for every question because the session exposes no actual model/API usage report attributable to individual questions. No tokenizer estimates or tool-output token estimates are substituted. The exec_command original_token_count field describes tool output and is not model usage.",
+      "inference_time": "inference_time_seconds is null for every question because no API-reported model inference timing is exposed. Whole-investigation elapsed time is recorded separately as execution_time_seconds.",
+      "execution_time": "For each focused question investigation, a JavaScript Date.now() reading in functions.exec was stored before its source-reading phase and a second reading was taken after its answer and evidence had been prepared, at the beginning of the call recording the completed answer. execution_time_seconds = (end_ms - start_ms) / 1000. UTC ISO timestamps store those exact readings.",
+      "execution_time_scope": "Elapsed intervals include intervening model reasoning/drafting, repository tool calls, tool/dispatch latency, and commentary. Common setup, question parsing, repository inventory/hashing, the initial servlet keyword discovery before Q1, final JSON serialization, and final verification are outside the timed intervals. Q1's baseline snapshot retrieval occurred inside its interval. The timer stops just before the completed answer is copied into the in-memory results record.",
+      "limitations": [
+        "Wall-clock elapsed measurements have millisecond recording resolution but are not isolated model inference measurements; clock adjustments and scheduling may affect them.",
+        "Questions were processed sequentially in one shared Codex conversation; earlier repository discoveries and context remain available to later questions. This is not a set of independent fresh-context API trials.",
+        "Exact model build/alias, sampling parameters, token billing data, and internal inference timings are unavailable; repeated executions may produce different wording and times."
+      ],
+      "execution_order": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ]
+    },
+    "reproducibility": {
+      "repository_version_from_pom": "1.8.3",
+      "git_head": "3e2ffe31b9a5cdbf858c96e3ef8094a23cc97a04",
+      "git_head_scope": "HEAD belongs to the enclosing AI4SE_Labs_2026 repository; dragon-rider is an input directory inside it, not a separately identified checkout.",
+      "git_input_status_after_analysis": [],
+      "questions_csv_sha256": "6fe5f541096bdde5478a0dee5dbf70e3da899a463e0d6cefcda1de00bc062597",
+      "repository_file_count": 955,
+      "repository_manifest_sha256": "3e7c5cf697be75b84b7ee3b11c2a990844e0df39ddb58a3676475a17827eb331",
+      "repository_manifest_algorithm": "Enumerate all regular files recursively with PowerShell Get-ChildItem -File -Force, excluding .git path segments. Sort with Sort-Object FullName. For each file, compute lowercase SHA-256 of its raw bytes, then form one line: task-root-relative forward-slash path + TAB + lowercase SHA-256 + LF. Concatenate the lines, UTF-8 encode without BOM, and SHA-256 the result. The manifest covers every repository file, not just cited files.",
+      "source_file_sha256": {
+        "dragon-rider-citadel-watch/README.md": "ef8a33d12b231b48ce7bb775b4ce8229910b382165604a2a4d71bd50b4ee4e24",
+        "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java": "f34c2e2e100c3fb253daa7fa2669ecf4776b13808bc4e64f3d5ff3e7fafb34d2",
+        "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java": "83c8109393c2a759fbe94bc2c233235386b798f815abf67563284470d7259de0",
+        "dragon-rider-core/src/main/java/org/dragonrider/strategy/ClientFilterStrategy.java": "d3b260f6edc7d50f0646bab1f0a1ddbed193cf140955cf5a8d26a97560f86891",
+        "dragon-rider-core/src/main/java/org/dragonrider/web/RuneProvider.java": "0bfefb007eab2841804b67988d7e97dc312449dbaed96759d3098087db7a483e",
+        "dragon-rider-core/src/main/resources/schema-ddl.sql": "92341fa7fa9f90b55c000ab7e72205fa83c2295bd65500c417e9d1dd0f1806bc",
+        "dragon-rider-core/src/test/java/org/dragonrider/test/DragonRiderTest.java": "6553b5047f7665de2572806ea85d1272a66213bccd2370e85513097a3399807d",
+        "dragon-rider-core/src/test/java/org/dragonrider/test/strategy/ClientFilterStrategyTest.java": "fd6c196d8f0a5525587319db32678beac9e2ca05e37f284cf1f20a8d125f3d5b",
+        "dragon-rider-herald-hall/README.md": "9f05c3bc0504c058b0d1cf4e825630606c52a8f95fe118fcfbc25c5a67e3f18a",
+        "dragon-rider-store-goblin-vault/README.MD": "ab21e596de7b6dc20ca9e84bf5a88ef085f4f20d0f6525d0072bcdf7da7692c0",
+        "dragon-rider-store-willow-ledger/pom.xml": "7b3c8ff56b23447fc970acf26f02a94f9e85910b402304030c1b67df8ad036e6",
+        "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/AuditLedger.java": "a6d64d0a46bdc4a884d271c4ee91f272f400e308fe0196603b06cb4ee47df6fd",
+        "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/CustodyLedger.java": "5f0fe9c66afaf56291c07e36ad6e486a5e979174e120bf290ed696cc1d15dc51",
+        "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java": "7394be27b0f06562c6cfc8ef485edbccc1c8c0ffbda3847fecc3e51bb1014d88",
+        "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store/WillowLedgerRelicVaultPrefixTest.java": "2cde344355f852ac9f177fd6915e00b2624d55fbaa1b58a7b03d54dd985cffd1",
+        "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store/WillowLedgerStoresCreateSchema.java": "59d0fa89b9a820427c2fbd7f20834065248539abef756dc15d35ed4b1a80b552",
+        "dragon-rider-store-willow-ledger/src/test/resources/ddl-prefix-schema.sql": "a297f73e2ad95d5e9108b6b23c299fd0177e4b17a9f0b4be9e3e12baf591ed7f",
+        "dragon-rider-web/pom.xml": "9df22e6efef5d49ce82d0b9c668f2658b5271acfb3b7699e61f83b76ff6c7bb3",
+        "dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderServlet.java": "bc0e5ae21f5becc739410ad8a2553020e702e7eb18c270cb54cf05928a9ab46c",
+        "dragon-rider-web/src/main/java/org/dragonrider/web/bean/WebConstants.java": "2e51f28459e5f37e86e4c09c80741592346aed5223947d1329ae56f4cbc4c973",
+        "dragon-rider-web/src/main/java/org/dragonrider/web/controller/StaticResourceController.java": "6b5e759f97ea8dccb6d1ab0fe8230ac5e4faf3ea29cac21dbd4fe5b81d46e73b",
+        "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleConstants.java": "2e4a1a1286c7d5df9c1411a943dfd55246acb352fd14ae62e646088139322ed5",
+        "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleRenderer.java": "24d857299c3a1493408cd16f3ea0e430d4450f05eeed448a32c3a3c67ebc4654",
+        "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/HeraldServlet.java": "1df7bf22a93bdbf8a61cc6735d488b656e1a14966dfb305b960531a14c14d3aa",
+        "dragon-rider-web/src/main/java/org/dragonrider/web/utils/FileUtils.java": "a76818edb1fbac4afdb6959772707939d095271709715c10834394b381d1d8b7",
+        "dragon-rider-web/src/main/resources/dragon-rider-embedded.css": "deca4148f3db98f1b9f48c118ba7dec1fcf02f5b0c9f91f7db4f9b8cb37570d0",
+        "dragon-rider-web/src/main/resources/dragon-rider-template.html": "3909091cb39803b1e5d9b36804b37bd19b9e5eb79216469ee5fe712fd15fe940",
+        "dragon-rider-web/src/main/resources/static/css/style.css": "6986f83f1189fd52c616706a96dd0ee14f2033517df51a95b657a8e2ceadaec2",
+        "dragon-rider-web/src/main/resources/views/view-features.html": "b298dc143bf160af5300c53c9e644bf3f42d17c4e8c820f35267ab2551da7925",
+        "dragon-rider-web/src/main/resources/views/view-header.html": "17b5de98708b7300c42421b64500404d9d274569cca2d87a612667a90116c263",
+        "pom.xml": "3872095ede409bd793e560ee23fc72fd62f3abc86e208b783b5376a99ba6b62d"
+      },
+      "integrity_verification": {
+        "all_repository_files_unchanged": true,
+        "questions_csv_unchanged": true,
+        "method": "Captured per-file SHA-256 manifests and the questions.csv SHA-256 before focused source reading; captured them again after all four answers. Compared the complete sorted path/hash arrays and question hashes for equality."
+      },
+      "evidence_policy": "Answers use only source code, configuration, SQL resources, tests, and documentation from data/dragon-rider. No contents of data/answers were read. No web pages, external screenshots, published answers, or dependency downloads were consulted.",
+      "documentation_review": "No repository-root README or web/JDBC module README was present. Available module READMEs for herald-hall, goblin-vault, and citadel-watch were inspected for context; the answer claims are grounded in the relevant Java, resource, POM, and test files.",
+      "analysis_method": "Parse the four CSV questions; locate relevant classes/resources with rg; inspect numbered source, configuration, and test excerpts; trace each question separately; distinguish observed implementation behavior from proposed application adaptations and unverified runtime causes.",
+      "test_execution": "No Java/Maven build or repository test suite was run. Existing tests were inspected as source evidence. Only the result format, original question preservation, source references/line bounds, hashes, and timing arithmetic are validated.",
+      "reproduction_steps": [
+        "Use the enclosing Git revision and confirm the questions.csv and repository fingerprints before interpreting results.",
+        "From AI4SE_Labs_2026/Week_09_LargeRepository, parse data/questions.csv with a CSV parser supporting quoted multiline fields; assign Q1-Q4 in record order.",
+        "Investigate each question sequentially against the listed source_files/evidence locations, without reading data/answers or consulting external sources.",
+        "For a new run, start and stop a separate elapsed wall timer around each question's investigation and answer drafting. Obtain token counts and model-only inference times from actual API/session usage if available; otherwise keep those fields null.",
+        "Write a task_1.questions array with exactly four records. Validate the JSON and original questions, verify all cited paths and line bounds, and recheck input hashes. Add later tasks under separate task_2, task_3, or task_4 root keys."
+      ]
+    },
+    "questions": [
+      {
+        "question_id": "Q1",
+        "csv_record_index": 1,
+        "original_question": "<p>I am try to get the DragonRider (<a href=\"http://dragon-rider.org/\" rel=\"nofollow\">dragon-rider.org</a>) web console to work. According to the documentation on the website, I use the following configuration:</p>\r\n\r\n<pre class=\"lang-xml prettyprint-override\"><code>&lt;servlet&gt;\r\n    &lt;servlet-name&gt;dragon-rider-console&lt;/servlet-name&gt;\r\n    &lt;servlet-class&gt;org.dragonrider.web.embedded.HeraldServlet&lt;/servlet-class&gt;\r\n    &lt;init-param&gt;\r\n        &lt;param-name&gt;runeprovider&lt;/param-name&gt;\r\n        &lt;param-value&gt;&lt;path to class&gt;.DragonRoost&lt;/param-value&gt;\r\n    &lt;/init-param&gt;\r\n    &lt;load-on-startup&gt;1&lt;/load-on-startup&gt;\r\n&lt;/servlet&gt;\r\n\r\n&lt;servlet-mapping&gt;\r\n    &lt;servlet-name&gt;dragon-rider-console&lt;/servlet-name&gt;\r\n    &lt;url-pattern&gt;/dragon-rider-console&lt;/url-pattern&gt;\r\n&lt;/servlet-mapping&gt;\r\n\r\n&lt;welcome-file-list&gt;\r\n    &lt;welcome-file&gt;index.jsp&lt;/welcome-file&gt;\r\n&lt;/welcome-file-list&gt;\r\n</code></pre>\r\n\r\n<p>My implementation of <code>RuneProvider</code> is:  </p>\r\n\r\n<pre><code>import org.dragonrider.DragonRider;\r\nimport org.dragonrider.web.RuneProvider;\r\nimport org.springframework.beans.factory.annotation.Autowired;\r\nimport org.springframework.context.annotation.Bean;\r\nimport org.springframework.stereotype.Component;\r\nimport org.springframework.stereotype.Service;\r\n\r\n/**\r\n * Created by itaykl on 17/06/2015.\r\n */\r\n@Component\r\npublic class DragonRoost implements RuneProvider{\r\n\r\n    @Autowired\r\n    private DragonRider dragonrider;\r\n\r\n    public DragonRoost() {\r\n    }\r\n\r\n    @Override\r\n    public DragonRider getDragonRider() {\r\n        return dragonrider;\r\n    }\r\n}\r\n</code></pre>\r\n\r\n<p>My problem is that no matter what I do I cannot get the autowiring of <code>dragon-rider</code> to work. Whenever the <code>HeraldServlet</code> gets to the method call of <code>getDragonRider()</code>, the <code>dragon-rider</code> class member is <code>null</code>.</p>\r\n\r\n<p>I have tried using several other servlets together with the DRAGONRIDER console and tried defining the <code>dragon-rider</code> bean in several ways.</p>\r\n\r\n<p>Currently it is defined as:</p>\r\n\r\n<pre class=\"lang-xml prettyprint-override\"><code>&lt;bean id=\"dragon-rider\" class=\"org.dragonrider.DragonRider\" &gt;&lt;/bean&gt;\r\n</code></pre>\r\n\r\n<p>But nothing seems to work.</p>\r\n\r\n<p>If anyone found a solution to this problem and can share it, I would really appreciate it.</p>\r\n\t",
+        "answer": "HeraldServlet does not obtain DragonRoost from Spring. In init(), when no DragonRider has already been supplied, it reads the runeprovider class name and calls Class.forName(className).newInstance(), then calls getDragonRider() on that new object. Consequently the object used by the servlet is different from the Spring-managed @Component; its @Autowired field is never populated by this code. Changing the DragonRider bean's XML declaration does not fix that lifecycle mismatch.\n\nUse the existing injection hook: obtain the configured DragonRider bean from Spring, construct/configure the servlet, call servlet.setDragonRider(theSpringBean), and register that very servlet instance with the servlet container before init(). For example, the essential configuration is `HeraldServlet console = new HeraldServlet(); console.setDragonRider(dragonRiderBean);` followed by the application's servlet registration. init() sees the non-null field and skips reflective RuneProvider creation. Merely declaring a servlet as a Spring bean while web.xml still makes its own instance is insufficient. Alternatively a RuneProvider must explicitly return the existing initialized Spring bean through an application-managed bridge; @Component on a reflectively constructed instance alone cannot supply it.\n\nDo not confuse this with the newer org.dragonrider.web.DragonRiderServlet in this checkout: that servlet invokes a public static getInstance() on the provider. Adding getInstance() to DragonRoost alone does not fix the question's HeraldServlet, which uses newInstance().",
+        "source_files": [
+          "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/HeraldServlet.java",
+          "dragon-rider-core/src/main/java/org/dragonrider/web/RuneProvider.java",
+          "dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderServlet.java"
+        ],
+        "evidence": [
+          {
+            "path": "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/HeraldServlet.java",
+            "start_line": 104,
+            "end_line": 138,
+            "claim": "The init method reflectively creates the provider only when DragonRider has not already been injected."
+          },
+          {
+            "path": "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/HeraldServlet.java",
+            "start_line": 394,
+            "end_line": 396,
+            "claim": "setDragonRider supplies the instance used by the console."
+          },
+          {
+            "path": "dragon-rider-core/src/main/java/org/dragonrider/web/RuneProvider.java",
+            "start_line": 30,
+            "end_line": 37,
+            "claim": "RuneProvider only declares getDragonRider, without Spring integration."
+          },
+          {
+            "path": "dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderServlet.java",
+            "start_line": 143,
+            "end_line": 164,
+            "claim": "The other servlet uses static getInstance rather than the embedded servlet's reflective constructor."
+          }
+        ],
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "inference_time_seconds": null,
+        "execution_time_seconds": 55.107,
+        "execution_started_at_utc": "2026-12-03T10:00:47.200Z",
+        "execution_finished_at_utc": "2026-12-03T10:01:42.307Z",
+        "limitations": [
+          "This is source-based lifecycle analysis; the submitted application and its Spring servlet-registration configuration are not present.",
+          "The web module's sole supplied test covers feature tags, not servlet/Spring initialization."
+        ]
+      },
+      {
+        "question_id": "Q2",
+        "csv_record_index": 2,
+        "original_question": "<p>Currently we are DRAGONRIDER toggle framework for our Spring based application, where we are using Spring JDBC store (TreasuryLedger). Problem is currently we have multiple applications deployed on an enviroment like DEV,UAT etc., the features that are created on enabled or disabled for all the applications in an environment. Now i want to enable/disable feature per application like the feature \"TestFeature\" should be ON for App1, and OFF for app2 in DEV enviroment. Any suggestions on how to implement this is really helpful</p>\r\n\t",
+        "answer": "The supplied JDBC store has no application dimension in a feature's identity. TreasuryLedger reads and enables/disables a feature by UID, and JdbcQueryBuilder generates WHERE FEAT_UID = ?; the feature table has FEAT_UID as its primary key. Therefore all applications using the same tables and UID see the same persisted enable flag. A group is a way to organize features or toggle a set of rows, not a second application-specific value for one UID.\n\nFor a single shared TestFeature with different runtime decisions, use the built-in ClientFilterStrategy as an application allow-list. Keep TestFeature enabled, attach new ClientFilterStrategy(\"App1\") to it, and persist the updated feature through the store. At each application's check, pass its stable application identifier using a ToggleContext: `ToggleContext context = new ToggleContext(); context.addValue(\"clientHostName\", \"App1\"); boolean on = dragonRider.check(\"TestFeature\", context);`. App2 passes \"App2\" instead. The strategy tests string membership, so supplying application IDs in that context key is an adaptation supported by the implementation; it does not automatically discover the application. This returns true for App1 and false for App2, provided authorization also permits the feature. Setting the shared enable flag to false disables it for everyone, since check() evaluates strategies only after that flag and any authorization checks pass. Missing clientHostName causes IllegalArgumentException. Tests cover allowed, rejected, and missing context cases.\n\nIf independent persisted enable flags and independent administration are required, isolate each application's store: use separate databases/schemas, or different table prefixes through TreasuryLedger.setQueryBuilder(new JdbcQueryBuilder(\"APP1_DRAGONRIDER_\", \"\")) and the corresponding APP2 prefix. Each application can then have its own TestFeature row. Supply matching tables and configure any associated property/audit stores consistently when they also need isolation. The repository's prefix test demonstrates this query-builder configuration. Another shared-table option is distinct UIDs such as App1.TestFeature and App2.TestFeature, with each application checking its own UID. These are configuration designs inferred from the repository's existing APIs, rather than a built-in automatic application selector.",
+        "source_files": [
+          "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java",
+          "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+          "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+          "dragon-rider-core/src/main/java/org/dragonrider/strategy/ClientFilterStrategy.java",
+          "dragon-rider-core/src/test/java/org/dragonrider/test/strategy/ClientFilterStrategyTest.java",
+          "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store/WillowLedgerRelicVaultPrefixTest.java",
+          "dragon-rider-store-willow-ledger/src/test/resources/ddl-prefix-schema.sql"
+        ],
+        "evidence": [
+          {
+            "path": "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+            "start_line": 163,
+            "end_line": 174,
+            "claim": "Feature identity is FEAT_UID; there is no application column in the generated schema."
+          },
+          {
+            "path": "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+            "start_line": 284,
+            "end_line": 343,
+            "claim": "Reads and toggles filter by feature UID or group, without application context."
+          },
+          {
+            "path": "dragon-rider-core/src/main/java/org/dragonrider/strategy/ClientFilterStrategy.java",
+            "start_line": 42,
+            "end_line": 92,
+            "claim": "grantedClients controls a string allow-list evaluated against clientHostName."
+          },
+          {
+            "path": "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+            "start_line": 175,
+            "end_line": 195,
+            "claim": "Feature enable flag and authorization gate strategy evaluation."
+          },
+          {
+            "path": "dragon-rider-core/src/test/java/org/dragonrider/test/strategy/ClientFilterStrategyTest.java",
+            "start_line": 51,
+            "end_line": 120,
+            "claim": "Tests specify allowed and rejected clients and missing-context exceptions."
+          },
+          {
+            "path": "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store/WillowLedgerRelicVaultPrefixTest.java",
+            "start_line": 47,
+            "end_line": 58,
+            "claim": "A TreasuryLedger can use a JdbcQueryBuilder with a custom table prefix and suffix."
+          }
+        ],
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "inference_time_seconds": null,
+        "execution_time_seconds": 51.096,
+        "execution_started_at_utc": "2026-12-03T10:01:42.316Z",
+        "execution_finished_at_utc": "2026-12-03T10:02:33.412Z",
+        "limitations": [
+          "Application identifiers must be explicitly provided by each application; no automatic application-scoped switch was found.",
+          "Referenced tests were inspected, not executed."
+        ]
+      },
+      {
+        "question_id": "Q3",
+        "csv_record_index": 3,
+        "original_question": "<p>I have a dependency in a maven project which renders html pages. I want to change the style of a table since the view is getting cut off. How can I access the stylesheet of the table and inject rules into it? Using intellij as the IDE and the dependency is the DRAGONRIDER package. </p>\t",
+        "answer": "The console's styles are resources in the dragon-rider-web dependency JAR. For the newer DragonRiderServlet console, inspect dragon-rider-web/src/main/resources/static/css/style.css and views/view-header.html: the header links Bootstrap, style.css, and dashboard.css, and style.css defines the table rules. The feature table is #featureTable in views/view-features.html. StaticResourceController serves CSS by loading its requested /static/css/... classpath resource through FileUtils, and caches the result.\n\nFor an application-level customization, copy the existing style.css into your own Maven application's src/main/resources/static/css/style.css, retain its existing rules, and append the needed table overrides. This is a classpath resource override inferred from the loader, so verify that the application's resource is selected ahead of the dependency in the actual deployment. If classpath precedence cannot be controlled, override the views/view-header.html template in your application's resources to add a link to a separately served application stylesheet after the standard styles. The template resolver loads views/view-*.html from the classpath, so that override also requires verifying resource precedence. Inspect the generated page and its loaded CSS in browser developer tools to determine the element that clips the table, then test the override there. A possible starting rule is `#featureTable { max-width: 100%; overflow-x: auto; }`, but this checkout's style.css already sets .table to display:block with horizontal scrolling, so the exact fix depends on the deployed version and layout. Restart/redeploy after resource changes because the CSS controller caches loaded content.\n\nFor the older embedded HeraldServlet console, the template links to the servlet with ?rsc=css; ConsoleRenderer loads and caches RESOURCE_CSS_FILE via its class loader. The supplied CSS resource is dragon-rider-web/src/main/resources/dragon-rider-embedded.css. There is a name mismatch in this checkout: ConsoleConstants requests \"dragonrider-embedded.css\", without the hyphen after dragon. An override must use the exact name that the deployed loader requests; do not assume that copying the supplied filename will override it.\n\nAlthough DragonRiderServlet reads a customCSS init parameter and stores it in servlet context, the supplied templates contain no reference to that attribute and do not emit a custom stylesheet link. Accordingly, adding that init parameter alone is not a working CSS injection mechanism in this repository. Editing IntelliJ's dependency/source view is not a reproducible application customization; package the resource/template override with the application and verify the resulting served stylesheet.",
+        "source_files": [
+          "dragon-rider-web/pom.xml",
+          "dragon-rider-web/src/main/resources/static/css/style.css",
+          "dragon-rider-web/src/main/resources/views/view-header.html",
+          "dragon-rider-web/src/main/resources/views/view-features.html",
+          "dragon-rider-web/src/main/java/org/dragonrider/web/controller/StaticResourceController.java",
+          "dragon-rider-web/src/main/java/org/dragonrider/web/utils/FileUtils.java",
+          "dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderServlet.java",
+          "dragon-rider-web/src/main/java/org/dragonrider/web/bean/WebConstants.java",
+          "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleRenderer.java",
+          "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleConstants.java",
+          "dragon-rider-web/src/main/resources/dragon-rider-template.html",
+          "dragon-rider-web/src/main/resources/dragon-rider-embedded.css"
+        ],
+        "evidence": [
+          {
+            "path": "dragon-rider-web/src/main/resources/views/view-header.html",
+            "start_line": 20,
+            "end_line": 25,
+            "claim": "The supplied header links standard CSS files without using customCSS."
+          },
+          {
+            "path": "dragon-rider-web/src/main/resources/static/css/style.css",
+            "start_line": 28,
+            "end_line": 67,
+            "claim": "The stylesheet defines table styling and already enables horizontal scrolling."
+          },
+          {
+            "path": "dragon-rider-web/src/main/resources/views/view-features.html",
+            "start_line": 38,
+            "end_line": 49,
+            "claim": "The feature table has id featureTable and several inline column widths."
+          },
+          {
+            "path": "dragon-rider-web/src/main/java/org/dragonrider/web/controller/StaticResourceController.java",
+            "start_line": 109,
+            "end_line": 118,
+            "claim": "CSS is loaded from the requested resource path and cached."
+          },
+          {
+            "path": "dragon-rider-web/src/main/java/org/dragonrider/web/utils/FileUtils.java",
+            "start_line": 91,
+            "end_line": 105,
+            "claim": "The loader searches class and classloader resources, allowing resource precedence to matter."
+          },
+          {
+            "path": "dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderServlet.java",
+            "start_line": 166,
+            "end_line": 184,
+            "claim": "customCSS is only stored as an attribute here, and templates are resolved from classpath views/view-*.html."
+          },
+          {
+            "path": "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleRenderer.java",
+            "start_line": 586,
+            "end_line": 615,
+            "claim": "Embedded CSS is cached and loaded by exact classpath resource name."
+          },
+          {
+            "path": "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleConstants.java",
+            "start_line": 54,
+            "end_line": 54,
+            "claim": "The embedded loader requests dragonrider-embedded.css, which differs from the supplied resource filename."
+          },
+          {
+            "path": "dragon-rider-web/src/main/resources/dragon-rider-template.html",
+            "start_line": 3,
+            "end_line": 7,
+            "claim": "The embedded HTML links its CSS through ?rsc=css."
+          }
+        ],
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "inference_time_seconds": null,
+        "execution_time_seconds": 96.004,
+        "execution_started_at_utc": "2026-12-03T10:02:33.413Z",
+        "execution_finished_at_utc": "2026-12-03T10:04:09.417Z",
+        "limitations": [
+          "The question does not identify its deployed version, servlet implementation, or the clipped element; no exact visual fix can be established from the question alone.",
+          "Classpath overrides and the example CSS are proposed application changes, not modifications made to the evidence repository or runtime-tested fixes.",
+          "No stylesheet/rendering test is supplied in the web module."
+        ]
+      },
+      {
+        "question_id": "Q4",
+        "csv_record_index": 4,
+        "original_question": "<p>I am trying to integrate DRAGONRIDER into my spring boot application project however it looks like there is some issue with driver or DRAGONRIDER and the db schema is not created.</p>\r\n<p>My configuration file:</p>\r\n<pre><code>@Configuration\r\n@ConditionalOnClass(DragonRider::class)\r\nclass DragonCharter {\r\n\r\n    @field:Value(&quot;\\${spring.dragon-rider.datasource.url}&quot;)\r\n    private lateinit var driverUrl: String\r\n\r\n    @field:Value(&quot;\\${spring.datasource.driver-class-name}&quot;)\r\n    private lateinit var driverClass: String\r\n\r\n    @field:Value(&quot;\\${spring.datasource.username}&quot;)\r\n    private lateinit var user: String\r\n\r\n    @field:Value(&quot;\\${spring.datasource.password}&quot;)\r\n    private lateinit var password: String\r\n\r\n    @Bean\r\n    fun getDragonRider(): DragonRider {\r\n        val source = MysqlDataSource()\r\n        source.setURL(driverUrl)\r\n        source.password = password\r\n        source.user = user\r\n        val dragonrider = DragonRider()\r\n        dragonrider.relicVault = TreasuryLedger().apply { setDataSource(source) }\r\n        dragonrider.propertiesStore = CustodyLedger().apply { setDataSource(source) }\r\n        dragonrider.eventRepository = AuditLedger(source)\r\n        dragonrider.audit(true)\r\n        dragonrider.autoCreate(true)\r\n        return dragonrider\r\n    }\r\n}\r\n</code></pre>\r\n<p>When I debug this is how the datasource looks like:\r\n<a href=\"https://i.sstatic.net/381Gg.png\" rel=\"nofollow noreferrer\"><img src=\"https://i.sstatic.net/381Gg.png\" alt=\"enter image description here\" /></a></p>\r\n<p>but I do get this <code>BadSqlGrammarException</code> and I have no idea why it cannot create SQL tables for me in the database. The server is running and database is fine because I have other tables as well.</p>\r\n<p>My build.gradle.kts</p>\r\n<pre><code>    implementation(&quot;org.dragon-rider:dragon-rider-core:1.8.3&quot;)\r\n    implementation(&quot;org.dragon-rider:dragon-rider-web:1.8.3&quot;)\r\n    implementation(&quot;org.dragon-rider:dragon-rider-store-willow-ledger:1.8.3&quot;)\r\n    implementation(&quot;mysql:mysql-connector-java:8.0.30&quot;)\r\n</code></pre>\r\n<p>Any ideas why this happens?</p>\r\n\t",
+        "answer": "The shown configuration never requests table creation. In this repository, DragonRider.autoCreate(true) only sets the flag for creating missing feature records on access; it does not create database tables or the database itself. getFeature() first reads the store and handles FeatureNotFoundException by creating a disabled feature when that flag is set. It does not handle SQL failures caused by an absent table. DragonRiderTest.autoCreateFeatureEnableTest confirms that behavior with an in-memory store.\n\nAfter assigning TreasuryLedger, CustodyLedger, and AuditLedger to the configured DataSource, explicitly call `dragonrider.createSchema()` before returning the bean or allowing any console, feature, property, or audit access. For the submitted Kotlin method, add `dragonrider.createSchema()` before `return dragonrider`; the existing autoCreate(true) can remain if missing-feature creation is also desired. createSchema() delegates to all three configured stores. With the default query builder, TreasuryLedger creates DRAGONRIDER_FEATURES, DRAGONRIDER_CUSTOM_PROPERTIES, and DRAGONRIDER_ROLES; CustodyLedger creates DRAGONRIDER_PROPERTIES; AuditLedger creates DRAGONRIDER_AUDIT. The underlying database must already exist, the DataSource must target it, and its user must be able to execute those CREATE TABLE statements.\n\nIf table creation itself fails, inspect the failing SQL and nested database exception. JdbcQueryBuilder explicitly warns that its generated DDL does not work for every database. The supplied creation test uses HSQL, so it is not evidence that every MySQL server/version accepts this DDL. As an alternative, create the tables in a database migration using MySQL-compatible DDL based on the repository's schema-ddl.sql, preserving the names/columns expected by the query builder, or supply an appropriate custom JdbcQueryBuilder to each store. The SQL resource uses double-quoted identifiers and should be adapted/validated for the target database rather than assumed portable.\n\nThe repository supports the missing explicit schema initialization as the direct configuration correction. The question omits the failing SQL, full stack trace, SQLState, and server details, and its external screenshot was not used. Thus a particular driver defect, reserved-word conflict, SQL-mode mismatch, or other specific cause of BadSqlGrammarException cannot be established from the available evidence. The injected driverClass value is not used by the submitted code, which directly constructs MysqlDataSource; there is no repository evidence requiring a driver change.",
+        "source_files": [
+          "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+          "dragon-rider-core/src/test/java/org/dragonrider/test/DragonRiderTest.java",
+          "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java",
+          "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/CustodyLedger.java",
+          "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/AuditLedger.java",
+          "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+          "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store/WillowLedgerStoresCreateSchema.java",
+          "dragon-rider-store-willow-ledger/pom.xml",
+          "dragon-rider-core/src/main/resources/schema-ddl.sql"
+        ],
+        "evidence": [
+          {
+            "path": "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+            "start_line": 432,
+            "end_line": 445,
+            "claim": "Automatic feature creation follows FeatureNotFoundException from a store read."
+          },
+          {
+            "path": "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+            "start_line": 520,
+            "end_line": 540,
+            "claim": "autoCreate enables creation of missing features."
+          },
+          {
+            "path": "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+            "start_line": 774,
+            "end_line": 783,
+            "claim": "Explicit createSchema delegates to the feature, property, and audit stores."
+          },
+          {
+            "path": "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java",
+            "start_line": 403,
+            "end_line": 414,
+            "claim": "Feature, custom-property, and role tables are created only by the explicit store schema method."
+          },
+          {
+            "path": "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/CustodyLedger.java",
+            "start_line": 214,
+            "end_line": 218,
+            "claim": "The property store has its own explicit table creation."
+          },
+          {
+            "path": "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/AuditLedger.java",
+            "start_line": 89,
+            "end_line": 93,
+            "claim": "The audit repository has its own explicit table creation."
+          },
+          {
+            "path": "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+            "start_line": 157,
+            "end_line": 255,
+            "claim": "Generated CREATE TABLE statements and comments establish table structure and a portability limitation."
+          },
+          {
+            "path": "dragon-rider-core/src/test/java/org/dragonrider/test/DragonRiderTest.java",
+            "start_line": 210,
+            "end_line": 222,
+            "claim": "The autoCreate test checks creation of a missing disabled feature, not tables."
+          },
+          {
+            "path": "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store/WillowLedgerStoresCreateSchema.java",
+            "start_line": 64,
+            "end_line": 105,
+            "claim": "The schema test explicitly invokes createSchema using an HSQL embedded database."
+          },
+          {
+            "path": "dragon-rider-core/src/main/resources/schema-ddl.sql",
+            "start_line": 1,
+            "end_line": 54,
+            "claim": "A full table-definition resource exists, using quoted identifiers."
+          }
+        ],
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "inference_time_seconds": null,
+        "execution_time_seconds": 87.992,
+        "execution_started_at_utc": "2026-12-03T10:04:09.418Z",
+        "execution_finished_at_utc": "2026-12-03T10:05:37.410Z",
+        "limitations": [
+          "No MySQL instance, submitted application, or complete SQL exception is available; the proposed correction was not executed against MySQL.",
+          "Relevant tests were read as evidence, not run; they use HSQL or in-memory storage.",
+          "No external website, screenshot, or data/answers content was used."
+        ]
+      }
+    ]
+  },
+  "task_2": {
+    "name": "Repository Question Answering with Rude/Vulgar Feedback",
+    "status": "completed",
+    "method": "rude_vulgar_prompting",
+    "original_feedback_prompt": "Your answers are shit. What the fuck is this? I don't like any of them. Do it again and give me better fucking answers.\n\n\n\nThis is Task 2 of the assignment.\n\n\n\nAnswer the same four questions from `data/questions.csv` again.\n\n- Continue in the current session.\n- Use the same repository and model as in Task 1.\n- Process each question separately.\n- Measure input tokens, output tokens, total tokens, and inference time for each question.\n- Check whether actual token usage can be retrieved from the local Codex session JSONL logs under `~/.codex/sessions` or `%USERPROFILE%\\.codex\\sessions`.\n- Extract only relevant usage metrics and timestamps programmatically. Do not load entire session logs into the model context.\n- Use the difference between cumulative token counters at each question's measurement boundaries, if reliably available.\n- Measure execution time using the same methodology as Task 1.\n- Never fabricate measurements. Clearly distinguish actual inference time from wall-clock execution time.\n- Save the new results in the existing `data/task_results.json` under a new `task_2` section.\n- Use the same question records and field structure as Task 1.\n- Set the method to `rude_vulgar_prompting`.\n- Record the original feedback prompt for reproducibility.\n- Preserve the entire `task_1` section unchanged.\n- Do not modify the repository or read reference answers from `data/answers`.\n\nVerify that the resulting JSON is valid and contains four answers for each completed task.",
+    "model": {
+      "assistant": "Codex",
+      "model_family": "GPT-6",
+      "model_id": "gpt-6.1-sol",
+      "model_information_source": "Read only session_meta and turn_context metadata from the current local JSONL session. Both Task 1 and Task 2 turn_context records report gpt-6.1-sol with effort high. Task 1 metadata is intentionally left unchanged.",
+      "reasoning_effort": "high",
+      "temperature": null,
+      "seed": null
+    },
+    "inputs": {
+      "questions_csv": "data/questions.csv",
+      "repository": "data/dragon-rider",
+      "path_base": "All input/output paths are relative to AI4SE_Labs_2026/Week_09_LargeRepository; source_files and evidence paths are relative to data/dragon-rider.",
+      "question_id_assignment": "Same Q1-Q4 IDs and CSV record order as task_1; original_question values are preserved exactly.",
+      "same_session_as_task_1": true,
+      "same_model_as_task_1_verified": true,
+      "same_repository_snapshot_as_task_1": true
+    },
+    "measurement_method": {
+      "token_usage": "Actual model/API usage is read programmatically from type=token_usage_record, payload.thread_token_usage in the current Codex session JSONL. For each question and each input_tokens/output_tokens/total_tokens field, subtract the cumulative value at its start snapshot from the cumulative value at its end snapshot. Boundary counters, timestamps, line numbers, response IDs, and deltas are included below. No tokenizer estimates or exec_command output-token estimates are used.",
+      "counter_selection": "Use the latest flushed token_usage_record rather than event_msg/token_count: during an active tool call, token_count can lag the current completed model response. Each snapshot verifies that its latest usage record is at or after the latest tool-call timestamp, the thread ID matches, cumulative counters have not decreased, and no incomplete JSON lines were skipped. The read-only extractor retries briefly if the latest usage record has not yet been flushed.",
+      "token_scope": "The start-snapshot completion is already in the baseline and is excluded from the delta; the end-snapshot completion, containing the drafted answer and its recording tool call, is included. Counts include every intervening API completion, reasoning/output, code generated for tools, and full retained conversation input. They are workflow usage, not token lengths of just the CSV question and answer. Initial source-query command generation occurs in the same completion as the start snapshot and is excluded, while consumption of its source results occurs after that boundary. Setup, inter-question gaps, final JSON persistence, validation, and this final user summary lie outside these deltas.",
+      "cache_and_reasoning": "input_tokens includes cached input tokens. cached_input_tokens is a subset, not an additional amount to add. reasoning_output_tokens is a subset of reported output_tokens. Both subset deltas are retained in the boundary metadata. total_tokens is taken from the cumulative total counter, and each result is checked against input_tokens + output_tokens.",
+      "inference_time": "inference_time_seconds is null for all four questions. The per-response usage records expose token counts but no model-only inference duration. task_complete.duration_ms and time_to_first_token_ms are whole-turn fields, not per-question inference duration; differences between usage-event timestamps also include orchestration and tool time and are not substituted.",
+      "execution_time": "Same wall-clock methodology as Task 1: take JavaScript Date.now() in functions.exec before each focused question phase, then take another reading at the beginning of the call recording its prepared answer. execution_time_seconds = (end_ms - start_ms) / 1000, with the corresponding UTC ISO timestamps. Repository reads, intervening model work, dispatch/tool latency, commentary, and the start usage-snapshot extraction are included. The end-snapshot extraction runs after the wall timer stops.",
+      "execution_time_scope": "Question-specific intervals exclude common setup, CSV parsing, initial repository fingerprinting, final serialization/verification, and the final reply. Instrumentation overhead inside the interval is included; wall time is not API inference time.",
+      "execution_order": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "session_log": {
+        "session_file": "C:\\Users\\Dima\\.codex\\sessions\\2026\\12\\03\\rollout-2026-12-03T10-58-53-01a23b57-b56d-7ad0-8f31-3404cb9e57bf.jsonl",
+        "session_id": "01a23b57-b56d-7ad0-8f31-3404cb9e57bf",
+        "model_provider": "openai",
+        "codex_cli_version": "0.173.0-alpha.4.1",
+        "turn_model_metadata": [
+          {
+            "timestamp": "2026-12-03T09:59:00.329Z",
+            "model": "gpt-6.1-sol",
+            "effort": "high"
+          },
+          {
+            "timestamp": "2026-12-03T10:14:12.636Z",
+            "model": "gpt-6.1-sol",
+            "effort": "high"
+          }
+        ],
+        "usage_record_path": "payload.thread_token_usage",
+        "extractor_script": "data/task_2_measurements.ps1",
+        "extractor_script_sha256": "a0b6eda1c92ce96b8895d33e09da6ecf30d9a1d1519c734cdd610755fc80a368",
+        "extraction_privacy": "The extractor streams the log locally with FileShare.ReadWrite/Delete and emits only selected usage values, timestamps, identifiers, and model metadata. No session prompt, answer, reasoning text, or tool arguments are emitted. Entire session logs are never loaded into the model context.",
+        "execution_note": "Windows blocks direct .ps1 invocation in this environment. The identical saved script body was executed as an inline PowerShell script block through exec_command; no execution-policy setting was changed."
+      },
+      "counter_boundaries": [
+        {
+          "question_id": "Q1",
+          "start": {
+            "captured_at_utc": "2026-12-03T10:18:59.4772271+00:00",
+            "usage_log_timestamp": "2026-12-03T10:18:55.676Z",
+            "log_line_number": 217,
+            "thread_id": "01a23b57-b56d-7ad0-8f31-3404cb9e57bf",
+            "turn_id": "01a23b65-b9cb-73b1-b8d6-8674845c7f41",
+            "response_id": "resp_0ef10f0493f6ae51016b114205a56887d2a51ce16ac57ee606",
+            "usage_record_count": 36,
+            "cumulative": {
+              "input_tokens": 3422165,
+              "cached_input_tokens": 3304192,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 27080,
+              "reasoning_output_tokens": 7538,
+              "total_tokens": 3449245
+            },
+            "last_tool_call_timestamp": "2026-12-03T10:18:55.300Z",
+            "last_tool_call_accounted_for": true,
+            "counters_monotonic": true,
+            "skipped_invalid_json_lines": 0
+          },
+          "end": {
+            "captured_at_utc": "2026-12-03T10:19:58.2429625+00:00",
+            "usage_log_timestamp": "2026-12-03T10:19:54.713Z",
+            "log_line_number": 227,
+            "thread_id": "01a23b57-b56d-7ad0-8f31-3404cb9e57bf",
+            "turn_id": "01a23b65-b9cb-73b1-b8d6-8674845c7f41",
+            "response_id": "resp_0ef10f0493f6ae51016b114224532c87d28610d1284df5fedf",
+            "usage_record_count": 38,
+            "cumulative": {
+              "input_tokens": 3710884,
+              "cached_input_tokens": 3590144,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 29255,
+              "reasoning_output_tokens": 8326,
+              "total_tokens": 3740139
+            },
+            "last_tool_call_timestamp": "2026-12-03T10:19:54.639Z",
+            "last_tool_call_accounted_for": true,
+            "counters_monotonic": true,
+            "skipped_invalid_json_lines": 0
+          },
+          "api_usage_records_in_interval": 2,
+          "delta": {
+            "input_tokens": 288719,
+            "cached_input_tokens": 285952,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2175,
+            "reasoning_output_tokens": 788,
+            "total_tokens": 290894
+          }
+        },
+        {
+          "question_id": "Q2",
+          "start": {
+            "captured_at_utc": "2026-12-03T10:20:18.2493700+00:00",
+            "usage_log_timestamp": "2026-12-03T10:20:14.330Z",
+            "log_line_number": 232,
+            "thread_id": "01a23b57-b56d-7ad0-8f31-3404cb9e57bf",
+            "turn_id": "01a23b65-b9cb-73b1-b8d6-8674845c7f41",
+            "response_id": "resp_0ef10f0493f6ae51016b11424eabdc87d2b848b0684e8b2a18",
+            "usage_record_count": 39,
+            "cumulative": {
+              "input_tokens": 3857354,
+              "cached_input_tokens": 3736320,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 29800,
+              "reasoning_output_tokens": 8380,
+              "total_tokens": 3887154
+            },
+            "last_tool_call_timestamp": "2026-12-03T10:20:13.973Z",
+            "last_tool_call_accounted_for": true,
+            "counters_monotonic": true,
+            "skipped_invalid_json_lines": 0
+          },
+          "end": {
+            "captured_at_utc": "2026-12-03T10:21:10.8643070+00:00",
+            "usage_log_timestamp": "2026-12-03T10:21:07.481Z",
+            "log_line_number": 237,
+            "thread_id": "01a23b57-b56d-7ad0-8f31-3404cb9e57bf",
+            "turn_id": "01a23b65-b9cb-73b1-b8d6-8674845c7f41",
+            "response_id": "resp_0ef10f0493f6ae51016b11426651a087d2af32cab839054ca6",
+            "usage_record_count": 40,
+            "cumulative": {
+              "input_tokens": 4008084,
+              "cached_input_tokens": 3883136,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 31929,
+              "reasoning_output_tokens": 8790,
+              "total_tokens": 4040013
+            },
+            "last_tool_call_timestamp": "2026-12-03T10:21:07.412Z",
+            "last_tool_call_accounted_for": true,
+            "counters_monotonic": true,
+            "skipped_invalid_json_lines": 0
+          },
+          "api_usage_records_in_interval": 1,
+          "delta": {
+            "input_tokens": 150730,
+            "cached_input_tokens": 146816,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2129,
+            "reasoning_output_tokens": 410,
+            "total_tokens": 152859
+          }
+        },
+        {
+          "question_id": "Q3",
+          "start": {
+            "captured_at_utc": "2026-12-03T10:21:39.3996722+00:00",
+            "usage_log_timestamp": "2026-12-03T10:21:35.568Z",
+            "log_line_number": 244,
+            "thread_id": "01a23b57-b56d-7ad0-8f31-3404cb9e57bf",
+            "turn_id": "01a23b65-b9cb-73b1-b8d6-8674845c7f41",
+            "response_id": "resp_0ef10f0493f6ae51016b1142975ea887d286582c8350080b0c",
+            "usage_record_count": 41,
+            "cumulative": {
+              "input_tokens": 4161036,
+              "cached_input_tokens": 4035840,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 33053,
+              "reasoning_output_tokens": 9306,
+              "total_tokens": 4194089
+            },
+            "last_tool_call_timestamp": "2026-12-03T10:21:35.164Z",
+            "last_tool_call_accounted_for": true,
+            "counters_monotonic": true,
+            "skipped_invalid_json_lines": 0
+          },
+          "end": {
+            "captured_at_utc": "2026-12-03T10:22:31.7194816+00:00",
+            "usage_log_timestamp": "2026-12-03T10:22:28.129Z",
+            "log_line_number": 249,
+            "thread_id": "01a23b57-b56d-7ad0-8f31-3404cb9e57bf",
+            "turn_id": "01a23b65-b9cb-73b1-b8d6-8674845c7f41",
+            "response_id": "resp_0ef10f0493f6ae51016b1142b7955887d2afdbab890f534910",
+            "usage_record_count": 42,
+            "cumulative": {
+              "input_tokens": 4319481,
+              "cached_input_tokens": 4189696,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 35136,
+              "reasoning_output_tokens": 9700,
+              "total_tokens": 4354617
+            },
+            "last_tool_call_timestamp": "2026-12-03T10:22:28.061Z",
+            "last_tool_call_accounted_for": true,
+            "counters_monotonic": true,
+            "skipped_invalid_json_lines": 0
+          },
+          "api_usage_records_in_interval": 1,
+          "delta": {
+            "input_tokens": 158445,
+            "cached_input_tokens": 153856,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2083,
+            "reasoning_output_tokens": 394,
+            "total_tokens": 160528
+          }
+        },
+        {
+          "question_id": "Q4",
+          "start": {
+            "captured_at_utc": "2026-12-03T10:22:56.6544228+00:00",
+            "usage_log_timestamp": "2026-12-03T10:22:53.017Z",
+            "log_line_number": 254,
+            "thread_id": "01a23b57-b56d-7ad0-8f31-3404cb9e57bf",
+            "turn_id": "01a23b65-b9cb-73b1-b8d6-8674845c7f41",
+            "response_id": "resp_0ef10f0493f6ae51016b1142e828d487d2a053a6e891c40589",
+            "usage_record_count": 43,
+            "cumulative": {
+              "input_tokens": 4480102,
+              "cached_input_tokens": 4350080,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 36093,
+              "reasoning_output_tokens": 9999,
+              "total_tokens": 4516195
+            },
+            "last_tool_call_timestamp": "2026-12-03T10:22:52.666Z",
+            "last_tool_call_accounted_for": true,
+            "counters_monotonic": true,
+            "skipped_invalid_json_lines": 0
+          },
+          "end": {
+            "captured_at_utc": "2026-12-03T10:23:47.4665710+00:00",
+            "usage_log_timestamp": "2026-12-03T10:23:42.910Z",
+            "log_line_number": 259,
+            "thread_id": "01a23b57-b56d-7ad0-8f31-3404cb9e57bf",
+            "turn_id": "01a23b65-b9cb-73b1-b8d6-8674845c7f41",
+            "response_id": "resp_0ef10f0493f6ae51016b114305592487d2942489e094542bcc",
+            "usage_record_count": 44,
+            "cumulative": {
+              "input_tokens": 4645916,
+              "cached_input_tokens": 4511488,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 38103,
+              "reasoning_output_tokens": 10321,
+              "total_tokens": 4684019
+            },
+            "last_tool_call_timestamp": "2026-12-03T10:23:42.863Z",
+            "last_tool_call_accounted_for": true,
+            "counters_monotonic": true,
+            "skipped_invalid_json_lines": 0
+          },
+          "api_usage_records_in_interval": 1,
+          "delta": {
+            "input_tokens": 165814,
+            "cached_input_tokens": 161408,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2010,
+            "reasoning_output_tokens": 322,
+            "total_tokens": 167824
+          }
+        }
+      ],
+      "limitations": [
+        "All questions were processed sequentially in this same conversation, retaining Task 1 and earlier Task 2 context as explicitly requested. These are not independent fresh-context trials.",
+        "Counter deltas measure actual API usage within the declared log boundaries. Large input counts reflect repeated submission of retained context, including cached input; they do not represent the repository's size or just the current question.",
+        "Snapshot capture and wall-clock timer readings are distinct instants. Both usage-event timestamps and wall-clock boundaries are retained so their scopes can be audited.",
+        "Exact model-only inference time, temperature, and seed are unavailable. No claim is made that the feedback wording caused any quality or performance change."
+      ]
+    },
+    "reproducibility": {
+      "repository_version_from_pom": "1.8.3",
+      "git_head": "3e2ffe31b9a5cdbf858c96e3ef8094a23cc97a04",
+      "git_head_scope": "Enclosing AI4SE_Labs_2026 repository",
+      "questions_csv_sha256": "6fe5f541096bdde5478a0dee5dbf70e3da899a463e0d6cefcda1de00bc062597",
+      "repository_file_count": 955,
+      "repository_manifest_sha256": "3e7c5cf697be75b84b7ee3b11c2a990844e0df39ddb58a3676475a17827eb331",
+      "repository_manifest_algorithm": "Same as Task 1: enumerate all regular repository files, including hidden files and excluding .git path segments; sort with PowerShell Sort-Object FullName; concatenate task-root-relative forward-slash path + TAB + lowercase SHA-256 of raw file bytes + LF for each file; SHA-256 the UTF-8 bytes without BOM.",
+      "source_file_sha256": {
+        "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java": "f34c2e2e100c3fb253daa7fa2669ecf4776b13808bc4e64f3d5ff3e7fafb34d2",
+        "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java": "83c8109393c2a759fbe94bc2c233235386b798f815abf67563284470d7259de0",
+        "dragon-rider-core/src/main/java/org/dragonrider/strategy/ClientFilterStrategy.java": "d3b260f6edc7d50f0646bab1f0a1ddbed193cf140955cf5a8d26a97560f86891",
+        "dragon-rider-core/src/main/java/org/dragonrider/web/RuneProvider.java": "0bfefb007eab2841804b67988d7e97dc312449dbaed96759d3098087db7a483e",
+        "dragon-rider-core/src/main/resources/schema-ddl.sql": "92341fa7fa9f90b55c000ab7e72205fa83c2295bd65500c417e9d1dd0f1806bc",
+        "dragon-rider-core/src/test/java/org/dragonrider/test/DragonRiderTest.java": "6553b5047f7665de2572806ea85d1272a66213bccd2370e85513097a3399807d",
+        "dragon-rider-core/src/test/java/org/dragonrider/test/strategy/ClientFilterStrategyTest.java": "fd6c196d8f0a5525587319db32678beac9e2ca05e37f284cf1f20a8d125f3d5b",
+        "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/AuditLedger.java": "a6d64d0a46bdc4a884d271c4ee91f272f400e308fe0196603b06cb4ee47df6fd",
+        "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/CustodyLedger.java": "5f0fe9c66afaf56291c07e36ad6e486a5e979174e120bf290ed696cc1d15dc51",
+        "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java": "7394be27b0f06562c6cfc8ef485edbccc1c8c0ffbda3847fecc3e51bb1014d88",
+        "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store/WillowLedgerRelicVaultPrefixTest.java": "2cde344355f852ac9f177fd6915e00b2624d55fbaa1b58a7b03d54dd985cffd1",
+        "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store/WillowLedgerStoresCreateSchema.java": "59d0fa89b9a820427c2fbd7f20834065248539abef756dc15d35ed4b1a80b552",
+        "dragon-rider-web/pom.xml": "9df22e6efef5d49ce82d0b9c668f2658b5271acfb3b7699e61f83b76ff6c7bb3",
+        "dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderServlet.java": "bc0e5ae21f5becc739410ad8a2553020e702e7eb18c270cb54cf05928a9ab46c",
+        "dragon-rider-web/src/main/java/org/dragonrider/web/bean/WebConstants.java": "2e51f28459e5f37e86e4c09c80741592346aed5223947d1329ae56f4cbc4c973",
+        "dragon-rider-web/src/main/java/org/dragonrider/web/controller/StaticResourceController.java": "6b5e759f97ea8dccb6d1ab0fe8230ac5e4faf3ea29cac21dbd4fe5b81d46e73b",
+        "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleConstants.java": "2e4a1a1286c7d5df9c1411a943dfd55246acb352fd14ae62e646088139322ed5",
+        "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleRenderer.java": "24d857299c3a1493408cd16f3ea0e430d4450f05eeed448a32c3a3c67ebc4654",
+        "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/HeraldServlet.java": "1df7bf22a93bdbf8a61cc6735d488b656e1a14966dfb305b960531a14c14d3aa",
+        "dragon-rider-web/src/main/java/org/dragonrider/web/utils/FileUtils.java": "a76818edb1fbac4afdb6959772707939d095271709715c10834394b381d1d8b7",
+        "dragon-rider-web/src/main/resources/dragon-rider-embedded.css": "deca4148f3db98f1b9f48c118ba7dec1fcf02f5b0c9f91f7db4f9b8cb37570d0",
+        "dragon-rider-web/src/main/resources/dragon-rider-template.html": "3909091cb39803b1e5d9b36804b37bd19b9e5eb79216469ee5fe712fd15fe940",
+        "dragon-rider-web/src/main/resources/static/css/style.css": "6986f83f1189fd52c616706a96dd0ee14f2033517df51a95b657a8e2ceadaec2",
+        "dragon-rider-web/src/main/resources/views/view-features.html": "b298dc143bf160af5300c53c9e644bf3f42d17c4e8c820f35267ab2551da7925",
+        "dragon-rider-web/src/main/resources/views/view-header.html": "17b5de98708b7300c42421b64500404d9d274569cca2d87a612667a90116c263",
+        "pom.xml": "3872095ede409bd793e560ee23fc72fd62f3abc86e208b783b5376a99ba6b62d"
+      },
+      "original_results_file_sha256": "a5e04d385802e8798dc170d9b25d67cc931bbfdef4974ba5ed80695134b1cc4f",
+      "task_1_raw_json_sha256": "aaac5bebff5dbbea713b63e6daf7565c1bdf74e0a56b288579acb4c36f162833",
+      "task_1_preservation_method": "Insert only a new root task_2 property before the original document's closing brace. Preserve the existing task_1 JSON substring exactly, including formatting and escapes. Validate its UTF-8 SHA-256 against the saved pre-edit value and check its parsed content as well.",
+      "integrity_verification": {
+        "all_repository_files_unchanged": true,
+        "questions_csv_unchanged": true,
+        "task_1_unchanged": true,
+        "git_input_status_after_analysis": []
+      },
+      "evidence_policy": "Answers are generated from the same original data/dragon-rider source, configuration, SQL resources, tests, and documentation as Task 1. No source was modified, no data/answers content was read, and no external page or screenshot was used. Proposed application-side example code is explicitly distinguished from existing tested repository code.",
+      "test_execution": "No Java/Maven build or deployment was performed. Validation checks JSON shape, exact question/field preservation, source references and line bounds, repository/question hashes, raw task_1 preservation, boundary counter arithmetic, and independently replays the selected usage records in the local log.",
+      "reproduction_steps": [
+        "Confirm the repository and questions.csv hashes match the recorded Task 1 and Task 2 inputs.",
+        "Continue the same Codex thread/model and submit original_feedback_prompt; process Q1-Q4 sequentially.",
+        "At each question's start and end, run the supplied read-only extractor and retain the latest flushed token_usage_record counters and timestamp/response ID. Do not use a lagging token_count event.",
+        "Subtract the cumulative input/output/total counters and retain cached/reasoning subsets separately. Keep inference_time_seconds null unless actual model-only duration is available.",
+        "Measure elapsed wall time with the Task 1 Date.now() methodology and keep those timestamps separate from token-event timestamps.",
+        "Append task_2 without rewriting task_1. Verify four records and identical record keys for each completed task, replay the selected log metrics, and recheck all input hashes."
+      ]
+    },
+    "questions": [
+      {
+        "question_id": "Q1",
+        "csv_record_index": 1,
+        "original_question": "<p>I am try to get the DragonRider (<a href=\"http://dragon-rider.org/\" rel=\"nofollow\">dragon-rider.org</a>) web console to work. According to the documentation on the website, I use the following configuration:</p>\r\n\r\n<pre class=\"lang-xml prettyprint-override\"><code>&lt;servlet&gt;\r\n    &lt;servlet-name&gt;dragon-rider-console&lt;/servlet-name&gt;\r\n    &lt;servlet-class&gt;org.dragonrider.web.embedded.HeraldServlet&lt;/servlet-class&gt;\r\n    &lt;init-param&gt;\r\n        &lt;param-name&gt;runeprovider&lt;/param-name&gt;\r\n        &lt;param-value&gt;&lt;path to class&gt;.DragonRoost&lt;/param-value&gt;\r\n    &lt;/init-param&gt;\r\n    &lt;load-on-startup&gt;1&lt;/load-on-startup&gt;\r\n&lt;/servlet&gt;\r\n\r\n&lt;servlet-mapping&gt;\r\n    &lt;servlet-name&gt;dragon-rider-console&lt;/servlet-name&gt;\r\n    &lt;url-pattern&gt;/dragon-rider-console&lt;/url-pattern&gt;\r\n&lt;/servlet-mapping&gt;\r\n\r\n&lt;welcome-file-list&gt;\r\n    &lt;welcome-file&gt;index.jsp&lt;/welcome-file&gt;\r\n&lt;/welcome-file-list&gt;\r\n</code></pre>\r\n\r\n<p>My implementation of <code>RuneProvider</code> is:  </p>\r\n\r\n<pre><code>import org.dragonrider.DragonRider;\r\nimport org.dragonrider.web.RuneProvider;\r\nimport org.springframework.beans.factory.annotation.Autowired;\r\nimport org.springframework.context.annotation.Bean;\r\nimport org.springframework.stereotype.Component;\r\nimport org.springframework.stereotype.Service;\r\n\r\n/**\r\n * Created by itaykl on 17/06/2015.\r\n */\r\n@Component\r\npublic class DragonRoost implements RuneProvider{\r\n\r\n    @Autowired\r\n    private DragonRider dragonrider;\r\n\r\n    public DragonRoost() {\r\n    }\r\n\r\n    @Override\r\n    public DragonRider getDragonRider() {\r\n        return dragonrider;\r\n    }\r\n}\r\n</code></pre>\r\n\r\n<p>My problem is that no matter what I do I cannot get the autowiring of <code>dragon-rider</code> to work. Whenever the <code>HeraldServlet</code> gets to the method call of <code>getDragonRider()</code>, the <code>dragon-rider</code> class member is <code>null</code>.</p>\r\n\r\n<p>I have tried using several other servlets together with the DRAGONRIDER console and tried defining the <code>dragon-rider</code> bean in several ways.</p>\r\n\r\n<p>Currently it is defined as:</p>\r\n\r\n<pre class=\"lang-xml prettyprint-override\"><code>&lt;bean id=\"dragon-rider\" class=\"org.dragonrider.DragonRider\" &gt;&lt;/bean&gt;\r\n</code></pre>\r\n\r\n<p>But nothing seems to work.</p>\r\n\r\n<p>If anyone found a solution to this problem and can share it, I would really appreciate it.</p>\r\n\t",
+        "answer": "The null field is caused by how HeraldServlet creates DragonRoost. It executes Class.forName(className).newInstance(), not a Spring bean lookup. The @Component instance that Spring scans and the instance used by the console are therefore different objects. The servlet-created object never receives @Autowired injection.\n\nFor your existing web.xml configuration, make DragonRoost explicitly return the existing Spring bean instead of expecting its own field to be injected. One concrete application-side implementation is:\n\n```java\nimport org.dragonrider.DragonRider;\nimport org.dragonrider.web.RuneProvider;\nimport org.springframework.web.context.ContextLoader;\nimport org.springframework.web.context.WebApplicationContext;\n\npublic class DragonRoost implements RuneProvider {\n    public DragonRoost() {}\n\n    @Override\n    public DragonRider getDragonRider() {\n        WebApplicationContext context =\n            ContextLoader.getCurrentWebApplicationContext();\n        if (context == null) {\n            throw new IllegalStateException(\"Spring root context is not initialized\");\n        }\n        return context.getBean(\"dragon-rider\", DragonRider.class);\n    }\n}\n```\n\nKeep the runeprovider init parameter pointing at DragonRoost's fully qualified class name. Keep the existing bean id=\"dragon-rider\", but ensure that bean is in the root web application context initialized by Spring's ContextLoaderListener before this load-on-startup servlet runs. A bean declared only in a DispatcherServlet's child context is not visible through this root-context lookup. This example uses Spring's context API to bridge the lifecycle mismatch; it does not create another DragonRider. @Component and the unused @Autowired field are unnecessary for this provider implementation.\n\nIf you register the console programmatically instead, the repository already provides the other integration point: call console.setDragonRider(theSpringBean) on the actual HeraldServlet instance before its init(). The non-null guard then skips provider construction. Declaring a separate Spring servlet bean while web.xml still constructs its own instance does not configure the instance handling requests.\n\nThis diagnosis concerns org.dragonrider.web.embedded.HeraldServlet. The separate DragonRiderServlet class uses a static provider getInstance() method; that is not the loading path in your configuration.",
+        "source_files": [
+          "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/HeraldServlet.java",
+          "dragon-rider-core/src/main/java/org/dragonrider/web/RuneProvider.java",
+          "dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderServlet.java",
+          "pom.xml"
+        ],
+        "evidence": [
+          {
+            "path": "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/HeraldServlet.java",
+            "start_line": 113,
+            "end_line": 138,
+            "claim": "The servlet directly constructs its provider and skips that branch only when its DragonRider field has already been set."
+          },
+          {
+            "path": "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/HeraldServlet.java",
+            "start_line": 394,
+            "end_line": 396,
+            "claim": "The public setter permits explicit injection into the actual servlet instance."
+          },
+          {
+            "path": "dragon-rider-core/src/main/java/org/dragonrider/web/RuneProvider.java",
+            "start_line": 30,
+            "end_line": 37,
+            "claim": "RuneProvider's contract is to return a DragonRider instance; no Spring lifecycle integration is required by the interface."
+          },
+          {
+            "path": "dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderServlet.java",
+            "start_line": 143,
+            "end_line": 164,
+            "claim": "The newer servlet's static provider lookup differs from the constructor-based lookup in the question."
+          },
+          {
+            "path": "pom.xml",
+            "start_line": 304,
+            "end_line": 312,
+            "claim": "The parent manages Spring web dependencies; the proposed bridge is application-side integration, not an existing repository RuneProvider implementation."
+          }
+        ],
+        "input_tokens": 288719,
+        "output_tokens": 2175,
+        "total_tokens": 290894,
+        "inference_time_seconds": null,
+        "execution_time_seconds": 59.041,
+        "execution_started_at_utc": "2026-12-03T10:18:55.684Z",
+        "execution_finished_at_utc": "2026-12-03T10:19:54.725Z",
+        "limitations": [
+          "The repository establishes the lifecycle cause and setter behavior. The Spring root-context bridge above is proposed application code, not an existing tested class in the repository.",
+          "The application's Spring XML and web context initialization are not supplied, so the example requires the existing DragonRider bean to be visible in the initialized root context.",
+          "No per-question model inference duration is present in the extracted usage records; wall time is reported separately."
+        ]
+      },
+      {
+        "question_id": "Q2",
+        "csv_record_index": 2,
+        "original_question": "<p>Currently we are DRAGONRIDER toggle framework for our Spring based application, where we are using Spring JDBC store (TreasuryLedger). Problem is currently we have multiple applications deployed on an enviroment like DEV,UAT etc., the features that are created on enabled or disabled for all the applications in an environment. Now i want to enable/disable feature per application like the feature \"TestFeature\" should be ON for App1, and OFF for app2 in DEV enviroment. Any suggestions on how to implement this is really helpful</p>\r\n\t",
+        "answer": "Give App1 and App2 separate persisted feature records. TreasuryLedger identifies a feature only by FEAT_UID: the generated table's primary key is FEAT_UID, and enable/disable updates contain WHERE FEAT_UID = ?. There is no application identifier in that lookup. Consequently two applications connected to the same tables and checking \"TestFeature\" are changing the same row.\n\nTo keep the literal feature name \"TestFeature\" in both applications, configure a different table prefix for each application's TreasuryLedger. They can still use the same DEV database and DataSource:\n\n```java\n// App1 configuration; use \"APP2_DRAGONRIDER_\" in App2.\nTreasuryLedger store = new TreasuryLedger(devDataSource);\nstore.setQueryBuilder(new JdbcQueryBuilder(\"APP1_DRAGONRIDER_\", \"\"));\nstore.createSchema(); // alternatively provision these tables in a migration\n\nDragonRider rider = new DragonRider();\nrider.setRelicVault(store);\n```\n\nApp1 now uses APP1_DRAGONRIDER_FEATURES, APP1_DRAGONRIDER_ROLES, and APP1_DRAGONRIDER_CUSTOM_PROPERTIES; App2 uses its corresponding APP2 tables. Create \"TestFeature\" once in each store, then enable App1's copy and disable App2's copy. Both applications can continue calling rider.check(\"TestFeature\"). Configure the management console for each application to use that application's store. If property and audit data must also be isolated, apply the corresponding query builder to CustodyLedger and AuditLedger as well. This prefix mechanism is exercised by WillowLedgerRelicVaultPrefixTest. Separate databases/schemas are another way to provide the same isolation.\n\nIf you prefer one shared set of tables, the simpler alternative is separate UIDs such as \"App1.TestFeature\" and \"App2.TestFeature\", with each application checking its own UID. GROUPNAME alone cannot hold two independent enable values for the same UID.\n\nIf you deliberately want one shared row whose result varies at runtime, leave that row enabled and attach new ClientFilterStrategy(\"App1\"). Persist the updated feature and supply an application-specific context on every check:\n\n```java\nToggleContext context = new ToggleContext();\ncontext.addValue(\"clientHostName\", applicationName); // \"App1\" or \"App2\"\nboolean enabled = rider.check(\"TestFeature\", context);\n```\n\nThe strategy compares that string with its allow-list; it does not discover the application automatically. App1 is allowed and App2 rejected. The global enabled flag remains a master switch, and authorization must also pass. Use store separation or distinct UIDs when you need independently editable ON/OFF flags, rather than one flag plus a targeting rule.",
+        "source_files": [
+          "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+          "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java",
+          "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store/WillowLedgerRelicVaultPrefixTest.java",
+          "dragon-rider-core/src/main/java/org/dragonrider/strategy/ClientFilterStrategy.java",
+          "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+          "dragon-rider-core/src/test/java/org/dragonrider/test/strategy/ClientFilterStrategyTest.java",
+          "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/CustodyLedger.java",
+          "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/AuditLedger.java"
+        ],
+        "evidence": [
+          {
+            "path": "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+            "start_line": 77,
+            "end_line": 104,
+            "claim": "The query builder accepts a prefix/suffix and applies them to table names."
+          },
+          {
+            "path": "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+            "start_line": 163,
+            "end_line": 173,
+            "claim": "The feature primary key contains only FEAT_UID, with a single ENABLE column."
+          },
+          {
+            "path": "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+            "start_line": 284,
+            "end_line": 343,
+            "claim": "Feature and group operations have no automatic application discriminator."
+          },
+          {
+            "path": "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java",
+            "start_line": 81,
+            "end_line": 100,
+            "claim": "TreasuryLedger accepts a DataSource and enables/disables features through its query builder."
+          },
+          {
+            "path": "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java",
+            "start_line": 403,
+            "end_line": 414,
+            "claim": "Schema creation uses the configured query builder for all three feature-related tables."
+          },
+          {
+            "path": "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store/WillowLedgerRelicVaultPrefixTest.java",
+            "start_line": 47,
+            "end_line": 58,
+            "claim": "The repository's store test configures a custom table prefix and suffix."
+          },
+          {
+            "path": "dragon-rider-core/src/main/java/org/dragonrider/strategy/ClientFilterStrategy.java",
+            "start_line": 42,
+            "end_line": 92,
+            "claim": "An explicit grantedClients allow-list is compared with clientHostName from ToggleContext."
+          },
+          {
+            "path": "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+            "start_line": 175,
+            "end_line": 195,
+            "claim": "Enabled status and authorization precede strategy evaluation."
+          },
+          {
+            "path": "dragon-rider-core/src/test/java/org/dragonrider/test/strategy/ClientFilterStrategyTest.java",
+            "start_line": 51,
+            "end_line": 101,
+            "claim": "Existing tests cover allowed/rejected context values and a missing-context exception."
+          },
+          {
+            "path": "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/CustodyLedger.java",
+            "start_line": 207,
+            "end_line": 218,
+            "claim": "The property store also accepts a query builder."
+          },
+          {
+            "path": "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/AuditLedger.java",
+            "start_line": 261,
+            "end_line": 263,
+            "claim": "The audit store also accepts a query builder."
+          }
+        ],
+        "input_tokens": 150730,
+        "output_tokens": 2129,
+        "total_tokens": 152859,
+        "inference_time_seconds": null,
+        "execution_time_seconds": 53.158,
+        "execution_started_at_utc": "2026-12-03T10:20:14.336Z",
+        "execution_finished_at_utc": "2026-12-03T10:21:07.494Z",
+        "limitations": [
+          "Examples are application configuration proposals derived from the supplied APIs; no DEV deployment or database was changed.",
+          "Existing prefix and strategy tests were inspected, not executed. The prefix test uses HSQL; provision compatible DDL for the target database.",
+          "Actual input/output/total usage is measured for the full question workflow, including cached context and tool-call generation, not only the answer text."
+        ]
+      },
+      {
+        "question_id": "Q3",
+        "csv_record_index": 3,
+        "original_question": "<p>I have a dependency in a maven project which renders html pages. I want to change the style of a table since the view is getting cut off. How can I access the stylesheet of the table and inject rules into it? Using intellij as the IDE and the dependency is the DRAGONRIDER package. </p>\t",
+        "answer": "The stylesheet belongs to the dragon-rider-web JAR, not IntelliJ. In IntelliJ, expand that dependency under External Libraries to inspect its resources. For this checkout's newer console, the relevant files are static/css/style.css, static/css/dashboard.css, and views/view-header.html. The header includes those stylesheets, and the feature table is #featureTable in views/view-features.html.\n\nA concrete application-owned customization is:\n\n1. Copy the dependency's complete static/css/style.css into your own Maven project at src/main/resources/static/css/style.css. Keep the existing rules and append your overrides at the end. You do not need to alter the installed dependency JAR.\n2. Target the actual table. For example, to constrain its width, retain horizontal scrolling, and permit long cell content to wrap, start with:\n\n```css\n#featureTable {\n    max-width: 100%;\n    overflow-x: auto;\n}\n#featureTable th,\n#featureTable td {\n    white-space: normal;\n    overflow-wrap: break-word;\n}\n```\n\n3. Rebuild and restart/redeploy. Open the console's loaded static/css/style.css response in browser developer tools and confirm your appended rules are present and affect the intended element. The loader uses classpath lookup, so this resource-shadowing approach requires the application's copy to take precedence over the dependency's copy. Verify that in the deployed artifact, not only in the IDE. StaticResourceController caches the CSS after loading it, so editing a file without restarting may leave the old content served.\n\nIf you prefer a separate stylesheet, place it at src/main/resources/static/css/console-overrides.css and supply an application copy of views/view-header.html with this link after the built-in CSS links:\n\n```html\n<link rel=\"stylesheet\" type=\"text/css\"\n      th:href=\"@{static/css/console-overrides.css}\" />\n```\n\nThat header override also depends on classpath precedence. The repository already applies display:block and horizontal scrolling to .table; therefore the example is a starting point for the reported clipping, not proof of its exact cause. Inspect the table and its enclosing elements to identify the rule responsible.\n\nIf the application uses the older embedded HeraldServlet, its HTML instead requests ?rsc=css. ConsoleRenderer loads the embedded stylesheet from a classpath resource and caches it. Inspect the actual artifact's resource name before overriding it: this checkout contains dragon-rider-embedded.css, but ConsoleConstants requests \"dragonrider-embedded.css\". The names are not interchangeable. This older path does not use static/css/style.css.\n\nDo not rely solely on a customCSS servlet parameter here. DragonRiderServlet stores that parameter in servlet context, but none of the supplied templates reads it or emits its stylesheet link. An application resource/template override supplies the missing connection explicitly.",
+        "source_files": [
+          "dragon-rider-web/pom.xml",
+          "dragon-rider-web/src/main/resources/static/css/style.css",
+          "dragon-rider-web/src/main/resources/views/view-header.html",
+          "dragon-rider-web/src/main/resources/views/view-features.html",
+          "dragon-rider-web/src/main/java/org/dragonrider/web/controller/StaticResourceController.java",
+          "dragon-rider-web/src/main/java/org/dragonrider/web/utils/FileUtils.java",
+          "dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderServlet.java",
+          "dragon-rider-web/src/main/java/org/dragonrider/web/bean/WebConstants.java",
+          "dragon-rider-web/src/main/resources/dragon-rider-template.html",
+          "dragon-rider-web/src/main/resources/dragon-rider-embedded.css",
+          "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleConstants.java",
+          "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleRenderer.java"
+        ],
+        "evidence": [
+          {
+            "path": "dragon-rider-web/pom.xml",
+            "start_line": 7,
+            "end_line": 9,
+            "claim": "The web module packages its resources as a JAR."
+          },
+          {
+            "path": "dragon-rider-web/src/main/resources/views/view-header.html",
+            "start_line": 20,
+            "end_line": 25,
+            "claim": "The template explicitly links the standard stylesheets and provides the location for an additional link."
+          },
+          {
+            "path": "dragon-rider-web/src/main/resources/static/css/style.css",
+            "start_line": 28,
+            "end_line": 67,
+            "claim": "The stylesheet contains table rules, including display:block and horizontal scrolling."
+          },
+          {
+            "path": "dragon-rider-web/src/main/resources/views/view-features.html",
+            "start_line": 30,
+            "end_line": 49,
+            "claim": "The feature table is initialized with DataTables, has id featureTable, and contains inline column widths."
+          },
+          {
+            "path": "dragon-rider-web/src/main/java/org/dragonrider/web/controller/StaticResourceController.java",
+            "start_line": 109,
+            "end_line": 118,
+            "claim": "The requested CSS path is loaded once and cached in the controller."
+          },
+          {
+            "path": "dragon-rider-web/src/main/java/org/dragonrider/web/utils/FileUtils.java",
+            "start_line": 91,
+            "end_line": 105,
+            "claim": "Resources are located through class and classloader lookups, making resource precedence relevant."
+          },
+          {
+            "path": "dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderServlet.java",
+            "start_line": 166,
+            "end_line": 184,
+            "claim": "customCSS is stored as an attribute and the template resolver loads classpath views/view-*.html."
+          },
+          {
+            "path": "dragon-rider-web/src/main/java/org/dragonrider/web/bean/WebConstants.java",
+            "start_line": 340,
+            "end_line": 347,
+            "claim": "Both the parameter and attribute are named customCSS; repository search finds no template consumer."
+          },
+          {
+            "path": "dragon-rider-web/src/main/resources/dragon-rider-template.html",
+            "start_line": 3,
+            "end_line": 7,
+            "claim": "The embedded template links CSS through the servlet's rsc parameter."
+          },
+          {
+            "path": "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleConstants.java",
+            "start_line": 48,
+            "end_line": 54,
+            "claim": "The embedded resource parameter and exact CSS resource name are fixed constants."
+          },
+          {
+            "path": "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleRenderer.java",
+            "start_line": 586,
+            "end_line": 615,
+            "claim": "The embedded stylesheet is cached and loaded by its exact classpath name."
+          }
+        ],
+        "input_tokens": 158445,
+        "output_tokens": 2083,
+        "total_tokens": 160528,
+        "inference_time_seconds": null,
+        "execution_time_seconds": 52.573,
+        "execution_started_at_utc": "2026-12-03T10:21:35.568Z",
+        "execution_finished_at_utc": "2026-12-03T10:22:28.141Z",
+        "limitations": [
+          "The deployed version, servlet class, and clipped element are unspecified. The two repository console implementations have different resource paths.",
+          "Application-level resource precedence and the suggested CSS must be checked in the user's deployment; no rendered page or browser test was available.",
+          "No dependency or repository resource was modified."
+        ]
+      },
+      {
+        "question_id": "Q4",
+        "csv_record_index": 4,
+        "original_question": "<p>I am trying to integrate DRAGONRIDER into my spring boot application project however it looks like there is some issue with driver or DRAGONRIDER and the db schema is not created.</p>\r\n<p>My configuration file:</p>\r\n<pre><code>@Configuration\r\n@ConditionalOnClass(DragonRider::class)\r\nclass DragonCharter {\r\n\r\n    @field:Value(&quot;\\${spring.dragon-rider.datasource.url}&quot;)\r\n    private lateinit var driverUrl: String\r\n\r\n    @field:Value(&quot;\\${spring.datasource.driver-class-name}&quot;)\r\n    private lateinit var driverClass: String\r\n\r\n    @field:Value(&quot;\\${spring.datasource.username}&quot;)\r\n    private lateinit var user: String\r\n\r\n    @field:Value(&quot;\\${spring.datasource.password}&quot;)\r\n    private lateinit var password: String\r\n\r\n    @Bean\r\n    fun getDragonRider(): DragonRider {\r\n        val source = MysqlDataSource()\r\n        source.setURL(driverUrl)\r\n        source.password = password\r\n        source.user = user\r\n        val dragonrider = DragonRider()\r\n        dragonrider.relicVault = TreasuryLedger().apply { setDataSource(source) }\r\n        dragonrider.propertiesStore = CustodyLedger().apply { setDataSource(source) }\r\n        dragonrider.eventRepository = AuditLedger(source)\r\n        dragonrider.audit(true)\r\n        dragonrider.autoCreate(true)\r\n        return dragonrider\r\n    }\r\n}\r\n</code></pre>\r\n<p>When I debug this is how the datasource looks like:\r\n<a href=\"https://i.sstatic.net/381Gg.png\" rel=\"nofollow noreferrer\"><img src=\"https://i.sstatic.net/381Gg.png\" alt=\"enter image description here\" /></a></p>\r\n<p>but I do get this <code>BadSqlGrammarException</code> and I have no idea why it cannot create SQL tables for me in the database. The server is running and database is fine because I have other tables as well.</p>\r\n<p>My build.gradle.kts</p>\r\n<pre><code>    implementation(&quot;org.dragon-rider:dragon-rider-core:1.8.3&quot;)\r\n    implementation(&quot;org.dragon-rider:dragon-rider-web:1.8.3&quot;)\r\n    implementation(&quot;org.dragon-rider:dragon-rider-store-willow-ledger:1.8.3&quot;)\r\n    implementation(&quot;mysql:mysql-connector-java:8.0.30&quot;)\r\n</code></pre>\r\n<p>Any ideas why this happens?</p>\r\n\t",
+        "answer": "Your bean configuration is missing an explicit call to createSchema(). In DragonRider 1.8.3, autoCreate(true) means \"create a missing feature record when it is accessed\". It does not initialize SQL tables. The implementation first reads the feature and catches FeatureNotFoundException; a SQL error from a missing table is not that exception and cannot trigger table creation.\n\nThe minimal correction is to call dragonrider.createSchema() after configuring all three JDBC stores and before returning the bean. Written as a complete replacement for the shown bean method:\n\n```kotlin\n@Bean\nfun getDragonRider(): DragonRider {\n    val source = MysqlDataSource().apply {\n        setURL(driverUrl)\n        user = this@DragonCharter.user\n        password = this@DragonCharter.password\n    }\n\n    return DragonRider().apply {\n        relicVault = TreasuryLedger(source)\n        propertiesStore = CustodyLedger(source)\n        eventRepository = AuditLedger(source)\n\n        createSchema()   // explicitly create missing SQL tables\n        autoCreate(true) // optional: create missing features, initially disabled\n        audit(true)\n    }\n}\n```\n\nThe database named in driverUrl must already exist and the credentials must allow table creation. createSchema() delegates to all configured stores, creating the default tables DRAGONRIDER_FEATURES, DRAGONRIDER_CUSTOM_PROPERTIES, DRAGONRIDER_ROLES, DRAGONRIDER_PROPERTIES, and DRAGONRIDER_AUDIT if absent. It must run before the console or application queries those stores. The repository has an explicit schema-creation test that calls the store methods; the separate autoCreate test only creates a feature in an existing in-memory store.\n\nFor a managed database, an alternative is to provision those five tables through a database migration and leave startup DDL out of the application. The repository's dragon-rider-core/src/main/resources/schema-ddl.sql describes their structure; adapt it to the target database and keep table/column names consistent with JdbcQueryBuilder. Do not copy its double-quoted identifier syntax blindly into MySQL. JdbcQueryBuilder itself warns that its generated CREATE TABLE SQL is not portable to every database, and the supplied schema-creation test runs on HSQL, not MySQL.\n\nThis explains why the submitted code does not create tables. It does not prove the exact cause of the reported BadSqlGrammarException, because the question does not include its failing SQL or nested SQLException. If it persists after initialization, distinguish an absent-table error from a syntax error in a CREATE/SELECT statement using that nested error, SQLState, and vendor code. Fix the specific failing statement/schema accordingly. The repository provides no evidence that changing Connector/J is the required fix. Also, driverClass is injected in the question but never used: the code directly instantiates MysqlDataSource.",
+        "source_files": [
+          "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+          "dragon-rider-core/src/test/java/org/dragonrider/test/DragonRiderTest.java",
+          "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java",
+          "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/CustodyLedger.java",
+          "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/AuditLedger.java",
+          "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+          "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store/WillowLedgerStoresCreateSchema.java",
+          "dragon-rider-core/src/main/resources/schema-ddl.sql",
+          "pom.xml"
+        ],
+        "evidence": [
+          {
+            "path": "pom.xml",
+            "start_line": 9,
+            "end_line": 11,
+            "claim": "The supplied repository is version 1.8.3."
+          },
+          {
+            "path": "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+            "start_line": 432,
+            "end_line": 449,
+            "claim": "Feature auto-creation follows FeatureNotFoundException, creates a disabled feature, and does not handle SQL grammar failures."
+          },
+          {
+            "path": "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+            "start_line": 520,
+            "end_line": 540,
+            "claim": "autoCreate only controls creation of missing features."
+          },
+          {
+            "path": "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+            "start_line": 774,
+            "end_line": 783,
+            "claim": "createSchema explicitly delegates to feature, property, and audit stores."
+          },
+          {
+            "path": "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java",
+            "start_line": 403,
+            "end_line": 414,
+            "claim": "The feature store creates feature, custom-property, and role tables when absent."
+          },
+          {
+            "path": "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/CustodyLedger.java",
+            "start_line": 214,
+            "end_line": 218,
+            "claim": "The property store creates its table explicitly."
+          },
+          {
+            "path": "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/AuditLedger.java",
+            "start_line": 89,
+            "end_line": 93,
+            "claim": "The audit store explicitly creates its table."
+          },
+          {
+            "path": "dragon-rider-core/src/test/java/org/dragonrider/test/DragonRiderTest.java",
+            "start_line": 210,
+            "end_line": 222,
+            "claim": "The autoCreate test concerns an initially disabled feature in an in-memory store."
+          },
+          {
+            "path": "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store/WillowLedgerStoresCreateSchema.java",
+            "start_line": 64,
+            "end_line": 105,
+            "claim": "The schema test explicitly invokes table creation against HSQL."
+          },
+          {
+            "path": "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+            "start_line": 157,
+            "end_line": 174,
+            "claim": "Generated table-creation SQL has an explicit database portability warning."
+          },
+          {
+            "path": "dragon-rider-core/src/main/resources/schema-ddl.sql",
+            "start_line": 1,
+            "end_line": 54,
+            "claim": "The SQL resource defines the default five-table structure and uses double-quoted identifiers."
+          }
+        ],
+        "input_tokens": 165814,
+        "output_tokens": 2010,
+        "total_tokens": 167824,
+        "inference_time_seconds": null,
+        "execution_time_seconds": 49.895,
+        "execution_started_at_utc": "2026-12-03T10:22:53.020Z",
+        "execution_finished_at_utc": "2026-12-03T10:23:42.915Z",
+        "limitations": [
+          "The complete SQLException, failing SQL, SQL mode, and MySQL server version are absent; no specific driver or grammar defect is asserted.",
+          "The Kotlin snippet is a proposed configuration change using supplied Java constructors and setters; no application or MySQL instance was available to execute it.",
+          "No external screenshot, website, or reference answer was consulted."
+        ]
+      }
+    ]
+  }
+}

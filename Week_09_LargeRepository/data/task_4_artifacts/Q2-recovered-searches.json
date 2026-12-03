@@ -1,0 +1,100 @@
+﻿[
+    {
+        "question_id":  "Q2",
+        "command":  "rg -n -H -i -C 1 \"strategy|willow|core|JDBC\" data/dragon-rider/AGENTS.md",
+        "tool_call_id":  "call_31b7ed10e36e40c5ba3302aac6ff7330",
+        "tool_call_timestamp":  "2026-12-03T12:18:38.106Z",
+        "command_index_in_tool_call":  0
+    },
+    {
+        "question_id":  "Q2",
+        "command":  "rg -n -H -i -C 1 --glob AGENTS.md \"ClientFilterStrategy|ToggleContext|JdbcQueryBuilder|TreasuryLedger|prefix|application\" data/dragon-rider/dragon-rider-core data/dragon-rider/dragon-rider-store-willow-ledger",
+        "tool_call_id":  "call_31b7ed10e36e40c5ba3302aac6ff7330",
+        "tool_call_timestamp":  "2026-12-03T12:18:38.106Z",
+        "command_index_in_tool_call":  1
+    },
+    {
+        "question_id":  "Q2",
+        "command":  "rg -n -H -C 4 \"CLIENT|client|evaluate|init\" data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/strategy/ClientFilterStrategy.java",
+        "tool_call_id":  "call_d7a9717cf96f4dc7ae3865890ab81003",
+        "tool_call_timestamp":  "2026-12-03T12:18:46.694Z",
+        "command_index_in_tool_call":  0
+    },
+    {
+        "question_id":  "Q2",
+        "command":  "rg -n -H -C 4 \"isEnable|evaluate|ToggleContext|check.*String\" data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+        "tool_call_id":  "call_d7a9717cf96f4dc7ae3865890ab81003",
+        "tool_call_timestamp":  "2026-12-03T12:18:46.694Z",
+        "command_index_in_tool_call":  1
+    },
+    {
+        "question_id":  "Q2",
+        "command":  "rg -n -H -C 3 \"TreasuryLedger|setQueryBuilder|setDataSource|setTable|setSchema|prefix|WHERE\" data/dragon-rider/dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+        "tool_call_id":  "call_d7a9717cf96f4dc7ae3865890ab81003",
+        "tool_call_timestamp":  "2026-12-03T12:18:46.694Z",
+        "command_index_in_tool_call":  2
+    },
+    {
+        "question_id":  "Q2",
+        "command":  "rg -n -H -A 9 \"public boolean evaluate\" data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/strategy/ClientFilterStrategy.java",
+        "tool_call_id":  "call_88556e74b9954568b623692d339ba3c4",
+        "tool_call_timestamp":  "2026-12-03T12:18:58.766Z",
+        "command_index_in_tool_call":  0
+    },
+    {
+        "question_id":  "Q2",
+        "command":  "rg -n -H -A 18 \"public boolean check.String featureID, ToggleContext\" data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+        "tool_call_id":  "call_88556e74b9954568b623692d339ba3c4",
+        "tool_call_timestamp":  "2026-12-03T12:18:58.766Z",
+        "command_index_in_tool_call":  1
+    },
+    {
+        "question_id":  "Q2",
+        "command":  "rg -n -H -C 2 \"public TreasuryLedger|void setQueryBuilder|void setTableName|void setSchema|String getFeature|String enableFeature|String disableFeature|tableName.*=\" data/dragon-rider/dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+        "tool_call_id":  "call_88556e74b9954568b623692d339ba3c4",
+        "tool_call_timestamp":  "2026-12-03T12:18:58.766Z",
+        "command_index_in_tool_call":  2
+    },
+    {
+        "question_id":  "Q2",
+        "command":  "rg -n -H -C 3 \"new ToggleContext|clientHostName|ClientFilterStrategy|setQueryBuilder|setTableName\" data/dragon-rider/dragon-rider-core/src/test/java/org/dragonrider/test/strategy/ClientFilterStrategyTest.java data/dragon-rider/dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store/WillowLedgerRelicVaultPrefixTest.java",
+        "tool_call_id":  "call_88556e74b9954568b623692d339ba3c4",
+        "tool_call_timestamp":  "2026-12-03T12:18:58.766Z",
+        "command_index_in_tool_call":  3
+    },
+    {
+        "question_id":  "Q2",
+        "command":  "rg -n -H -A 9 \"public String getFeature[(]|public String enableFeature[(]|public String disableFeature[(]\" data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+        "tool_call_id":  "call_5fff2d26dcee4b91bd9074e352e7ac24",
+        "tool_call_timestamp":  "2026-12-03T12:19:09.415Z",
+        "command_index_in_tool_call":  0
+    },
+    {
+        "question_id":  "Q2",
+        "command":  "rg -n -H -C 2 \"setQueryBuilder|setTable|setSchema\" data/dragon-rider/dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store/WillowLedgerRelicVaultPrefixTest.java",
+        "tool_call_id":  "call_5fff2d26dcee4b91bd9074e352e7ac24",
+        "tool_call_timestamp":  "2026-12-03T12:19:09.415Z",
+        "command_index_in_tool_call":  1
+    },
+    {
+        "question_id":  "Q2",
+        "command":  "rg -n -H -C 1 \"void setTable|void setSchema|class ToggleContext|void addValue|putString\" data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/core/ToggleContext.java",
+        "tool_call_id":  "call_5fff2d26dcee4b91bd9074e352e7ac24",
+        "tool_call_timestamp":  "2026-12-03T12:19:09.415Z",
+        "command_index_in_tool_call":  2
+    },
+    {
+        "question_id":  "Q2",
+        "command":  "rg -n -H -A 12 \"public JdbcQueryBuilder.String|String getTableNameFeatures\" data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+        "tool_call_id":  "call_ec3669636a9047a38a932680a09f5671",
+        "tool_call_timestamp":  "2026-12-03T12:19:16.077Z",
+        "command_index_in_tool_call":  0
+    },
+    {
+        "question_id":  "Q2",
+        "command":  "rg -n -H -A 5 \"setToggleDoctrine|setEnable\" data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/core/Feature.java",
+        "tool_call_id":  "call_ec3669636a9047a38a932680a09f5671",
+        "tool_call_timestamp":  "2026-12-03T12:19:16.077Z",
+        "command_index_in_tool_call":  1
+    }
+]

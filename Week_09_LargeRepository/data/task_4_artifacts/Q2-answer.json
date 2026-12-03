@@ -1,0 +1,62 @@
+{
+  "question_id": "Q2",
+  "csv_record_index": 2,
+  "answer": "The JDBC store reads and updates a feature by FEAT_UID in the configured tables; its enable flag has no application predicate. If App1 and App2 use the same tables and TestFeature UID, changing that flag affects both. For one shared definition with application-specific evaluation, keep TestFeature enabled and attach new ClientFilterStrategy(\"App1\") (persist the updated feature). In every application, construct a ToggleContext, call context.addValue(\"clientHostName\", applicationId), and evaluate dragonrider.check(\"TestFeature\", context). With App1 supplied by App1 and App2 supplied by App2, the strategy accepts only App1. Its grantedClients init parameter holds the comma-separated allowed IDs. Despite its hostname-oriented name, this implementation performs exact string membership against the supplied context value, so using explicit application IDs is an adaptation of the existing strategy. Supply that identity at every evaluation; missing context/key throws. The global enable flag remains a master switch: false prevents strategy evaluation and disables the feature everywhere. For independently managed enable flags, isolate each application's store using separate data sources/schemas or separately provisioned table sets, e.g. TreasuryLedger.setQueryBuilder(new JdbcQueryBuilder(\"APP1_\", \"\")) versus \"APP2_\". Configure related stores consistently. The existing prefix-store test demonstrates query-builder injection. A group alone does not add an application dimension to a shared feature UID.",
+  "evidence": [
+    {
+      "path": "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+      "start_line": 284,
+      "end_line": 336,
+      "claim": "Feature selection and enable/disable updates use FEAT_UID without an application condition."
+    },
+    {
+      "path": "dragon-rider-core/src/main/java/org/dragonrider/strategy/ClientFilterStrategy.java",
+      "start_line": 42,
+      "end_line": 92,
+      "claim": "grantedClients configuration and clientHostName context are used for exact membership; missing identity throws."
+    },
+    {
+      "path": "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+      "start_line": 175,
+      "end_line": 190,
+      "claim": "Context-aware checks apply the strategy only after the enabled flag and authorization checks pass."
+    },
+    {
+      "path": "dragon-rider-core/src/main/java/org/dragonrider/core/ToggleContext.java",
+      "start_line": 100,
+      "end_line": 102,
+      "claim": "addValue supplies the application identity."
+    },
+    {
+      "path": "dragon-rider-core/src/main/java/org/dragonrider/core/Feature.java",
+      "start_line": 323,
+      "end_line": 325,
+      "claim": "Feature strategy can be attached through setToggleDoctrine."
+    },
+    {
+      "path": "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+      "start_line": 77,
+      "end_line": 92,
+      "claim": "Constructors support table prefixes/suffixes and schema configuration."
+    },
+    {
+      "path": "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java",
+      "start_line": 462,
+      "end_line": 464,
+      "claim": "TreasuryLedger accepts a configured query builder."
+    },
+    {
+      "path": "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store/WillowLedgerRelicVaultPrefixTest.java",
+      "start_line": 54,
+      "end_line": 56,
+      "claim": "Existing test demonstrates prefix/suffix query-builder injection."
+    }
+  ],
+  "execution_started_at_utc": "2026-12-03T12:18:38.219Z",
+  "execution_finished_at_utc": "2026-12-03T12:19:38.152Z",
+  "execution_time_seconds": 59.933,
+  "limitations": [
+    "The application-ID use of ClientFilterStrategy is inferred from exact string comparison; the repository describes it as client-hostname filtering.",
+    "Search output was truncated in two calls; critical SQL, strategy, context and prefix-configuration evidence was retrieved again through narrower queries. Existing tests were inspected, not executed."
+  ]
+}

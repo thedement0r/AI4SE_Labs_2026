@@ -1,0 +1,44 @@
+{
+    "answer":  "HeraldServlet does not obtain DragonRoost from Spring. Its init(ServletConfig) reads runeprovider, calls Class.forName(className).newInstance(), casts that new object to RuneProvider, and immediately calls getDragonRider(). That object is separate from any @Component instance in the Spring context; no Spring autowiring occurs on it. A public no-argument constructor only makes reflective construction possible. Changing @Component to @Service or renaming the DragonRider bean will not inject that instance.\n\nA practical fix for this checkout is to supply the existing Spring DragonRider bean before HeraldServlet.init runs. For a web.xml application, register a small application servlet subclass instead of HeraldServlet:\n\npublic class SpringHeraldServlet extends HeraldServlet {\n    @Override\n    public void init(javax.servlet.ServletConfig config)\n            throws javax.servlet.ServletException {\n        org.springframework.web.context.WebApplicationContext context =\n            org.springframework.web.context.support.WebApplicationContextUtils\n                .getRequiredWebApplicationContext(config.getServletContext());\n        DragonRider rider = context.getBean(\"dragon-rider\", DragonRider.class);\n        setDragonRider(rider);\n        super.init(config);\n        config.getServletContext().setAttribute(\"DRAGONRIDER\", rider);\n    }\n}\n\nKeep the existing mapping and load-on-startup, point servlet-class to this application class, and remove the now-unused runeprovider init parameter. Make sure Spring\u0027s root web application context is initialized first (for example by ContextLoaderListener), contains the configured DragonRider bean, and spring-web is available. If the bean lives in a child context, retrieve it from that owning context instead. In a Spring Boot application, the equivalent is to construct HeraldServlet in a Spring configuration bean, call setDragonRider on it, and register that instance with ServletRegistrationBean before servlet initialization. Do not retain a duplicate registration from web.xml.\n\nThe reason this works is repository code: init skips provider reflection when its DragonRider field is already set, and setDragonRider assigns that field. The explicit application attribute in the example preserves the attribute normally written by the provider branch. This is application integration code proposed from the source, not a built-in Spring provider demonstrated by a repository test. Also distinguish the servlet variants: DragonRiderServlet uses a static provider getInstance() method; that is not how the question\u0027s embedded HeraldServlet loads providers.",
+    "source_files":  [
+                         "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/HeraldServlet.java",
+                         "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleConstants.java",
+                         "dragon-rider-core/src/main/java/org/dragonrider/web/RuneProvider.java",
+                         "dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderServlet.java"
+                     ],
+    "evidence":  [
+                     {
+                         "path":  "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/HeraldServlet.java",
+                         "start_line":  104,
+                         "end_line":  138,
+                         "claim":  "Embedded servlet reflectively constructs the provider outside Spring unless DragonRider was set before initialization; calls provider immediately and publishes application attribute."
+                     },
+                     {
+                         "path":  "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/HeraldServlet.java",
+                         "start_line":  382,
+                         "end_line":  395,
+                         "claim":  "Public setter assigns the instance used by console; getter rejects an uninitialized instance."
+                     },
+                     {
+                         "path":  "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleConstants.java",
+                         "start_line":  202,
+                         "end_line":  206,
+                         "claim":  "Exact configuration identifiers are runeprovider and DRAGONRIDER."
+                     },
+                     {
+                         "path":  "dragon-rider-core/src/main/java/org/dragonrider/web/RuneProvider.java",
+                         "start_line":  30,
+                         "end_line":  37,
+                         "claim":  "Provider contract returns an application DragonRider instance and has no injection lifecycle."
+                     },
+                     {
+                         "path":  "dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderServlet.java",
+                         "start_line":  143,
+                         "end_line":  164,
+                         "claim":  "The separate full console loads providers with static getInstance(), unlike HeraldServlet."
+                     }
+                 ],
+    "limitations":  [
+                        "Source analysis only; the proposed Spring integration was not compiled or run in a servlet container. No application context configuration was supplied beyond the question."
+                    ]
+}

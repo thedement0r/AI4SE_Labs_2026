@@ -1,0 +1,24 @@
+﻿[
+    {
+        "command":  "rg -n -H -A 13 \"public Feature getFeature\" data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+        "working_directory":  "C:\\Users\\Dima\\Desktop\\mAIN\\ZS\\SE4AI\\du9\\AI4SE_Labs_2026\\Week_09_LargeRepository",
+        "started_at_utc":  "2026-12-03T12:21:31.9828841+00:00",
+        "exit_code":  0,
+        "output":  [
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java:432:    public Feature getFeature(String featureID) {",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java-433-        Feature fp = null;",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java-434-        try {",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java-435-            fp = getRelicVault().read(featureID);",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java-436-        } catch (FeatureNotFoundException fnfe) {",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java-437-            if (this.autocreate) {",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java-438-                synchronized (this) {",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java-439-                    if(!getRelicVault().exist(featureID)){",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java-440-                        fp = new Feature(featureID, false);",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java-441-                        getRelicVault().create(fp);",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java-442-                    }",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java-443-                    else{",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java-444-                        fp = getRelicVault().read(featureID);",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java-445-                    }"
+                   ]
+    }
+]

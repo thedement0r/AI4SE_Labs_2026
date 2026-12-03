@@ -1,0 +1,84 @@
+{
+    "answer":  "The applications currently share a feature record. TreasuryLedger updates ENABLE using only FEAT_UID; the default SQL has no application or environment condition. If both applications use the same tables and the UID TestFeature, a persisted enable/disable changes their common value.\n\nFor one shared feature definition with application-specific evaluation, use the built-in ClientFilterStrategy and pass a stable application identifier explicitly on every check. Despite its hostname-oriented name and parameter, its implementation performs exact string membership and does not discover the caller automatically. Configure TestFeature once, for example:\n\nFeature feature = new Feature(\"TestFeature\", true);\nfeature.setToggleDoctrine(new ClientFilterStrategy(\"App1\"));\nstore.create(feature); // Provision once; use update for an existing feature.\n\n// In each application, applicationId comes from deployment configuration.\nToggleContext context = new ToggleContext();\ncontext.addValue(\"clientHostName\", applicationId); // \"App1\" or \"App2\"\nboolean enabled = dragonrider.check(\"TestFeature\", context);\n\nHere Feature, ToggleContext are in org.dragonrider.core and ClientFilterStrategy is in org.dragonrider.strategy. The persisted strategy initialization key is grantedClients; use App1 as its value, or a comma-separated allow-list without whitespace to avoid the difference between constructor trimming and init parsing. With the base feature enabled and any authorization checks satisfied, App1 evaluates true and App2 false. Keep the global flag enabled to allow the strategy to run; globally disabling it turns it off for every app. Missing clientHostName causes IllegalArgumentException. Use check(..., context), rather than reading Feature.isEnable() directly, and pass context explicitly because check(String) reuses the thread\u0027s current context. Use environment-specific stores or allow-list identities such as DEV:App1 if DEV and UAT would otherwise share the same record.\n\nIf operators need independent persisted ON/OFF switches per application, use separate UIDs such as App1.TestFeature and App2.TestFeature, or isolate each application\u0027s store. TreasuryLedger supports setQueryBuilder(new JdbcQueryBuilder(\"APP1_DRAGONRIDER_\", \"\")); App2 can use an APP2_DRAGONRIDER_ prefix with the same DataSource. Create the matching tables first through migrations or explicit createSchema calls, and configure matching builders on CustodyLedger and AuditLedger when those stores also need isolation. Separate DataSources/databases/schemas are another option. Feature groups are organizational labels; they do not automatically add application scoping to checks. Choose strategy evaluation for a shared definition and application allow-list, or independent records/tables for independently administered switches.",
+    "source_files":  [
+                         "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java",
+                         "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+                         "dragon-rider-core/src/main/java/org/dragonrider/strategy/ClientFilterStrategy.java",
+                         "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+                         "dragon-rider-core/src/main/java/org/dragonrider/core/ToggleContext.java",
+                         "dragon-rider-core/src/main/java/org/dragonrider/core/Feature.java",
+                         "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/CustodyLedger.java",
+                         "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/AuditLedger.java"
+                     ],
+    "evidence":  [
+                     {
+                         "path":  "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java",
+                         "start_line":  85,
+                         "end_line":  106,
+                         "claim":  "Enable/disable and existence checks supply only feature UID to SQL."
+                     },
+                     {
+                         "path":  "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+                         "start_line":  311,
+                         "end_line":  335,
+                         "claim":  "Default feature updates filter FEAT_UID, without an application discriminator."
+                     },
+                     {
+                         "path":  "dragon-rider-core/src/main/java/org/dragonrider/strategy/ClientFilterStrategy.java",
+                         "start_line":  42,
+                         "end_line":  92,
+                         "claim":  "grantedClients allow-list compares the explicitly supplied clientHostName string; missing context fails; constructor and init differ in trimming."
+                     },
+                     {
+                         "path":  "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+                         "start_line":  162,
+                         "end_line":  195,
+                         "claim":  "check(String) uses thread context; contextual check gates strategy by enabled flag and authorization, evaluates strategy and saves context."
+                     },
+                     {
+                         "path":  "dragon-rider-core/src/main/java/org/dragonrider/core/ToggleContext.java",
+                         "start_line":  88,
+                         "end_line":  101,
+                         "claim":  "Application identifier can be supplied using addValue."
+                     },
+                     {
+                         "path":  "dragon-rider-core/src/main/java/org/dragonrider/core/Feature.java",
+                         "start_line":  320,
+                         "end_line":  325,
+                         "claim":  "Feature strategy is assigned using setToggleDoctrine."
+                     },
+                     {
+                         "path":  "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+                         "start_line":  54,
+                         "end_line":  104,
+                         "claim":  "Builder supports prefix/suffix/schema configuration of table names."
+                     },
+                     {
+                         "path":  "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java",
+                         "start_line":  400,
+                         "end_line":  414,
+                         "claim":  "Feature schema creation uses configured builder for feature, custom-property and role tables."
+                     },
+                     {
+                         "path":  "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java",
+                         "start_line":  452,
+                         "end_line":  463,
+                         "claim":  "Default builder is lazy and custom builder can be injected."
+                     },
+                     {
+                         "path":  "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/CustodyLedger.java",
+                         "start_line":  207,
+                         "end_line":  214,
+                         "claim":  "Property store exposes setQueryBuilder and createSchema."
+                     },
+                     {
+                         "path":  "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/AuditLedger.java",
+                         "start_line":  261,
+                         "end_line":  263,
+                         "claim":  "Audit store exposes setQueryBuilder for aligned table naming."
+                     }
+                 ],
+    "limitations":  [
+                        "Examples are application configuration proposals verified by static source inspection; no database or application runtime was started."
+                    ]
+}

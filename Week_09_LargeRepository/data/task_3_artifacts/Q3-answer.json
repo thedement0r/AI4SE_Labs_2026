@@ -1,0 +1,112 @@
+{
+    "answer":  "The stylesheet is packaged in the dragon-rider-web dependency JAR as a classpath resource. In IntelliJ, expand External Libraries, open the matching dragon-rider-web JAR, and inspect its resources; also use browser developer tools to inspect the clipped table, its ancestors, the loaded CSS URL, and the rule that wins. An IDE edit to a dependency or browser CSS is not a reproducible application fix.\n\nFor the full DragonRiderDispatcherServlet console, this checkout loads static/css/style.css, Bootstrap and dashboard.css from views/view-header.html. The feature page additionally loads jquery.dataTables.min.css and creates a DataTable on #featureTable. Relevant source assets are dragon-rider-web/src/main/resources/static/css/style.css and views/view-features.html. The style.css in this repository already makes .table display:block with horizontal scrolling; clipping can also come from surrounding layout, inline column widths, or DataTables sizing, so confirm the actual cause first.\n\nA practical application-owned override is to copy the deployed version\u0027s complete static/css/style.css into your application\u0027s src/main/resources/static/css/style.css and append targeted rules. StaticResourceController resolves /static/css/style.css through FileUtils\u0027s classpath loader. This replacement works when your application resource wins classloader lookup; check the CSS response after packaging rather than assuming classloader order. Preserve the original stylesheet because the copied resource replaces it, rather than automatically merging with it. For a feature-table case, rules to try after inspecting the page are:\n\n#featureTable { max-width: 100%; }\n#featureTable td { white-space: normal; overflow-wrap: anywhere; }\n#content .widget-content { max-width: 100%; overflow-x: auto; }\n\nThese are example remedies, not a diagnosis of the unseen page. If a parent has a fixed width or hidden overflow, adjust that specific parent; if DataTables or inline widths are responsible, adjust those settings or override the relevant dimensions.\n\nFor a separate additive stylesheet, supply an application-owned views/view-header.html copied from the dependency and add a final link such as \u003clink rel=\"stylesheet\" th:href=\"@{static/css/app-overrides.css}\" /\u003e; put app-overrides.css under src/main/resources/static/css/. The same classloader-precedence qualification applies to template replacement. Account for DataTables CSS loaded later by the feature page using sufficiently specific selectors or an application-owned page template with deliberate stylesheet ordering. If the deployment cannot reliably override classpath resources, build a versioned customized web artifact/template through the application build. Restart/redeploy to clear the controller\u0027s in-memory CSS cache and then verify the served response and browser computed styles.\n\nDo not assume the customCSS init parameter injects a link in this checkout: DragonRiderServlet stores it as a servlet-context attribute, but no supplied HTML template or other implementation reads it to render a stylesheet link. It is also set only on the provider initialization path.\n\nFor the older embedded HeraldServlet, the template uses \u003cconsole-url\u003e?rsc=css, and ConsoleRenderer serves a cached classpath stylesheet instead of static/css/style.css. The physical files here are named dragon-rider-embedded.css and dragon-rider-template.html, while ConsoleConstants requests dragonrider-embedded.css and dragonrider-template.html (without the hyphen). Check the actual deployed JAR and loader names before choosing a replacement path; those mismatched names in this checkout are not interchangeable. This older path likewise needs an override that the renderer actually loads or a customized template/artifact.",
+    "source_files":  [
+                         "dragon-rider-web/pom.xml",
+                         "dragon-rider-web/src/main/resources/views/view-header.html",
+                         "dragon-rider-web/src/main/resources/views/view-features.html",
+                         "dragon-rider-web/src/main/resources/static/css/style.css",
+                         "dragon-rider-web/src/main/java/org/dragonrider/web/controller/StaticResourceController.java",
+                         "dragon-rider-web/src/main/java/org/dragonrider/web/utils/FileUtils.java",
+                         "dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderServlet.java",
+                         "dragon-rider-web/src/main/java/org/dragonrider/web/bean/WebConstants.java",
+                         "dragon-rider-web/src/main/resources/dragon-rider-template.html",
+                         "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleConstants.java",
+                         "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleRenderer.java",
+                         "dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderDispatcherServlet.java"
+                     ],
+    "evidence":  [
+                     {
+                         "path":  "dragon-rider-web/pom.xml",
+                         "start_line":  7,
+                         "end_line":  17,
+                         "claim":  "Web module is a JAR and inherits version 1.8.3."
+                     },
+                     {
+                         "path":  "dragon-rider-web/src/main/resources/views/view-header.html",
+                         "start_line":  20,
+                         "end_line":  25,
+                         "claim":  "Full console header links Bootstrap, style.css and dashboard.css."
+                     },
+                     {
+                         "path":  "dragon-rider-web/src/main/resources/views/view-features.html",
+                         "start_line":  3,
+                         "end_line":  47,
+                         "claim":  "Feature view loads DataTables separately, initializes #featureTable, and specifies column dimensions inline."
+                     },
+                     {
+                         "path":  "dragon-rider-web/src/main/resources/static/css/style.css",
+                         "start_line":  28,
+                         "end_line":  67,
+                         "claim":  "Table rules include display:block and horizontal auto scrolling."
+                     },
+                     {
+                         "path":  "dragon-rider-web/src/main/java/org/dragonrider/web/controller/StaticResourceController.java",
+                         "start_line":  109,
+                         "end_line":  118,
+                         "claim":  "CSS responses come from FileUtils and are cached by resource name for controller lifetime."
+                     },
+                     {
+                         "path":  "dragon-rider-web/src/main/java/org/dragonrider/web/utils/FileUtils.java",
+                         "start_line":  61,
+                         "end_line":  105,
+                         "claim":  "Text loader tries class-relative/absolute, defining classloader and thread context classloader resources."
+                     },
+                     {
+                         "path":  "dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderServlet.java",
+                         "start_line":  96,
+                         "end_line":  109,
+                         "claim":  "Provider initialization is skipped when DragonRider is pre-injected."
+                     },
+                     {
+                         "path":  "dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderServlet.java",
+                         "start_line":  163,
+                         "end_line":  181,
+                         "claim":  "customCSS is stored as a context attribute on the provider path; templates resolve under views/view-."
+                     },
+                     {
+                         "path":  "dragon-rider-web/src/main/java/org/dragonrider/web/bean/WebConstants.java",
+                         "start_line":  337,
+                         "end_line":  347,
+                         "claim":  "customCSS is the parameter and attribute identifier; scoped search of production Java/HTML found no template consumer."
+                     },
+                     {
+                         "path":  "dragon-rider-web/src/main/resources/dragon-rider-template.html",
+                         "start_line":  3,
+                         "end_line":  7,
+                         "claim":  "Physical embedded template requests stylesheet using ?rsc=css."
+                     },
+                     {
+                         "path":  "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleConstants.java",
+                         "start_line":  48,
+                         "end_line":  60,
+                         "claim":  "Embedded runtime requests non-hyphenated resource names, differing from physical files in resource directory."
+                     },
+                     {
+                         "path":  "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleConstants.java",
+                         "start_line":  123,
+                         "end_line":  129,
+                         "claim":  "Embedded template constant also uses non-hyphenated dragonrider-template.html."
+                     },
+                     {
+                         "path":  "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleRenderer.java",
+                         "start_line":  262,
+                         "end_line":  276,
+                         "claim":  "Embedded renderer handles rsc=css as a CSS response."
+                     },
+                     {
+                         "path":  "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleRenderer.java",
+                         "start_line":  586,
+                         "end_line":  615,
+                         "claim":  "Embedded stylesheet is loaded from the defining classloader and cached."
+                     },
+                     {
+                         "path":  "dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderDispatcherServlet.java",
+                         "start_line":  47,
+                         "end_line":  54,
+                         "claim":  "Full console routes static requests to StaticResourceController."
+                     }
+                 ],
+    "limitations":  [
+                        "The original question does not identify its servlet, rendered table, screenshot dimensions or deployed JAR contents. CSS examples require verification in that application\u0027s browser and packaging; no browser/container rendering was run."
+                    ]
+}

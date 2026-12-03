@@ -1,0 +1,23 @@
+﻿[
+    {
+        "command":  "rg -n -H -A 5 \"setToggleDoctrine|setEnable\" data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/core/Feature.java",
+        "working_directory":  "C:\\Users\\Dima\\Desktop\\mAIN\\ZS\\SE4AI\\du9\\AI4SE_Labs_2026\\Week_09_LargeRepository",
+        "started_at_utc":  "2026-12-03T12:19:17.4680150+00:00",
+        "exit_code":  0,
+        "output":  [
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/core/Feature.java:285:    public void setEnable(boolean enable) {",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/core/Feature.java-286-        this.enable = enable;",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/core/Feature.java-287-    }",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/core/Feature.java-288-",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/core/Feature.java-289-    /**",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/core/Feature.java-290-     * Getter accessor for attribute \u0027description\u0027.",
+                       "--",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/core/Feature.java:323:    public void setToggleDoctrine(ToggleDoctrine toggledoctrine) {",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/core/Feature.java-324-        this.toggledoctrine = toggledoctrine;",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/core/Feature.java-325-    }",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/core/Feature.java-326-",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/core/Feature.java-327-    /**",
+                       "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/core/Feature.java-328-     * Getter accessor for attribute \u0027group\u0027."
+                   ]
+    }
+]

@@ -1,0 +1,2222 @@
+﻿{
+    "questions_csv_sha256":  "6fe5f541096bdde5478a0dee5dbf70e3da899a463e0d6cefcda1de00bc062597",
+    "extractor_sha256":  "a0b6eda1c92ce96b8895d33e09da6ecf30d9a1d1519c734cdd610755fc80a368",
+    "results_sha256":  "f0946545e8f23dbea213379cae65a90fbbbc2e336f2ba32e518c8ddf9a3162c0",
+    "agents_md_count":  552,
+    "agents_md":  [
+                      {
+                          "sha256":  "4d91768eddc0332f0738dc7307446fb8086309fd3384c02deb9b3300fec7f57a",
+                          "path":  "data/dragon-rider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "c4280c38e3c432982e00745b2a4a5138bc92eb7c5ea3b49c3fee98d5ffd4d4f4",
+                          "path":  "data/dragon-rider/dragon-rider-citadel-watch/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "edb2ac7939061890881b40366731bc916342c79d539a20a96023cc0230174ba7",
+                          "path":  "data/dragon-rider/dragon-rider-citadel-watch/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e5b961339f920b5b0c5ea4116b987dba0c050063431dd7d7ccc844c11bfc8640",
+                          "path":  "data/dragon-rider/dragon-rider-citadel-watch/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "37064a9c44f9ac704ded574e4d84ce83e8df6366d15fcc94fdbbfcf67e519256",
+                          "path":  "data/dragon-rider/dragon-rider-citadel-watch/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8ca5e7de4c5b3aac9286ba0c27e2b4acc05a6250567f2eb479eb43e5a24bda17",
+                          "path":  "data/dragon-rider/dragon-rider-citadel-watch/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "51d574251b59d7f8111bab8f669ad56693d909033079ff80e127731627d4cc79",
+                          "path":  "data/dragon-rider/dragon-rider-citadel-watch/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d324ee04fdda7774f50510cbeea1b59f4524d4875546c5cd93f60948edd0048f",
+                          "path":  "data/dragon-rider/dragon-rider-citadel-watch/src/main/java/org/dragonrider/citadelwatch/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "7e8b431f43a3b8d463645e0221bba3c091edfd0dd105598de2feabb3e8cb7c72",
+                          "path":  "data/dragon-rider/dragon-rider-citadel-watch/src/main/java/org/dragonrider/citadelwatch/client/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "531fcd1768c65db991953d5342affd7b98a0ac308f928c09a54fa7a37b5fe4c4",
+                          "path":  "data/dragon-rider/dragon-rider-citadel-watch/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "9742f9fecb4bb0c2ce0d50a533d78384c59601359857a1a5c3bc3df5f3852a96",
+                          "path":  "data/dragon-rider/dragon-rider-citadel-watch/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "c1283519f9f13fd395c1ad8c0bd043df32765d35fad4e6f8123ff91844651ddd",
+                          "path":  "data/dragon-rider/dragon-rider-citadel-watch/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "3280670ff837332bb091afead352dfd8a37c18bfbe6cb4852ba80c54e196f60e",
+                          "path":  "data/dragon-rider/dragon-rider-citadel-watch/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "b8839ab5a39687d3db0266752e99d28d168b5010481b50402aad06f6344da8b9",
+                          "path":  "data/dragon-rider/dragon-rider-citadel-watch/src/test/java/org/dragonrider/citadelwatch/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "aa0bc947608c8bfd1c78ee752ac86e0f4d380ed4573f2b093d13967abdf8ba3b",
+                          "path":  "data/dragon-rider/dragon-rider-citadel-watch/src/test/java/org/dragonrider/citadelwatch/client/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ff37a709d73d17fea409610f01927a6c4976b82dddeceb1781ea16e8aaf7a15a",
+                          "path":  "data/dragon-rider/dragon-rider-citadel-watch/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a92d24c4f75140f8932b32abc113882d88d3c804b0c651e4cdeb16283a966f30",
+                          "path":  "data/dragon-rider/dragon-rider-core/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "2260f05b194d476f861065fc9b181b99c6e539214663e414b8fd99fad0fa4498",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "9605763716aceb8dbadadcdfef9828129b6db984cf0fc6fcf178eabdbf1f56c9",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/license/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d782ee0c0b526df4d0201dfcdfe360efc4dda4dfca3e02c440c04e0cc6977a80",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "3976064773b7e7cf490fb739be9892e386636a468ce8f0f85f179074f88f8fe3",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "f6a83452973f5f36714acb2aca8217042a2c2acc1364e172939b8bfe9ca24b2d",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d95296949da5b7206aa7794b569e9e0b4057ae1eafab03f284bf27a027fb02bc",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "5894ae0e3e33351b852e97cd49c0bca41f3206d1a6042b2e24202339e3fe3101",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/audit/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "6790579b78739491c4d6e726b3ac25df8b579a20b88d2295cf82c5148ed90726",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/audit/chart/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "dac81571d2fbf64e90d1948469708bc0a51a33dc568ed21543f945e5223a9d5d",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/audit/proxy/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "aff153ae74ef58689a461121f4d2f681d0ed45ced484033cc23435c95b9285b0",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/audit/repository/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "3eef4dbf0445f0e2c1df4d8c07bd99d42d8d224a9e91cd9c19bb6bc5573fd09f",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/cache/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d0517be002db872d18bd64dc55aac3bcfa617064b335e1fe2a7abf724c05a1a1",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/conf/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "1d12ae0fec74105a6dfaf1384b7edfa72c57f11defc7c10e506506dc09b3effb",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/core/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a5c5bbb306796815b2df902b5bde7b19969d8215b4253d6c499d3c288e07e03e",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/exception/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "6b69e2a89cfac941e9d2546c034f6aeeebb01652f0d4ceddb7dc2c2f634955a4",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/mapper/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ae48afe5d8f14b60861c6603f8ab036cfcd76aff2c5e0fefa1dd5505dbc461af",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/property/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "c6acd98281e1abca15d4826702e7e3cd29fd5e1c43f4da4414c44f46ba0191e6",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/property/multi/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a630fabec347332f9e449a773613fa53aca849ad482ea6ff1e349f15d6313436",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/property/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "90a22d36e7bc23d7fddc5f78316f082937f89bafa140345e28069320e90a9d41",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/property/util/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "40cfde284d995776c0fb3818a10d2a54d01ef9784f92a8129e5489524cb7f419",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/security/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "aae7c3227c0ddbf4e884aa1c04209b4dd337669463710b3ecfb67a8c853dde80",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "28de9f5cbdc65328a5e16760ffe5146737742a3bfc98a6511415145aa33eb988",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/store/kv/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8effa798480ecf0c99769f6ee55b37fb51e35ad637ed784dc0038a4081db6eb7",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/strategy/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d936b5a9dd679e28e52c2128014f6a11e8d3215f5185c64052e51c95ce83bcf7",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/strategy/el/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d7dd7f6f4cebb16407be84e57912dae7e9d89573a1a2b61306667594a12cec1d",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/strategy/time/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "12fda3912eadd948e735c3aed8a28805bc3aee7dc21e00ddd3f674b46349de96",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/utils/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8594246168e40d80d43bd8a1a59f433df0392c95c3f34cc22a148bd6fb87cb31",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/web/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "f006a9b5695c1cd2dc994fd8bb9dfc4e4add182ad29a57f4fe609db64b042a13",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/main/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d2932aca524bdcc2c19a8868f2d12adc1ccc1f1aad927c92f7398197c2be0cd4",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ae5fd7aa1273526e10486ad865a57e020800e4a036a4343a878f8666d6c1c0c6",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "371c5d3d9a331fdee85f02ce1dba9bf0ba9ec5297f41259456703b84c115b231",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "9e6f139db75fb7bf38fd8064da3bdc2b0faa5e97b94d02a6b3ca4e3a64ef81bd",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "217adfcfcc6746f0263eb05021449f5950443ce48668c85243f6bbf340705b6b",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/test/java/org/dragonrider/lab/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "0009b135a0cabb7f9c6a8a89071c9a045301369d26cfdcc1ae5f8d0f5a8e1038",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/test/java/org/dragonrider/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a3ba1599d909fbf9351d7a6d4a5119f6919e8162d4e803614f8af2688203b5ef",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/test/java/org/dragonrider/test/audit/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8c7ec02e08d9d80f7fee625d2c29915bf6f9a364479e5d9abd9dbb5d71e794f7",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/test/java/org/dragonrider/test/cache/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "32103dbb5097c49093fc9cff110c752eedd8b9e219cab920f59eeaf9b9d81cdc",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/test/java/org/dragonrider/test/parser/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "feb2309cc0ae92edfbd43d8549a44c0f8dfb56e8665194179368c8d686c6870f",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/test/java/org/dragonrider/test/property/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "203e3d8e435fbebcc9f5f4f563d48e709179b9b3d9f2d556f695c7e3f5a6527d",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/test/java/org/dragonrider/test/security/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8eec1a612fefe588de6d89ae2da7f322b686e5361105dd047ad9f1185a592d72",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/test/java/org/dragonrider/test/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "76570e93a78dfcb5ddb3d45a692b03689aea05aae3deba54973afd4612198213",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/test/java/org/dragonrider/test/strategy/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8609d89b03bc3293ef47fd2c95d8772b1c29ace81f29f2c4840e6a2655b1dd9c",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/test/java/org/dragonrider/test/strategy/el/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "9ee1c7112d2da603dfcb7d2364586385c730c7d2120b2cb79ff942fae4a174fd",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/test/java/org/dragonrider/test/utils/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "1429bc5437f97f273b5f95ae4b0c7d119d5d82a32bf1f6d81a0382addc2683b3",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/test/java/org/dragonrider/test/web/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "c52d0282e1636546a99d05c497f6ca63c707af0f9043aa21074658e6a8daf016",
+                          "path":  "data/dragon-rider/dragon-rider-core/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "2dc9d2c8a9e3317b8f82e95c1504dabe34d5606a68fa45291df0f22cb71e4452",
+                          "path":  "data/dragon-rider/dragon-rider-herald-hall/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "3a81f15df07920c990a3b4be99b163db58f66c7186fac457bd3bf2958e97cf9a",
+                          "path":  "data/dragon-rider/dragon-rider-herald-hall/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a01a847c437248ab12c57c565eb89742167bf83120f96b905c27057dec9f319a",
+                          "path":  "data/dragon-rider/dragon-rider-herald-hall/src/license/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "2d29f664a023e46f5df588b09ddcb66fa47f999227d1bffa9b869ccccc46f376",
+                          "path":  "data/dragon-rider/dragon-rider-herald-hall/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ee733a011747ce3b669615de13a0b1a9095f2b27e784ea45219ec333a1ccdfa6",
+                          "path":  "data/dragon-rider/dragon-rider-herald-hall/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "28df4774520ef622b139368d5f2d3f2c4785bae60e8cbbc52a55fef367c60c9c",
+                          "path":  "data/dragon-rider/dragon-rider-herald-hall/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "917ca96f856da61e87e102be7ec4df7d1f5b8bf034df2c3f8d1230ef254bd65f",
+                          "path":  "data/dragon-rider/dragon-rider-herald-hall/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "1db7d430c682a257e00e3ef07630f47a75bdcb2898ca27a75ed1ba5ab72fc079",
+                          "path":  "data/dragon-rider/dragon-rider-herald-hall/src/main/java/org/dragonrider/heraldhall/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "651befad44ea93cad0d45a4fd95f305b4546889232b4a1ff03ddacaa7cb9f889",
+                          "path":  "data/dragon-rider/dragon-rider-herald-hall/src/main/java/org/dragonrider/heraldhall/ansi/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "38fdbfb9cd1ec7c4ac1f5161e60f6051d0937dce8069d0d8939c79d1e15d4c9e",
+                          "path":  "data/dragon-rider/dragon-rider-herald-hall/src/main/java/org/dragonrider/heraldhall/util/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "84f9570fd5969e177b1d4789ee6e38693cb26e6baaf4812ba8573da19b56b959",
+                          "path":  "data/dragon-rider/dragon-rider-herald-hall/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a384e79d518b4f0904411952b6d58eb161abadadcd563e19ded169e58ce54d64",
+                          "path":  "data/dragon-rider/dragon-rider-herald-hall/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "01ed9b7406c96f4991944f336b8820ba05e279e478e653c325e141ccb0e4599f",
+                          "path":  "data/dragon-rider/dragon-rider-herald-hall/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e627921280b55e4c69a5afc8b575776393af7a61da2e9c7a50eae2030fb89196",
+                          "path":  "data/dragon-rider/dragon-rider-herald-hall/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "222c21e0fc03d26d86ccedb561a76e77371fcfe3a64b5bc1780fe420e951d43d",
+                          "path":  "data/dragon-rider/dragon-rider-herald-hall/src/test/java/org/dragonrider/heraldhall/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8c1857a46ae388569de1f23177f5321e8bf9b98df52ce7848a00262595424a70",
+                          "path":  "data/dragon-rider/dragon-rider-herald-hall/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "2a11da8cb34dd067b2c18bb119d3811a95dfffd40a0bf146a198cfa9c470c80f",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "26d2964d0ff4a0b78aae33b4c8611bd2470d8526b02bc334ce9a5fa2e18be666",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d7843a13ce33f1faa31dd7382228a8b2897c1abcef3d586d2241fbf23b32a3da",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "be49cf51ab879a925c687d674f625cb38e425a33a58f17a11989fc7bd13e7a94",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "77a7438dd223ce26c11c6fd3c9507c8cc3bccd1408c3a32e40d678f2f5e03f19",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "22c919e07a38cddd9b61019d96a4aaf52ef4ccd2938be87703b5c83524965282",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a89439fd0d3829e5fb51b485fbaa829ff819362f251d1320e3192706a442c607",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/main/java/org/dragonrider/runeward/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "fcaebd7d23eba27d8cb478b7493c24da4c7aa98028b62ad7bc528e2b5bf8a378",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/main/java/org/dragonrider/spring/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "40a03f151658857d60f726859e7724b1babc8ab03b91ab8951422e4c7b8847e2",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/main/java/org/dragonrider/spring/autowire/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "6d6b374c8fb88998fabb9ac86455b6be31ba0da31a38419a6258e20e814596cd",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/main/java/org/dragonrider/spring/namespace/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "82b6647390c3d49f0504a0e3e8d16c3a745c54276f1dd3bbff375efd62ec99a9",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/main/java/org/dragonrider/spring/placeholder/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "34b1d32cd81ca8e68d9d2312e9803b74858d87508c0b23c20b0048e8a0e75758",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/main/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "172d6b1e0c9702002d1ea85a30713b7c3c9ffd47b58b30a1faf8d345a45e0956",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/main/resources/META-INF/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "acafb38df6118339c90f67e0c88eb4408b159ec3a34cbb0a3eb44278b506444c",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "aeb2a64184872bbca6abb2c705da5395cfa7e8900eca5237041a3ee1a986937d",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "da1c49c35e688b4063a517e73150f7f4e4ee4168fc4e8a1aba3ccd40c20075f8",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/java/META-INF/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "6dbb6472d02b4f7970c946553111e7706580922cd559119c6de81775ec95fd6f",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "b065c10058df95b2c738aa5e3363f8c7781d2b35363f69a28b2ca0f89ec86ec5",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "1ffc879be7f077180d5137fbfe5dc3160505a7e152b446bfb1bfbb0b33143581",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/java/org/dragonrider/placeholder/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4b82f723dd26ab6473c72f3f4c816f5faee68678ca6a032b2d8962fc84c81d68",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "96683efa02e8ea8e92c8f0b4ca486ff3506d862957507424af20838416f89992",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/cglib/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "5442ec21604abc93e21ad71c1bf8a6e31d81b584170b259c441cf2daef2e6fb6",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/tag/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "148c03a5d303fb72e52a53d1c3e16eac5270a182728dc971009a5917eb3c4fc4",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "0108931c05b023e83efc874306010325575f8a91212714853e499bf45457bd4d",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/context/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "3bc217036f510faebd3ad0a4986a68e79ae5a1610927d5532c1a90ac67f076dd",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/exception/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "79f9303b946018c1ebde16b3570b33e45c054c733071061aaeabfdec92de8273",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/goodbye/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "760b072661e87bb68f9eb7df928acb757ecaf28a7cec6fcddd5d877f5726f2d5",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/greeting/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4c6d2cfea90693c4e61a67eb9b76b9c849d87db57ec7cd730baf276e727cb646",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/limit/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "2c25ac1b32fdad6f09d57c474d17b8934f942a612a6f6dcf4ab5fdca6e99bd21",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/noalterbean/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a4fdf73ba9a3f4fa89b87728ee70727f3311929a0d5c8ab4a3cb1a3c0a4f9145",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/noannotation/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "adf6c62278b02a1c67e6f6ae16da3ef5d81a5fafde1f88cc5f00affc0568d02d",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/service/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4489bca25ae0456868a70cb0f243083be2718decd4e1eb96dcc5bb0f262773eb",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/wholeclass/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "c3996c47b6fbe26d714da823fbc2fedbd2dae798c8c65fd4a06025001d4fb6a8",
+                          "path":  "data/dragon-rider/dragon-rider-rune-ward/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "9b6ea9eb0a2f8afef46ca0c85585cc19f41c8c7271f35f6dcaaaf9681e56d22f",
+                          "path":  "data/dragon-rider/dragon-rider-security-spring/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "26a87fc9b8790b115844fe19c1196d059d684b807727afa9514f337d4d2f1dbc",
+                          "path":  "data/dragon-rider/dragon-rider-security-spring/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "1f9ab5da92466b96d2fc64a80b1f7f36d6708e6dd86a8f7566b0943cd2ef0262",
+                          "path":  "data/dragon-rider/dragon-rider-security-spring/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "f1cfdd34e7e9a4be32cdd41a612e5ec2af58cf23518a6b2f7c367301dd3ebc37",
+                          "path":  "data/dragon-rider/dragon-rider-security-spring/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "0d7fa2d751b443c43e4d4b1922942c13372b5d1b17fa393ba6aa1e0cf16559f1",
+                          "path":  "data/dragon-rider/dragon-rider-security-spring/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8887c8a9c542e65252028ec751f2cf932dbeb2186c54b71c80c8560523fb0ec8",
+                          "path":  "data/dragon-rider/dragon-rider-security-spring/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "37f81d12c524c7f77918336047e9fbd8770454a4cf3736e749d81ff704632070",
+                          "path":  "data/dragon-rider/dragon-rider-security-spring/src/main/java/org/dragonrider/security/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "0db8b910ae95e9afedf52b7091816fec5ff370000192df9969dfd8cb35cd2274",
+                          "path":  "data/dragon-rider/dragon-rider-security-spring/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "127d73e65148b6812648545f628974a3026f68bd6b408f730d39de1d2f413556",
+                          "path":  "data/dragon-rider/dragon-rider-security-spring/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "df8153a30eefbe8180cbc6513760fe0fca10b5588eb6cebeaa2378bdd099f17e",
+                          "path":  "data/dragon-rider/dragon-rider-security-spring/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a62dc336facbfb4986ee7f00a085554826ecc5aa1c311a3c15dafc70e85ec037",
+                          "path":  "data/dragon-rider/dragon-rider-security-spring/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "cfdd1a62dac0a62d1a361039a9d3c74edbd7b11a55fc91359908e15560058d27",
+                          "path":  "data/dragon-rider/dragon-rider-security-spring/src/test/java/org/dragonrider/security/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "7e0564093de8e7bef81bf2eff99ae127bdeafdd2984a33a2d58191990359099a",
+                          "path":  "data/dragon-rider/dragon-rider-security-spring/src/test/java/org/dragonrider/security/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "c8edb48fe4616753a5054dad5ea322770f3c88cb6d4e4ed19ac37a63b29ad616",
+                          "path":  "data/dragon-rider/dragon-rider-security-spring/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "26deb029aceb7a7f77068cabfd67e337c1431c18b96c94aee72e7b413b8b580e",
+                          "path":  "data/dragon-rider/dragon-rider-store-council-seal/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "51413dc33a3105184ae3be37a7b9735c1178c3b0cab3910512f63aa3e21411d9",
+                          "path":  "data/dragon-rider/dragon-rider-store-council-seal/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "02a3d03a64bdac5157f21fe174fa81f1d24de47179405b2eaf608a7f388fd375",
+                          "path":  "data/dragon-rider/dragon-rider-store-council-seal/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "c13ea47bbfab09a7027a495444b204c7c793519070e71fe25b4c7a85ec8408be",
+                          "path":  "data/dragon-rider/dragon-rider-store-council-seal/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "fd9c87951959459bbf025d9c8406d7c302b6d081df7c80849c4168e234506a3d",
+                          "path":  "data/dragon-rider/dragon-rider-store-council-seal/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "1e62149f5abd01a4c05ae55021698854a48d9fd471ff76dfb829f606b9d10b32",
+                          "path":  "data/dragon-rider/dragon-rider-store-council-seal/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "23913cc7f56755a3a071fd1b99b80b298704ac4e4e2dd8624e9d5a03955ec71e",
+                          "path":  "data/dragon-rider/dragon-rider-store-council-seal/src/main/java/org/dragonrider/councilseal/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "c6945b05ebea0c5d1060b93357f4117638e9286d14b00df397b1a381d98860ad",
+                          "path":  "data/dragon-rider/dragon-rider-store-council-seal/src/main/java/org/dragonrider/councilseal/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ac337af1e3579af41e158fec3d3120aaf73feeeed064977ab1a5794a3ebd10c5",
+                          "path":  "data/dragon-rider/dragon-rider-store-council-seal/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "594aa167caf2360ed410e89f0f438eab6578f97182a12b4cc1395aa8d5c1d6a0",
+                          "path":  "data/dragon-rider/dragon-rider-store-council-seal/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "84b810c83acd12b091285530925279eeeaf7a33e4677e90dbb92aa5ddcafc8cb",
+                          "path":  "data/dragon-rider/dragon-rider-store-council-seal/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "0c67cab229cca6b9eac75846ecf0f1572f640baae1ff3d2b806c7436a50a5353",
+                          "path":  "data/dragon-rider/dragon-rider-store-council-seal/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "5cc7fba60a85110c704375ca19c6f265b24f9dc75969586633c8e4e25e10e266",
+                          "path":  "data/dragon-rider/dragon-rider-store-council-seal/src/test/java/org/dragonrider/cache/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "6fbd48daf9049ffaf5f73dbb0c590d5ea6f1f5ba1d3b1dac007b36e0c13b219f",
+                          "path":  "data/dragon-rider/dragon-rider-store-council-seal/src/test/java/org/dragonrider/cache/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "aa22995a56e43a88055b8e4e66791f508d22b75dfbb15d2a75be79ce38975154",
+                          "path":  "data/dragon-rider/dragon-rider-store-council-seal/src/test/java/org/dragonrider/cache/store/it/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "7421b24062fb46eb74e3e202e1118364f9965f6b20e7147b1cf706b2ed69041a",
+                          "path":  "data/dragon-rider/dragon-rider-store-council-seal/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d5c4e9cd66aaaaa011edfed28a32212e0e5deeb2fe5dbc17bbc3717f095cda6d",
+                          "path":  "data/dragon-rider/dragon-rider-store-dragon-hoard/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "b51237c4686ba242ad8fed111eaae74c1cc56a644660c1b9de84ed2cec28d2fe",
+                          "path":  "data/dragon-rider/dragon-rider-store-dragon-hoard/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "961cb00e1a4349a636868f112d0db481b4786456d813271df6f9cf792900ed03",
+                          "path":  "data/dragon-rider/dragon-rider-store-dragon-hoard/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "56936559608e156263889f2a322b4dbe3ac70441ca46619680274898a54e8b76",
+                          "path":  "data/dragon-rider/dragon-rider-store-dragon-hoard/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "7bafe138cdcc322de0573ff336d30c995904c2fb4f2fbae770a2a76c409fc307",
+                          "path":  "data/dragon-rider/dragon-rider-store-dragon-hoard/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "42f21a4d8f10cab297fccf2fefec04231cdd3722673b79e39283e48491b9c539",
+                          "path":  "data/dragon-rider/dragon-rider-store-dragon-hoard/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "7df6bc031c0dbfe13f2524e53069dd8a18fba3a4b2ba6e2aefefaa11187dd078",
+                          "path":  "data/dragon-rider/dragon-rider-store-dragon-hoard/src/main/java/org/dragonrider/dragonhoard/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "dd59148e1ff33f6a619be53855a5f0e909daee851e7d22fae5f34c3b82396c84",
+                          "path":  "data/dragon-rider/dragon-rider-store-dragon-hoard/src/main/java/org/dragonrider/dragonhoard/document/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "7048354896336db08da39b2e4c447aa69f5c6be4862040250ef084465179cf0e",
+                          "path":  "data/dragon-rider/dragon-rider-store-dragon-hoard/src/main/java/org/dragonrider/dragonhoard/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4a24291eb58d34d3888e9447cbe6d56082c0d56b0c577a1a02e81b69c1869a4a",
+                          "path":  "data/dragon-rider/dragon-rider-store-dragon-hoard/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e61f7a880148320fa3654b5577ae30d2e1c0ba5aac8e49643049b1576f058ae9",
+                          "path":  "data/dragon-rider/dragon-rider-store-dragon-hoard/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "2f43c05526f92c47399ba975836a77e3b71d324cf3f06987bbbc5b5476f1b33e",
+                          "path":  "data/dragon-rider/dragon-rider-store-dragon-hoard/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "34f7ff9fc7c5a1f7ce452a752061f0aa5e4b19770cf23f0b9ca5cfc44e7f2772",
+                          "path":  "data/dragon-rider/dragon-rider-store-dragon-hoard/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ea43cfc06aa7bbc980d9a0c513f856644d921d99fdf92f6dac7cfba4835af0fa",
+                          "path":  "data/dragon-rider/dragon-rider-store-dragon-hoard/src/test/java/org/dragonrider/dragonhoard/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "923d602226e858404bf666c3fd05bf2991568c3fb88391ac58e7c49a6104f3fc",
+                          "path":  "data/dragon-rider/dragon-rider-store-dragon-hoard/src/test/java/org/dragonrider/dragonhoard/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "94459271360d07b9d27306ecab5e46d4ed53bc78d9e165c527b0399da0692669",
+                          "path":  "data/dragon-rider/dragon-rider-store-dragon-hoard/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "5e10848af2996a9d74fbd2b8b0576ef9d7df9b41d1474d859b3a0ba7439da678",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-forge/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "def280d826feae0fef9d2e749f9b9d65a9e3e78b00a2ac0c47d8481409a8f464",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-forge/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "065894a4f4895bf895a48a614b429299fed247c9955f88fc81fef97725b2caff",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-forge/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "b3006b6d590fb3587ab452f2d51f3e8a99b4394aeb6f7ff56e6576a68dd47393",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-forge/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ab317c713d790ccfb171c5b19518254a55abda296643a630d5e4fa7dc620ed2e",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-forge/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "77942803f0b64fcd8494e3e53f596a19413191ce0e24c3015c3848c9e40d4b8e",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-forge/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "76e9d48e174827f00ecdcd2f034647d689c54b7444dda0a99cdd9db52bc487fd",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-forge/src/main/java/org/dragonrider/emberforge/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "7e58f6bb74aa2970e6d43fb5abf4b0b8990227aef60ccdda52ada741b42b97c8",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-forge/src/main/java/org/dragonrider/emberforge/runecoffer/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "dfc41a3b3338b3748c96aaa557cf55a146ac3971e7858951d124c97428c1a676",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-forge/src/main/java/org/dragonrider/emberforge/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "3c0389af8cc3f20aa976777d67cfd727ac87d22a72a6744028d216d1cd3bec3c",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-forge/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d30b46fa908ba4a8f423a790036dc48c1471b7947baa2e5f986073c8a2f6be88",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-forge/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "c7f3c6cfbeab03b63a0374bbdce125993ec7c476f7f1057a1c0bdd44979de6cf",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-forge/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "66f3e6ef3b027babb7aeb57be8fc9ea338e7b46a662fc300882d5717ecd763c8",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-forge/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8ae424de756c669d2d87d0a6976210e56e4ded307ac36660e5a6e5f5cf1fa0e6",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-forge/src/test/java/org/dragonrider/emberforge/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "cc74a2b78cef1408f2a2edd03fd1d1a16a44e2838b60bb6ec11a79875ac7e103",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-forge/src/test/java/org/dragonrider/emberforge/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "59148dac82ed1dbcb176a609eb18fcbe883f07d9a7a70f088c5b5bb59cdf2413",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-forge/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "5e0db07e05555eb51960f43ceb25e03af22b25d0bacf5b9b0c281b115714a102",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-ledger/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4e135cdc2d36e21764137cac4a9373e8190cfdecd7d9f391bdbcab011295cfd4",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-ledger/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a54afc8645d197f1cdebb8c50c65a50cd266dd05a900db3a43caf1341c06b7e3",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-ledger/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "df48cb17bd09f9fcf18e33947fbd9f4c8a7ca2d79c8b7324d11c41911ed474f9",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-ledger/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "dcb6fd0b2c91bbcc9b7a6c5623d93afac9d955fd1457a03a06c8f5915f66bf3f",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-ledger/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "1b60de935939b4b6ce67a890f48457c3d6e089ed7c494f1598845295b62234e1",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-ledger/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a4282a6f41b53d4f7184df48d9cedc45265cc198123732c00aa1d3ebcd3ec48a",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-ledger/src/main/java/org/dragonrider/emberledger/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "17501cf06a35a91fe68c166bf7343df78c162bc0a39ff63d00336af4f2d87816",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-ledger/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d5e9707afbb21843ff8a5b80f55624b25219067804bf7641563740839d63fe5c",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-ledger/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d532bcb5d9234faaa5c5117b3cec14775e766216684e55ec7341d30d451ac341",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-ledger/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "843dc2611c4e3d95647fd7e54e6b621429018f7e1f83b31a9256a33ecef99a01",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-ledger/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e57b96f4285ed742325dd3538994da144050a6e3821582924e96e6cb2f6c7296",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-ledger/src/test/java/org/dragonrider/emberledger/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8ef9e94f73a4c6f91a97bf9d02cd479b5c38227fd01589ea6e90afa68b2b5aff",
+                          "path":  "data/dragon-rider/dragon-rider-store-ember-ledger/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e8cc23951031cf035855b346645f02162d11a4315071291b30ecf21ec3f550f8",
+                          "path":  "data/dragon-rider/dragon-rider-store-goblin-vault/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "772fc684a5930fe9f710552e73715863c119e3c2e15a9962e97e6ef669ccc433",
+                          "path":  "data/dragon-rider/dragon-rider-store-goblin-vault/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "f7bf6feda2a7be54f37011eec99eadf421f8eecf68ae9eda4f263d1eb0d9eb99",
+                          "path":  "data/dragon-rider/dragon-rider-store-goblin-vault/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8c30e19ef21d7bdc98bbbedbc99354943f00d7f3c4ce04dc4ccd572932e4d38b",
+                          "path":  "data/dragon-rider/dragon-rider-store-goblin-vault/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "480a4f556853876725dda0a54f9750a8c32b0d0f51ca4e7d4a845e91ae1136dc",
+                          "path":  "data/dragon-rider/dragon-rider-store-goblin-vault/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "baaff39fc3e9ae0ccabfeab23af0ef36839327e5edaf083dff86928c9a7166b7",
+                          "path":  "data/dragon-rider/dragon-rider-store-goblin-vault/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "679c46e4f3572563daa46fcafc1782759b32ab29991f0e81cb280f86853e28ad",
+                          "path":  "data/dragon-rider/dragon-rider-store-goblin-vault/src/main/java/org/dragonrider/goblinvault/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "76bfb5d47272a31c8c6951f6ca4f0d0e1b763e3833ae9859d0b037472210bbe4",
+                          "path":  "data/dragon-rider/dragon-rider-store-goblin-vault/src/main/java/org/dragonrider/goblinvault/mapper/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "930a174d19d0cc12fb488a29af6e42f1a087fa4df51e61082d66cf961de15a87",
+                          "path":  "data/dragon-rider/dragon-rider-store-goblin-vault/src/main/java/org/dragonrider/goblinvault/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "b2a7e62867e2dad9109bff2a45c3cb976ea96522499175d2cfaa3b7958166cd6",
+                          "path":  "data/dragon-rider/dragon-rider-store-goblin-vault/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "96bfaa3c58c38c87563b2e7e41a9fd12f5c062b3b5528fdb68d173c8e290ab72",
+                          "path":  "data/dragon-rider/dragon-rider-store-goblin-vault/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "41c80ac66ae85635a012657c343fd37e1be2cd5be6f20a5b99ddb06539c56980",
+                          "path":  "data/dragon-rider/dragon-rider-store-goblin-vault/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "25dd7c2acdb5e6528e96bf840d53ab3bd75d3c249ff02d45b5eaa5cbfa6f9d3a",
+                          "path":  "data/dragon-rider/dragon-rider-store-goblin-vault/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "32534758215ed597aa52dda94b44514cff4845bbb1cb8a176d6080bc2a295c6d",
+                          "path":  "data/dragon-rider/dragon-rider-store-goblin-vault/src/test/java/org/dragonrider/goblinvault/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "9c5fc861740ddb23d0f57279caaa0bafe4359d2b462da69209620803e7d27b3a",
+                          "path":  "data/dragon-rider/dragon-rider-store-goblin-vault/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "28fc9fb3afc5934bf5d5ed2692d3a6250f69f224ec47a1503b1c28cb8cb5f0e3",
+                          "path":  "data/dragon-rider/dragon-rider-store-guild-charter/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "47b5eb3bd065903f69a5bf77a86bdb799a792148594b7475a1a625a80528e693",
+                          "path":  "data/dragon-rider/dragon-rider-store-guild-charter/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "fab672570f14bd4e9d4ae23b0974160b6fb8c2b5ba481880da8eaeab264a3381",
+                          "path":  "data/dragon-rider/dragon-rider-store-guild-charter/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "762b6de8b472bd9d1dededec75a8a5a434955d686f00acd5717b1b296f38fcbe",
+                          "path":  "data/dragon-rider/dragon-rider-store-guild-charter/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "717ade94bc436961f6115b925642c956be63e4bb4fc5f76698d4a787dd603a7c",
+                          "path":  "data/dragon-rider/dragon-rider-store-guild-charter/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ab83f67b992394f1396860fdd11d387364cf87e5c641a0e90c6dbc496b634585",
+                          "path":  "data/dragon-rider/dragon-rider-store-guild-charter/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "082f6186e25d07c7ebcdaf4a5e292de131834a8fe87e3a78edce331a9e681965",
+                          "path":  "data/dragon-rider/dragon-rider-store-guild-charter/src/main/java/org/dragonrider/commonsconf/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "451fd182d8c2e5be3dd3c8249d6e31fac7844a03efaae4a02578a31a56e4ccaa",
+                          "path":  "data/dragon-rider/dragon-rider-store-guild-charter/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ec376a8f78bae6bf8594c32dc10508dd6330ccd61b1ba575c4dd160d99a7f3ea",
+                          "path":  "data/dragon-rider/dragon-rider-store-guild-charter/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "16384cf330eaef599bf490d0b529eefce6dd6de7798105712011b853198116d6",
+                          "path":  "data/dragon-rider/dragon-rider-store-guild-charter/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "2269a3880f5c46d83a85f6ac4e846c3468399dbea58bdce656b982a26661ce6e",
+                          "path":  "data/dragon-rider/dragon-rider-store-guild-charter/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "67a2cfa0590f5c75ef81d127a6e017134f1eb03d0ed172a3a78af490916beefb",
+                          "path":  "data/dragon-rider/dragon-rider-store-guild-charter/src/test/java/org/dragonrider/commonsconf/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4345df2141808baec903ef55bef21e4fab6b4e98214b5c2b8e40c474acc0d106",
+                          "path":  "data/dragon-rider/dragon-rider-store-guild-charter/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "0153a677b1be5930d7b86246d6347282bb2af0e2cedae51ec4e54d52115ad4e0",
+                          "path":  "data/dragon-rider/dragon-rider-store-knot-weaver/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "66e4f0f2421b7bfb4f712ff498d52801e16f80c3a1d913c31ba8d65fa91fb088",
+                          "path":  "data/dragon-rider/dragon-rider-store-knot-weaver/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d454f8f41a9331c26f9c2fedc7e65c621556dafbc1c84f5f2bf5f3335c3d597f",
+                          "path":  "data/dragon-rider/dragon-rider-store-knot-weaver/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "454c06d3c508af30cab19a4145970f7404ff1f1350c725225b2ef7c4ac2f281a",
+                          "path":  "data/dragon-rider/dragon-rider-store-knot-weaver/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "f02e8f37de06e7f4c7d57fe7d131c8720a2b15adc87bad4d5601408eab635934",
+                          "path":  "data/dragon-rider/dragon-rider-store-knot-weaver/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "27ca4fbb2aed43df926dfeebfe482946fbdaaa7191c6b4ff6658a6b71ce2155d",
+                          "path":  "data/dragon-rider/dragon-rider-store-knot-weaver/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "5c02dfe73a1782e59ba86e35b202cd045e0ef8d6c98a9adf76b00d097cf6d4ad",
+                          "path":  "data/dragon-rider/dragon-rider-store-knot-weaver/src/main/java/org/dragonrider/knotweaver/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4b01273fbaa11923adcb813c644068792a01a0fbf2bd6b09d8768ce1ab23e3ff",
+                          "path":  "data/dragon-rider/dragon-rider-store-knot-weaver/src/main/java/org/dragonrider/knotweaver/mapper/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e1ec37dde3986bdcfebbd8609115dea4cca52abc7a3739b2ce1f715b17d0e67b",
+                          "path":  "data/dragon-rider/dragon-rider-store-knot-weaver/src/main/java/org/dragonrider/knotweaver/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "17ec6bc8bc835d032e58fdb0067dc189e4ffe6c498bee4c976f0ad7c7d83ce61",
+                          "path":  "data/dragon-rider/dragon-rider-store-knot-weaver/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "08d78a4a0063bec4875d9adafdcdd91b9c51bcbabb0e07bec0e23359bb8c7e2f",
+                          "path":  "data/dragon-rider/dragon-rider-store-knot-weaver/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "dddd4911091e9367390b2cb156d5262508c70fdea1880145da9e18dd56140a79",
+                          "path":  "data/dragon-rider/dragon-rider-store-knot-weaver/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "986a6580359c2698ed29ce079cae665b5f0aaf736ae3334024fffc314d800d84",
+                          "path":  "data/dragon-rider/dragon-rider-store-knot-weaver/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d58a29f2205310c1fd2ccfaa71a9252859d236bedbbe0507935514f43f787470",
+                          "path":  "data/dragon-rider/dragon-rider-store-knot-weaver/src/test/java/org/dragonrider/knotweaver/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "b545239f82c629d43958a2c003d8d408634c7aace377c93be179354c22a65d2a",
+                          "path":  "data/dragon-rider/dragon-rider-store-knot-weaver/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "b6ec27526d0cb6227edf93bd5b73f9b10392d4dd60f9d3ee2d9b8afe8ab9d063",
+                          "path":  "data/dragon-rider/dragon-rider-store-phoenix-nest/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a40dc2d42451827e98f2437d8eea3ffbbc3e3a69c76217a053b0c066b28caed0",
+                          "path":  "data/dragon-rider/dragon-rider-store-phoenix-nest/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8807a6a03c501574bb901aa6676667bf0651e4ac9cf6e441d7977719ed42c43a",
+                          "path":  "data/dragon-rider/dragon-rider-store-phoenix-nest/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d0d811d7e5219ef4e650bfa71f244bb5ccb90cfdf346b77fb2901ff10b34fc5e",
+                          "path":  "data/dragon-rider/dragon-rider-store-phoenix-nest/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "c737f404c167a607afc76255e655e3346553648c83978865d659761eac090f45",
+                          "path":  "data/dragon-rider/dragon-rider-store-phoenix-nest/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "bb20a5895f153648203fa1df0b0c3543bc37b7a8dbb400dbe958015a8e26938b",
+                          "path":  "data/dragon-rider/dragon-rider-store-phoenix-nest/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "04ce1bfd74a701425100637c62c4bf08c96d156600319449dd2c158bc48aa196",
+                          "path":  "data/dragon-rider/dragon-rider-store-phoenix-nest/src/main/java/org/dragonrider/cache/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "23dfa1ae8d5be40f30745536cdcc1e31289abece0c0db9c41ada3d6395b7d4d6",
+                          "path":  "data/dragon-rider/dragon-rider-store-phoenix-nest/src/main/java/org/dragonrider/phoenixnest/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "73b8bf15114f026c166dab13572b555bfb264a0fa877bace5ddabf67346fa7b2",
+                          "path":  "data/dragon-rider/dragon-rider-store-phoenix-nest/src/main/java/org/dragonrider/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "fb99701d159388abd78d9e618e823b0d39bba947217923e685b44d8759563e8f",
+                          "path":  "data/dragon-rider/dragon-rider-store-phoenix-nest/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a1b6e85c9a36bfcd15ef785cf4401c940efc730222ae5ccbf63981e4d9a1a572",
+                          "path":  "data/dragon-rider/dragon-rider-store-phoenix-nest/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "41181372af134a74ae14e7a4e923280e4bedab829de0bc741522fe7d1eb07468",
+                          "path":  "data/dragon-rider/dragon-rider-store-phoenix-nest/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e0759a45cc469f55718718566c6f85ad391408873181edd7d8643a3a502d8108",
+                          "path":  "data/dragon-rider/dragon-rider-store-phoenix-nest/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "2f5ee28387c8bc63a828aa469e539984da8f6ab858da28b845a1ef65da8251f7",
+                          "path":  "data/dragon-rider/dragon-rider-store-phoenix-nest/src/test/java/org/dragonrider/cache/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "eef8b0a78224f6f2f873f7bc2743c097049e46d8705c4092b6dd609f6d9a3d85",
+                          "path":  "data/dragon-rider/dragon-rider-store-phoenix-nest/src/test/java/org/dragonrider/cache/it/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "3e11c65c17473eb0b599998b459b7a81b849e1d20d4137f83b21518b1d21d49e",
+                          "path":  "data/dragon-rider/dragon-rider-store-phoenix-nest/src/test/java/org/dragonrider/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "b5f30557234dc8465928c6b19e0ca0f89c935ca0cc20d9721e866b19972fc82a",
+                          "path":  "data/dragon-rider/dragon-rider-store-phoenix-nest/src/test/java/org/dragonrider/store/it/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "2d042fd7f38c823206f58353525d538c296739fa8e3cd71ce585ff8180425534",
+                          "path":  "data/dragon-rider/dragon-rider-store-phoenix-nest/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4afd59b47e495fe3d200dc891c94377456673e868b6cd584a35ec52374d9fb46",
+                          "path":  "data/dragon-rider/dragon-rider-store-raven-roost/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8e96bc001ca72062782d8e3635f374be25c700ff94e3558f1f8154ebd6d2099b",
+                          "path":  "data/dragon-rider/dragon-rider-store-raven-roost/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4ebed950d25d3eada63669d6a7abe8edc3262fcd481e289d029425566619d459",
+                          "path":  "data/dragon-rider/dragon-rider-store-raven-roost/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ef4b0fe7e2285d9bc83858350c2fd99b3e42759c8536fec13659d0d4e132e94f",
+                          "path":  "data/dragon-rider/dragon-rider-store-raven-roost/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "01720b5358367230b167e53f1d4facc0a92d569e63f7d5d33390d2d4619e3109",
+                          "path":  "data/dragon-rider/dragon-rider-store-raven-roost/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "9482ec3e256f33de2479cb58b8311265783c6ec25d2b298fc89a21ff3717d6d8",
+                          "path":  "data/dragon-rider/dragon-rider-store-raven-roost/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "67632886bfe79bf95d53f2055ab0f56cae8634968fe910ea826ec6f8001eec16",
+                          "path":  "data/dragon-rider/dragon-rider-store-raven-roost/src/main/java/org/dragonrider/cache/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "b7ca03650173efa135ae6548bda41b3e63273496fafda29f7a6175667cd61329",
+                          "path":  "data/dragon-rider/dragon-rider-store-raven-roost/src/main/java/org/dragonrider/ravenroost/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "fd687b305b454476a896170d569b03422397a006baeb17a19deeffae94691b55",
+                          "path":  "data/dragon-rider/dragon-rider-store-raven-roost/src/main/java/org/dragonrider/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "6c8d3a5a57fe75fe5f2fce13209fec2b44d7afc6f7fdfeccbbcc080874cce800",
+                          "path":  "data/dragon-rider/dragon-rider-store-raven-roost/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "80b01e564f939b62ec47d80a268d8ca1fd95091ee08b13741e4b0bde75055b26",
+                          "path":  "data/dragon-rider/dragon-rider-store-raven-roost/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "967b9deed743ba79b38f16ad970ceb3ebc07b13339388ba3ddd28fd87186f735",
+                          "path":  "data/dragon-rider/dragon-rider-store-raven-roost/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "0e34d7ec7d1254b2b8b7d09d36479b85544fe5703cd0eb745fff4331c35b8301",
+                          "path":  "data/dragon-rider/dragon-rider-store-raven-roost/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "9c2fd814fcd2d600f1c2538cb8b55cf605540ad1d7436de2260ca7a6a2df2960",
+                          "path":  "data/dragon-rider/dragon-rider-store-raven-roost/src/test/java/org/dragonrider/cache/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e5dad2f9fdefe9bcf93f04c2d754f166e339a10f8c4ec959c23b956dbea62100",
+                          "path":  "data/dragon-rider/dragon-rider-store-raven-roost/src/test/java/org/dragonrider/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "99e91d34f17f084d9ba5cdb10970cf5a62f8bf5891c455c0e49aa3df86906acb",
+                          "path":  "data/dragon-rider/dragon-rider-store-raven-roost/src/test/java/org/dragonrider/terracotta/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "005e472ac5cad16374e41e2468763e448f9c7a2a8dd803503119f48e38358aa3",
+                          "path":  "data/dragon-rider/dragon-rider-store-raven-roost/src/test/java/org/dragonrider/terracotta/it/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "f6ef1eab0b9901bed6be018096168617484bc1ea18309e2f13bf09e7d6637c86",
+                          "path":  "data/dragon-rider/dragon-rider-store-raven-roost/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "79f0f9ee1d2ab505cb4dcf3310267e55ba4010c3b5c65e1bdf3083bf26560d95",
+                          "path":  "data/dragon-rider/dragon-rider-store-rune-coffer/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "478a65b1537a43c516efe41b5f31256fadcb67226786703da793c455c36ba48a",
+                          "path":  "data/dragon-rider/dragon-rider-store-rune-coffer/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "401e7e1c7a2333bc469a13ceeb1555d2f77a45ee197285e1e0717f5a09fe660c",
+                          "path":  "data/dragon-rider/dragon-rider-store-rune-coffer/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "70baa36fe6b5148c4411d59683398ec35796b03de38deec189060a2bcbb4e443",
+                          "path":  "data/dragon-rider/dragon-rider-store-rune-coffer/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "0c0369f452673e3916c5534d497fdf370550d1a8e7c65d4ee08316173a0c81ce",
+                          "path":  "data/dragon-rider/dragon-rider-store-rune-coffer/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "243f2faeec85a501985ca114069d0edf6a7c1b70a008c09bc6bfecf0b68e0442",
+                          "path":  "data/dragon-rider/dragon-rider-store-rune-coffer/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "498517fe9f939b38a25b3d4ff5f2025c1fdcd3809e0ca7307b3d88e59227bcb8",
+                          "path":  "data/dragon-rider/dragon-rider-store-rune-coffer/src/main/java/org/dragonrider/cache/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "dfd8062aba1ef39ec58dc9595cff0959bbc4445838266dd08dcd6c64da671e1c",
+                          "path":  "data/dragon-rider/dragon-rider-store-rune-coffer/src/main/java/org/dragonrider/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "f766d5f28b2cae5c3ab55e1c22a5dbb8371b64691306163d70ca04a89385b625",
+                          "path":  "data/dragon-rider/dragon-rider-store-rune-coffer/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ba97e6d70f0ca346f87fef6de4499e47560706eb14f15562942b17f2724ccbc2",
+                          "path":  "data/dragon-rider/dragon-rider-store-rune-coffer/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "fb1a6fb8295db73f13419bace77040d95544912240c1f368894b1e0ba8bbab4a",
+                          "path":  "data/dragon-rider/dragon-rider-store-rune-coffer/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "37b26c9d2b95dead4d6220d32c8e142aeff8e880fb12222148b796cdaa70e442",
+                          "path":  "data/dragon-rider/dragon-rider-store-rune-coffer/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "f31effe45d4915e3fd80cf9cc39e88b4c6da9dd9e74eb889c03c05984884edac",
+                          "path":  "data/dragon-rider/dragon-rider-store-rune-coffer/src/test/java/org/dragonrider/cache/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "6a24d3116135f736befcfadd86efa77d2fcbe0eea250e0cd0b65c1e675b7b86e",
+                          "path":  "data/dragon-rider/dragon-rider-store-rune-coffer/src/test/java/org/dragonrider/cache/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "16becde2cb22e5da59f2a5ff530da71b9a97cbd71c8159571b8e124d18f3c871",
+                          "path":  "data/dragon-rider/dragon-rider-store-rune-coffer/src/test/java/org/dragonrider/propertystore/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "7cc747e703c9ef144edbd9043c722ed8cd35d4c06583dcbad0e8597b473b02ac",
+                          "path":  "data/dragon-rider/dragon-rider-store-rune-coffer/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ec557c01400e56b84d47b4913ef3c6fdf9ccdb838837d3252833860dbaad274f",
+                          "path":  "data/dragon-rider/dragon-rider-store-shaman-scroll-v3/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4bc88f25b50589e331f926367fe7468536fee9fa6be8890f1c343bc73756f833",
+                          "path":  "data/dragon-rider/dragon-rider-store-shaman-scroll-v3/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "01daf11cb2c4854ace7c2d056f8728bd5a9147a03aff85ee34e0acafd423602d",
+                          "path":  "data/dragon-rider/dragon-rider-store-shaman-scroll-v3/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "5467e250a7cdcd6526544c2ea10095559063b1996b28913a723c9c491e765c57",
+                          "path":  "data/dragon-rider/dragon-rider-store-shaman-scroll-v3/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "1698332d944eaf5713ae1304a93384e00fe26819bd7a872e3265474aecab9b9f",
+                          "path":  "data/dragon-rider/dragon-rider-store-shaman-scroll-v3/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "0a68caa1d4f6bff83daaa6e403ab4a3d7403cd8700a2c35417ad1bc4b8f57ade",
+                          "path":  "data/dragon-rider/dragon-rider-store-shaman-scroll-v3/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "0a3a43bf69452a54ab8ab98fe10d0b80197e3d8cc5d8cfb6919636d4c5aea5cb",
+                          "path":  "data/dragon-rider/dragon-rider-store-shaman-scroll-v3/src/main/java/org/dragonrider/mongo/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "386697f768c4adc3449dbac2bd3ed3f46e01485b8007c20ce24223164b3e84f6",
+                          "path":  "data/dragon-rider/dragon-rider-store-shaman-scroll-v3/src/main/java/org/dragonrider/mongo/mapper/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "88e5650c26b41c9a849de27346fbac9dc7d454bf7779f1b5ca1f157f7aade287",
+                          "path":  "data/dragon-rider/dragon-rider-store-shaman-scroll-v3/src/main/java/org/dragonrider/mongo/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a1bb3eda42c9135c2caf12a56f54c4be1635cd604b27f384679d51766d50507f",
+                          "path":  "data/dragon-rider/dragon-rider-store-shaman-scroll-v3/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "bc644a8f667d831d167047ac7f2f670fdd7091a8cfc98a77707d71d41dfcab4e",
+                          "path":  "data/dragon-rider/dragon-rider-store-shaman-scroll-v3/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "1ec94b1f20402e8e04f77e1e9a891a116151af14ad3ac18e58f3c63a408e9747",
+                          "path":  "data/dragon-rider/dragon-rider-store-shaman-scroll-v3/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a94b5cec89f5cfb85e18641e6474c9397654f40edc55e0cb2f9370c4074b68ad",
+                          "path":  "data/dragon-rider/dragon-rider-store-shaman-scroll-v3/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "bf14f804be9b716c0b1bb9d01d4515352771b69a24783e7ce3666ccd4fc41e6e",
+                          "path":  "data/dragon-rider/dragon-rider-store-shaman-scroll-v3/src/test/java/org/dragonrider/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "51f61d26a3be11b6732565aa1c0f48a7ff8331e34d46e569b8b3d8ec57710d2c",
+                          "path":  "data/dragon-rider/dragon-rider-store-shaman-scroll-v3/src/test/java/org/dragonrider/test/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "3984b4a8593e356f49e9bd900c1028539f446c6be9a99db47dc340852bff5b7d",
+                          "path":  "data/dragon-rider/dragon-rider-store-shaman-scroll-v3/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "f5819e6a2472f9a70c51921102a329ec246a089c46143353c19c2a51b575f39a",
+                          "path":  "data/dragon-rider/dragon-rider-store-sorceress-chronicle/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "36d84dc75f5641172fd476b92e96cb638513be95f2f9b22601c4dc1ff538507d",
+                          "path":  "data/dragon-rider/dragon-rider-store-sorceress-chronicle/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "cf3006fb33e494d1fa4cd15010978778c447d654ceb0190e6437a5318113829d",
+                          "path":  "data/dragon-rider/dragon-rider-store-sorceress-chronicle/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "74499625d3e4f6bfcd6ec27a829f0066621042d5868b8846c3b261ca7e0515af",
+                          "path":  "data/dragon-rider/dragon-rider-store-sorceress-chronicle/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "184d3c2b0a819a7206e23042b3113152b491d254a573092de9f3c54baa2cd7ce",
+                          "path":  "data/dragon-rider/dragon-rider-store-sorceress-chronicle/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "150b7f90bed2ef72900a89de11fdf40c2b3e584c6a044d5288915ccb2ff5870e",
+                          "path":  "data/dragon-rider/dragon-rider-store-sorceress-chronicle/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "2fd15f8b65cb1669c387cc5a12c06d6a8031ebf9c0d9245c59008edb57cee37b",
+                          "path":  "data/dragon-rider/dragon-rider-store-sorceress-chronicle/src/main/java/org/dragonrider/sorceresschronicle/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "2fa0e601e6ed885d7eb26308ba9f922c2c2103f47caedf58fe6186caf8aebe3c",
+                          "path":  "data/dragon-rider/dragon-rider-store-sorceress-chronicle/src/main/java/org/dragonrider/sorceresschronicle/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "eb5327e89112e55df7e60d32572306411fac9e72d8817d3d83e037ae9771d3ac",
+                          "path":  "data/dragon-rider/dragon-rider-store-sorceress-chronicle/src/main/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "b4050b02ab81c8d9b003ad62b73cd8ccd307e22cc99e47cf892f609411a1dbd0",
+                          "path":  "data/dragon-rider/dragon-rider-store-sorceress-chronicle/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "50ba525be3df2ab43d0c8073200adead14b2dce0586946f0c8ef28e48a699bae",
+                          "path":  "data/dragon-rider/dragon-rider-store-sorceress-chronicle/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a07bf7c079ca0fccc52e666b0514a2ce282aa23c635f5075d1b7dd0f9be1c231",
+                          "path":  "data/dragon-rider/dragon-rider-store-sorceress-chronicle/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "61a1993d8239ad5dfc686400898589bfc4c0b029fc1e6344faf49ce7517cc243",
+                          "path":  "data/dragon-rider/dragon-rider-store-sorceress-chronicle/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8ebe531d2b8dfa27e67c86ac95cbabbe5d3c7df854a39649c077926bce0c2ff4",
+                          "path":  "data/dragon-rider/dragon-rider-store-sorceress-chronicle/src/test/java/org/dragonrider/sorceresschronicle/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "611f7e7e57aa25883846d738acf08edce8a91126e3289f8888958dd48c4f5fe1",
+                          "path":  "data/dragon-rider/dragon-rider-store-sorceress-chronicle/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a717a5905bce7379800f1d98160f6ae97e57ab550f3fecd849a307bf0d75eaf0",
+                          "path":  "data/dragon-rider/dragon-rider-store-spring-sky-charter/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "69b826e53dffa9f9778ea7e5d40246cc0d9d1acd8fe20566ac0087017e5f4b1e",
+                          "path":  "data/dragon-rider/dragon-rider-store-spring-sky-charter/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "2bac5b3e0daf72680a80c33a0102d9f20492602a3dfae7a17230e3eaecf45a5c",
+                          "path":  "data/dragon-rider/dragon-rider-store-spring-sky-charter/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "3193f994389cc2f6137a192ac373772ff14b009e29dee8240bd5a859a41d7a42",
+                          "path":  "data/dragon-rider/dragon-rider-store-spring-sky-charter/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4f62e8aec9f460ed8a23929a90fc37b78c671874b7e32f8a8a072bb17aace3ba",
+                          "path":  "data/dragon-rider/dragon-rider-store-spring-sky-charter/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "450bc58351156c43eae0484da4866d2d85cee1fe53f51354898d2dcee46e2fcd",
+                          "path":  "data/dragon-rider/dragon-rider-store-spring-sky-charter/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "12c772af59e444b6fddd8fbf9ebefb84a6e23683da5a0b467980d9976c48e7e4",
+                          "path":  "data/dragon-rider/dragon-rider-store-spring-sky-charter/src/main/java/org/dragonrider/spring/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ed5c017559837af4ed9a8ea21b91c4289c44272bd94b05a8e2134c3dd0d26537",
+                          "path":  "data/dragon-rider/dragon-rider-store-spring-sky-charter/src/main/java/org/dragonrider/spring/skycharter/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e830c7c3637a885da58396cf7831d08eb9be1ac2282399ce6d891f29ce5e465b",
+                          "path":  "data/dragon-rider/dragon-rider-store-spring-sky-charter/src/main/java/org/dragonrider/spring/skycharter/source/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "338343eb95f32850b17b30b730e19429cc5664992a44b17c07a68534dcade381",
+                          "path":  "data/dragon-rider/dragon-rider-store-spring-sky-charter/src/main/java/org/dragonrider/spring/skycharter/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "3d323b5b28c14aac1d319ded61c3c5e54a028254bf3880626a510fee32e9b477",
+                          "path":  "data/dragon-rider/dragon-rider-store-spring-sky-charter/src/main/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e3ae6b7d3d70283aaef26377877e904b7b74e41ecad41b69e364c43a81cf59d9",
+                          "path":  "data/dragon-rider/dragon-rider-store-spring-sky-charter/src/main/resources/META-INF/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e9d968c3b36eec1cf99efff633bbb23bbe81150ac3fc9d9609e4daf1cb449af0",
+                          "path":  "data/dragon-rider/dragon-rider-store-storm-forge/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "69316953ac6988085573fe2291d7bf3d6f2f0d8f0bf035ac813bf0b275e6740a",
+                          "path":  "data/dragon-rider/dragon-rider-store-storm-forge/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e4fc1a82450628e83ca4cb36948e61db541aa201797f7677d608c4462278cbfe",
+                          "path":  "data/dragon-rider/dragon-rider-store-storm-forge/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ccf261eba577e700d5b3bb9110ba45e7a956674fdb592e2dfb7cdd1b744314b3",
+                          "path":  "data/dragon-rider/dragon-rider-store-storm-forge/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e35089dce55b66fea34895d4b5eaab69dbce0de826b51d10e6ff1c4426540aaf",
+                          "path":  "data/dragon-rider/dragon-rider-store-storm-forge/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "50b583e0dfc16425177b597d55ad94f208106dd012ccafd91ecdfb8e60558319",
+                          "path":  "data/dragon-rider/dragon-rider-store-storm-forge/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a0eeac48c813ed6137de57853fdde7f009689e5b370516b6866555f8af466c97",
+                          "path":  "data/dragon-rider/dragon-rider-store-storm-forge/src/main/java/org/dragonrider/stormforge/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "23aa5c4a8ab3d9b49a650b325653b20fc666598cd921219a23670a74e9e6cb0c",
+                          "path":  "data/dragon-rider/dragon-rider-store-storm-forge/src/main/java/org/dragonrider/stormforge/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "fcce8ab063663e7d792968ef83ced0c05d5e3acba123a037aaabe3cd5a5869de",
+                          "path":  "data/dragon-rider/dragon-rider-store-storm-forge/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4e5f057c34f57dacd60c7d279e009777fbf2e5823c9e2c98431f383e9b3e16b5",
+                          "path":  "data/dragon-rider/dragon-rider-store-storm-forge/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "14f328671246594e27abe5ec927db6fb1fe706dd920bf6d99075c97dc4fcde1e",
+                          "path":  "data/dragon-rider/dragon-rider-store-storm-forge/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "1a4db4ffecaca818c0420e4b87e7ec6de3fccb0e19402c3b1f862bd6709f931d",
+                          "path":  "data/dragon-rider/dragon-rider-store-storm-forge/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4de8f38fa29fe220dcc7853392c43247678e63b9e9f393f1633450e31be64ec9",
+                          "path":  "data/dragon-rider/dragon-rider-store-storm-forge/src/test/java/org/dragonrider/stormforge/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "14507db8e93a63e3ea4e3b33b3f08469d7e5daff227ce6fe2570a38cb8903705",
+                          "path":  "data/dragon-rider/dragon-rider-store-storm-forge/src/test/java/org/dragonrider/stormforge/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "1321e608246efb27956d20bc4f7f0bf14619a7b7f0add5d9e89e45534b7a8b63",
+                          "path":  "data/dragon-rider/dragon-rider-store-storm-forge/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "9fb82bb5e691657d7ba475764890d79260aca97355e6023701fa7195bfd6d0f5",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-griffin-seal/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "3e36a37807ec91b15f1dd4511c968bf38b7ec484bb72ac95d60774cd901dcafd",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-griffin-seal/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "f531c5218d521feb4e172b091f8978e59726cde228ab3e9fb97cdc7d16421d66",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-griffin-seal/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "26006ed0a38a8c36dbbbb2524465eb53bb6552c600451cca254da1c9792199ab",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-griffin-seal/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ff269e0ea9a44712f260e7912ab7d66befc0574572f2966c4b9ce5eb1c5aa706",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-griffin-seal/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ff40855abb1365a30348c174a20808acb2420503f8ee3f3d10fd3bce72c0f539",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-griffin-seal/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "9921134b22ff243c6d39da035db7aff7d317e63114031538528c7cc3e6606227",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-griffin-seal/src/main/java/org/dragonrider/awsssm/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ee1f95b6cb4447e43fb3bb5c33037c28f7ace0dd34fba4d4f02a58ff942a9c6b",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-griffin-seal/src/main/java/org/dragonrider/awsssm/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4dd4e467c20bd366dc1c8d4c3f447c2f6747c1d5fcef8e247a39e5c83b46c89d",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-griffin-seal/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d2304ac717e09733b49210812b898a8efb2e3afed154c8fb6ee7d865f19299f1",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-griffin-seal/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "c159be4a8b4964974538b89457ad63603f26f819b617f63a87a9d858d66f5fc7",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-griffin-seal/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "fbc2d22f3f51b04f81a71e5173aee552137699d237277d86d2916f89186a8472",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-griffin-seal/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "3e08a17201e4b5d0a778fd331a7de8db0390849e1f60ab5267e22ad9d9d5ab1c",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-griffin-seal/src/test/java/org/dragonrider/awsssm/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "13f35b94c110644bde02371f6c809d3cf5ee4a6ca938ece834a80f5e806d8dcf",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-griffin-seal/src/test/java/org/dragonrider/awsssm/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "61220c442ac56528690457435d052c08e562d3603385455f2868e0f8c6a8a0b9",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-griffin-seal/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "97b6e3f70ae5101df7cad563026b96173a5e82bdd3ffd334a02bcfa067213541",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "fc127af04c6dd0e939750fc63f1ae691b83dbf78807a3262b3d295272423cdd2",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "97321552d96aa78b9a8001b88efde913b5cf4b6031b42514b71bbe5b8d190fa6",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "fbdd573fec93f9b0822b2fb91c30a678a726ce752405c4256ee8d56b3c06c8be",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/main/config/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "84a1372abf7adbb01da090a88aab5dedad8d27186095f325dc9331b03c229cf9",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d8717b3a2fa540011f5c4de6f72f87ec584a9e2f165f70a74467c6cbd47e0397",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4753c3f03f1a6da1f98de61b77742a268eb5657bfac3e40b2f7a1b3a5acee6da",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "cb24328e9ad8053f4109f0f4d44904acb731a81c3699681b5ecca71e07201d7a",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/main/java/org/dragonrider/phoenixvault/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "110083c5ae2c65c2ac187f2c36e882e11f9b88364a72f1cf4614b01595581ce6",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/main/java/org/dragonrider/phoenixvault/feature/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8c2af9fe8c90cf28efd7fcc86a73c34ea392452dabf981340bccea8a12449a46",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/main/java/org/dragonrider/phoenixvault/property/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "7472e7f369c96a7586871107502a75e3c8e8f7809d2a35ce0d79d3c3be1d6a11",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/site/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "185e3283478e60882787093df413a79f51a8fa51cece54e07a023ae12424faa3",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/site/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d84f2796df398262c37f3581c75536bed5b30a6b85a4ff8b5aac70c76144b6d9",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/site/resources/images/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "691a1d68eea6399db96a989746c8da585c3fcd44c3856579655b1c6fe29f5585",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/site/xdoc/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a363aa31ea821d325008f6f277c54c4542baee21f7061869a57aed6b2dda1b6c",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "66576733602dcd9f96f56ebe80cec896e7ae7bba2d80555d39eacaa0f4641da2",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "0bab79bf2c7d222c89d5f0527c6a958a08d7ef4feee67b2bd41c6bea66cfa62b",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "0441f05b855d44530af57a64d3a73bd7516481a5e71fbd3a115ffbcda041a6a6",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "0acc62e0071e0a8d1b72fecf9c0087aeccb06a4e8e8a5e0e85dcde56dd61e71b",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/test/java/org/dragonrider/phoenixvault/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "f212e6f8b757acf83ced71ec6f0a4915e8d9c341087071c9259df50fba3b7eb1",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/test/java/org/dragonrider/phoenixvault/feature/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "06ff77314f7d168d86e07470b0c8554f5ed371b80acd6edc8ce7a0dcf0e8fd04",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/test/java/org/dragonrider/phoenixvault/property/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4e234a530120b079d69aa1537e93a3308f562e9e8aec87d22057037bdcf08680",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-hold-phoenix-vault/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "756d7cf608e4d0dfa6563c5c16e10c02a93577d0040e926d8698c39eb1973983",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-vault/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "020c87e9baf0d6c2b8e82f7239dd04e684d772853d2d07b0ebbe543309760302",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-vault/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "0f483543710ee660908053183ab62c273015863732849d39834126593e17b1b1",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-vault/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "2d1cf1e2ad66f4d371fb12e9f4fcf62bb337f0cc9ab91b3985d2fa9252822967",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-vault/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4f35b71fd246bcf6328888a0eccddfd0aacbacb62507802058d166fdb13c4d9e",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-vault/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "20142cea01a75e125e4ab84a18b5803ca2fff3f9722c7d9df618483517655d2f",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-vault/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e08319c64b9171368d0dd562e48fd5a93b4c0fc466868cc93fa1ac1f830fc323",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-vault/src/main/java/org/dragonrider/titanvault/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a41da045e3e1c8db750175c2da0a4488d5e40a0c0d1cf66b35a4276c1c629463",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-vault/src/main/java/org/dragonrider/titanvault/mapper/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4d8cd7a58021cc4d82ada6fc69012daf5cf734d0811d45bacc2b1eeba8903aba",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-vault/src/main/java/org/dragonrider/titanvault/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8c54ad92368bf9ae5ad60c1bc582291f35494796569a9f6fff0387d27d442f1c",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-vault/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "fd16add0f1ebce1f6eed51c760b71c7c192db9c1f0c281a5088ed6e6ea0fddf9",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-vault/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "19a657ae4001010ff94b1a704c1876bf698bfdebf4cfcf7993e1921b28aecd6e",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-vault/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8ef73da57bb2cb93c70f01c527915f6e4bde409d44f1c12905d7947f10c68be4",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-vault/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e0fe0453292a627f582a2086eb8dfa66bbf4efb6df078ed4feff289171e96ce2",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-vault/src/test/java/org/dragonrider/titanvault/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ad22c8c37b3b313b16a24d201b61708e41b18c091156b7042746320c2fdabc87",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-vault/src/test/java/org/dragonrider/titanvault/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a0437bce6692728558d6b7dbdde6d180ecd3511ae7c1fe6e35e1c5004830e38e",
+                          "path":  "data/dragon-rider/dragon-rider-store-titan-vault/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "b4426b1d5a7a3c1f65f1eae73c3fd766e9f8b4b207a9dd89b52b89a052ee250c",
+                          "path":  "data/dragon-rider/dragon-rider-store-willow-ledger/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "cbf2927c70f0b8d1da1b6079838cf81c38603f47d11c56b6be0d6cfa07254e8e",
+                          "path":  "data/dragon-rider/dragon-rider-store-willow-ledger/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "b8489fad1cedb9b758cdd3f6803908a2be84719c7fad62e82ff6a393dce602d3",
+                          "path":  "data/dragon-rider/dragon-rider-store-willow-ledger/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "f4f5a446801ddea20d6c1e2efc7ac884877487da72bb94e506be095ce105f9f7",
+                          "path":  "data/dragon-rider/dragon-rider-store-willow-ledger/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "775b9eb40a63b8d04adb4af7589eb57f10692444239dd22954972cb6ea464ba9",
+                          "path":  "data/dragon-rider/dragon-rider-store-willow-ledger/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ce8215f7350805677d0c29d2cdba622c57e364b6d431b4cf3fe492813782b364",
+                          "path":  "data/dragon-rider/dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "079ed0a4e266bac5e6a7b287ba1783c58120bac9ae349841479024cbf16c5246",
+                          "path":  "data/dragon-rider/dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "babd2fb3b900749ce8163cdf490fce51983570adbe70ee3d524450166b3c5294",
+                          "path":  "data/dragon-rider/dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a93dc4691657473d0b6212f29df7e507edcd57d0b1dfec4672858c9849cd8a08",
+                          "path":  "data/dragon-rider/dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/dto/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4b2e6a3ea2316f1d0de3de3150988d58a21f3d84b5dfbdb1d9e394077d236d1b",
+                          "path":  "data/dragon-rider/dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/rowmapper/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "b7d6c4ce727e4fe52cd5f175680012addab2fe8ed30728ea3b1ba0e862243da4",
+                          "path":  "data/dragon-rider/dragon-rider-store-willow-ledger/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d200818f6d049fbb1c809fe7d3b0be18df712f4b810a4a7fe677eb3ef31bee46",
+                          "path":  "data/dragon-rider/dragon-rider-store-willow-ledger/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "c9591e6aa58057b0e459d10c465cc51b9220a26ff3d9820717d3d6d0ff3fec3e",
+                          "path":  "data/dragon-rider/dragon-rider-store-willow-ledger/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "43b82f00d58c8bc9d454247e59606f3e72afc63194d8cbbf4b6ea44e448ceb84",
+                          "path":  "data/dragon-rider/dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4ab51e25194eb80968314709ba53c9012fcb66285921285f41a7ab7af41112ed",
+                          "path":  "data/dragon-rider/dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "55e54065252db8d00920825b38316706e5b89c7b47b026f97bf7a096b3e1c00b",
+                          "path":  "data/dragon-rider/dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "42ddf856691c08d36607122ef9afb5180128624b7d6bad5ffccf258768b97e1d",
+                          "path":  "data/dragon-rider/dragon-rider-store-willow-ledger/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d099a1768462bee0fe734b37e720b45e9f70a454d1096b8349e8ac587c2c8ad4",
+                          "path":  "data/dragon-rider/dragon-rider-store-wyvern-spring/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "b187969691c43d12fdc902db08470a5662c362e6599791c0b15ec55ae3170fef",
+                          "path":  "data/dragon-rider/dragon-rider-store-wyvern-spring/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "5d053ea3e66e18101de98ef47e91d489eed64273ba42711310290c28ea5fcad3",
+                          "path":  "data/dragon-rider/dragon-rider-store-wyvern-spring/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "b81d0f50201d48593e9f8552303e3f141714b54bd5ce8a853929ac18c796f022",
+                          "path":  "data/dragon-rider/dragon-rider-store-wyvern-spring/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "09df2edb0ee2dea552125dfbc469352b507f6855694daa6a05bdf89b062c8c03",
+                          "path":  "data/dragon-rider/dragon-rider-store-wyvern-spring/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "412dc78e5efe97e4e427de898a60880d5389b599981cc71493d74d0dd281a332",
+                          "path":  "data/dragon-rider/dragon-rider-store-wyvern-spring/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8bd7e184b3f9075cd74ec1236c21c1f44a7279482060667432b135bc6d039e7a",
+                          "path":  "data/dragon-rider/dragon-rider-store-wyvern-spring/src/main/java/org/dragonrider/wyvernspring/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "6baf29d83a3270c3b5eda474d3b2ac9435d13502395296952d5e14e34128dc9f",
+                          "path":  "data/dragon-rider/dragon-rider-store-wyvern-spring/src/main/java/org/dragonrider/wyvernspring/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "3b78d919d4b3b346ebb8456b19ac25e7170bb733f9f9401741bfeffff70094e3",
+                          "path":  "data/dragon-rider/dragon-rider-store-wyvern-spring/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "0a7657f2363749f1212e4cfc13893c05be64ecb41a4ceed4372d6ca6bf9a53fa",
+                          "path":  "data/dragon-rider/dragon-rider-store-wyvern-spring/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "1f7cfcc3b2f5d6ddadb49965f65e61f8d4dd0ddbd0cceb7037a1566ab7a31fd6",
+                          "path":  "data/dragon-rider/dragon-rider-store-wyvern-spring/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "b53685e73a5291d3d08886b331b997c3888503da51f1dd37bc1c2572e6174d59",
+                          "path":  "data/dragon-rider/dragon-rider-store-wyvern-spring/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "34803dbeee372aa6aeda2a1c88d819deb7cbd8fabfab67cc1963fa9cdbb29d95",
+                          "path":  "data/dragon-rider/dragon-rider-store-wyvern-spring/src/test/java/org/dragonrider/wyvernspring/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e12bb52ba54e0d4f5f62dcc39127f254cacb9f958557d607a9c6b83ba817bc63",
+                          "path":  "data/dragon-rider/dragon-rider-store-wyvern-spring/src/test/java/org/dragonrider/wyvernspring/configuration/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "3e366113895aa62f4102a4aa537804297d56c3c9bf708ff0c4eb5a1ca51b0c17",
+                          "path":  "data/dragon-rider/dragon-rider-store-wyvern-spring/src/test/java/org/dragonrider/wyvernspring/server/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d91558dbb450994f9d048a6cb1ec1b0a6850281133c5a224dc7dbefdb5f2ab6d",
+                          "path":  "data/dragon-rider/dragon-rider-store-wyvern-spring/src/test/java/org/dragonrider/wyvernspring/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "27cd6eb4a0eb741e78c6881229795820c3808fa30175289d5063fe7986af18bf",
+                          "path":  "data/dragon-rider/dragon-rider-store-wyvern-spring/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "44e7f2cd4caae69e431aaff8540fecc31af2c3dbcadaf55bac33e096509dc4e3",
+                          "path":  "data/dragon-rider/dragon-rider-strategy-oracle-brew/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d36d32f9da44fdd7e1da55d3978022df479587bc82796beb84376ee9ed655b69",
+                          "path":  "data/dragon-rider/dragon-rider-strategy-oracle-brew/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d5626ab6ad76166a2fdf54817e4194f32c28367c3cdb1fc450aba962c8092c28",
+                          "path":  "data/dragon-rider/dragon-rider-strategy-oracle-brew/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "bf1c683ef396833754904fa1033a4b7b7a0beb1ee81de16df844a820247234c6",
+                          "path":  "data/dragon-rider/dragon-rider-strategy-oracle-brew/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "09721b4b0f088db53719c0650e438f115efd59dc744cfcedc7de91306208270b",
+                          "path":  "data/dragon-rider/dragon-rider-strategy-oracle-brew/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "041b266acb416044bd5798f4e1d699940eb4d0f116301c4389c210a1a21b3659",
+                          "path":  "data/dragon-rider/dragon-rider-strategy-oracle-brew/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e5894712101c47b51e0c5fe5d145598c70150895ee698aff1ccd108aef28d94b",
+                          "path":  "data/dragon-rider/dragon-rider-strategy-oracle-brew/src/main/java/org/dragonrider/oraclebrew/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "961a3b12af7973ee4328811bc204a450b1b7208807fdcc49ef6dda06c5acca33",
+                          "path":  "data/dragon-rider/dragon-rider-strategy-oracle-brew/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "b6e619e37d1bf10a7ca8c9d3d6442bb2b663bba133f53a94208c0dcb20d0fae7",
+                          "path":  "data/dragon-rider/dragon-rider-strategy-oracle-brew/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "b3a6a0560ce9b669fffe30ce23d1a6e9b2ea5048fa759772e36adf12fc2cc784",
+                          "path":  "data/dragon-rider/dragon-rider-strategy-oracle-brew/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "045dc4c42f1b6b9f8d191058b4b4855b5bdd4b5f77d3e0ff8593b9d05834b998",
+                          "path":  "data/dragon-rider/dragon-rider-strategy-oracle-brew/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "9cc030a980c7942166362aeb7592636b9cde2584025f7ef2fa1f3bc822831665",
+                          "path":  "data/dragon-rider/dragon-rider-strategy-oracle-brew/src/test/java/org/dragonrider/oraclebrew/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ad081867a937ced0c990d3c6bd8e86983ed75b1aad5eb5ee580f404cee59e104",
+                          "path":  "data/dragon-rider/dragon-rider-strategy-oracle-brew/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "c5fc8285e8bd35a32907e178d77a09cd56b2a4b5895876c8a5cf45b002d5f797",
+                          "path":  "data/dragon-rider/dragon-rider-strategy-oracle-brew/src/test/resources/META-INF/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4ad0651e46603a5045ef9d08d52cb6d3b9473745317b4fcbbfc78c96b1945287",
+                          "path":  "data/dragon-rider/dragon-rider-test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "7e416eeda60d03fd56fd05b9a48a0970adc1c8bd6258664aa7a2a661e043d377",
+                          "path":  "data/dragon-rider/dragon-rider-test/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e8e4d6b1da9aff9cd57bd01b265f52a910550bb6192da17a526af99d498bf622",
+                          "path":  "data/dragon-rider/dragon-rider-test/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "f028b74a5f0094f63f384b42077cafc6247bb2f13b2ce4922a74026eb00af051",
+                          "path":  "data/dragon-rider/dragon-rider-test/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "85c404c19c94618019935b93e277a35c36c21a054322c0e459cd293b416a270e",
+                          "path":  "data/dragon-rider/dragon-rider-test/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "6d3d585443305b3516cf84d03f8985b82668e85a908c6d7be91f1c22c28b7800",
+                          "path":  "data/dragon-rider/dragon-rider-test/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "45e114ce363614bf34a3064e0115f8054ef069c405a038b6709b4202aea5d976",
+                          "path":  "data/dragon-rider/dragon-rider-test/src/main/java/org/dragonrider/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d54849c3814d6501d8d88d6fbea6c5fa05320aac3719530d3f5b99773dbecf67",
+                          "path":  "data/dragon-rider/dragon-rider-test/src/main/java/org/dragonrider/test/audit/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "26d777152c52ffddd26d36f9c648151a94b0a4c11d2774e74324194c5d034d95",
+                          "path":  "data/dragon-rider/dragon-rider-test/src/main/java/org/dragonrider/test/cache/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "932879d7e1d68bb2e4f1bc44f5954bf9750e2b2d67001fb35e6ad05f94db35b0",
+                          "path":  "data/dragon-rider/dragon-rider-test/src/main/java/org/dragonrider/test/propertystore/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "c9aae5d91da13c1b956f292f95a5685e848c1125fee1c593ae1f25c97aa378ef",
+                          "path":  "data/dragon-rider/dragon-rider-test/src/main/java/org/dragonrider/test/security/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "f5a817093dcb36ebec102795f65941a8bd5afde693aded300cfb37be52bb43fe",
+                          "path":  "data/dragon-rider/dragon-rider-test/src/main/java/org/dragonrider/test/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "afaafe44883a87a41ce510852d17d74214fb29bbc5a211ffa0c6a3943674813f",
+                          "path":  "data/dragon-rider/dragon-rider-test/src/main/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "9009428058f8dad89217246d16e0b399772020a7a05a1c546eadb32814872551",
+                          "path":  "data/dragon-rider/dragon-rider-test/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e063b9c205269f622a92b923775c711443fa1d8bd7ccc1d1aeb0c779c16a4045",
+                          "path":  "data/dragon-rider/dragon-rider-test/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "5d77c1fd5f62a5c375f008f50b5825ccc38f4d63effeabaaffbe72297447974d",
+                          "path":  "data/dragon-rider/dragon-rider-test/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "3eac0887e52f64ae57ef47831f3d9dbfe4e114c17ac79d569bbf631d67833d40",
+                          "path":  "data/dragon-rider/dragon-rider-test/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "eab037b4567e09c749234dc1bc9b7b6dae8b6b2e4afc13e7c04d602a95afe379",
+                          "path":  "data/dragon-rider/dragon-rider-test/src/test/java/org/dragonrider/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "f1fcda0cceec15e6c66410de087dea6ca504ac82b3a543eebc4a889ca2a20526",
+                          "path":  "data/dragon-rider/dragon-rider-test/src/test/java/org/dragonrider/test/security/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "600bc628ba6ea6a25547aa5d693a7d54a088fae647f3ec67fc72b456ff9ea093",
+                          "path":  "data/dragon-rider/dragon-rider-test/src/test/java/org/dragonrider/test/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "dcf12cd5124a14906a21c4a6dcc215eb24f7333183f9335f78f89b79f1f071ec",
+                          "path":  "data/dragon-rider/dragon-rider-utils-json/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "5437e9a82a0f469bb93e640b3f87cc72aeaa9d8ff76d1b40cdb3f971a35b01cf",
+                          "path":  "data/dragon-rider/dragon-rider-utils-json/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "6930c87ecac76d8d67dcb432da977d18965a019f0a355f26baa7ca1218f800ab",
+                          "path":  "data/dragon-rider/dragon-rider-utils-json/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ed7a2ff13168ced4444b929e44f01bcf72c2447336de286a421d0a1d1ac2856d",
+                          "path":  "data/dragon-rider/dragon-rider-utils-json/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "2cfc17984248e288f15304f6e44c5b61ae82426dda2c6ff1c1263533e0fb3126",
+                          "path":  "data/dragon-rider/dragon-rider-utils-json/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "207adf347f5948b280aec1d88dff13905ef1c03cd2675fc7a3ed19564a4a039f",
+                          "path":  "data/dragon-rider/dragon-rider-utils-json/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "46a9adfc75be4d00d325f32de957e0aae84b981ae808e23dfa40d9d73112952b",
+                          "path":  "data/dragon-rider/dragon-rider-utils-json/src/main/java/org/dragonrider/utils/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "7c156a6c27cf376b22145a91a2cda3cf335e6e514964f2bc75525e1fa174afdd",
+                          "path":  "data/dragon-rider/dragon-rider-utils-json/src/main/java/org/dragonrider/utils/json/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "cc60c3ae6bee23b5a7039a3b1a875dde3eb82924b309cb1fde9ed227cc1032ee",
+                          "path":  "data/dragon-rider/dragon-rider-utils-json/src/main/java/org/dragonrider/utils/mapping/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "84a72bfcb3d862bc9bac2c1d0f5617d6f6a6875c94554342e07f41a3ba24cce6",
+                          "path":  "data/dragon-rider/dragon-rider-utils-json/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "9530bf790e721fdf2b86949c856b19ba36f1043d9ab5986b02049a96f030cccc",
+                          "path":  "data/dragon-rider/dragon-rider-utils-json/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "cfb066d3fcbe77032e6e0d3f9c2498a62aabfc66ed21c237d533d0704542d39f",
+                          "path":  "data/dragon-rider/dragon-rider-utils-json/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "0639ae6a9c332e933df822b829cd6326b3d5e3aa028db758c181cf834170d7e6",
+                          "path":  "data/dragon-rider/dragon-rider-utils-json/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "43edc3800ab1f9065b5cddd5e2796a9f3fd53058b9917f853aef6cddc54caec9",
+                          "path":  "data/dragon-rider/dragon-rider-utils-json/src/test/java/org/dragonrider/utils/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "f786ce73fb30ffbd9dea79b1b0fbf88df7088cd4cf4641b1311f09a95bde5b6b",
+                          "path":  "data/dragon-rider/dragon-rider-utils-json/src/test/java/org/dragonrider/utils/json/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "92268616cebebbf20bfc19025d4318a1f9c28528657572bd1c63ad2dff5084f3",
+                          "path":  "data/dragon-rider/dragon-rider-utils-json/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8a3dd303bc88a8fbee3490b3d635d96bc98d4616843b9b6e68ea9922d7b30823",
+                          "path":  "data/dragon-rider/dragon-rider-web/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8987c8ce2999e3500634ad95d1a98b7712dee946c202aa5cf0fa51807201f435",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "c28d4ed4b0c2c61c4758ffe86953e6bf14ee90b6c98b06640ddee682427f4a23",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "344e98bf7a308d407e046a6c9c675f7a99f6b76f2d6344984374fdf91d23d0d0",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "5cc13f6903edcdc353756e0205017ba9eda6e11ecd4dcc58518d39c883ff3915",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "9a51d457aa459a1aa44b3f9a5cf47c3733630d0f2a81d6b5c0ff3a3144b309a7",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a2996fbcb01b3540495232f16b58e510633f5ffe35a202de3ecf0b26915b685d",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/java/org/dragonrider/web/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a8546ac765eaf0ef58cd608f40b7e345f01e84197d4ba4310d48f0e0bd472cfb",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/java/org/dragonrider/web/bean/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "c64e0deac94563274436b11dfbc6a024baf882e6ad41180dc5a4e3ad5320bc8b",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/java/org/dragonrider/web/console/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "f16307606530bf74fa3f0f643b76106be6a96033132a20878acf295bd53c3ce3",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/java/org/dragonrider/web/controller/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "26f82fa69a11e85e8a13e23a9a7c8981ce45f57fd71241751d1242c9f40cb716",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/java/org/dragonrider/web/embedded/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "39546d012c9a144c9d32c95cc87b9f357e59a335f26fd41cb121b174c6d9e3be",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/java/org/dragonrider/web/taglib/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "025a173b0e7593d93046ae1e1bce18b9e7e1c511e40b04883f451ab386e536dd",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/java/org/dragonrider/web/thymeleaf/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "094088aadcfced4a5001f22d578d4f924096d45db0727f87ffac0e5446c09a2f",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/java/org/dragonrider/web/utils/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a7050825688ca96aa9965a4ef8c89b508769c5ddc2a663989b25c6957a8c4c87",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "6690434ccc772e2f6db7e8145dc141f458092cf9d2b3c72980a96b9ed535a2c2",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/resources/META-INF/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "adeac86c1bdeb52e03798645a024fe61c557f7c719a5f6d3a9dc8023011c3de3",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/resources/META-INF/tags/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "cb497f38778967e2f340aa0cd08abb4829437cded7d6b69438203e6bef012a37",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/resources/static/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "fb1d4241a71b554ab8f621be5b81a933729070e990b4d956ae0f285d26ed98de",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/resources/static/css/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ec577718a323f6939f95a39567ff9cbfe92a27788ac06cf83a82968a6e9ca273",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/resources/static/font/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e286b9a7286ff1f06bfebbf72fa6dba3487596b886fbd53c102dee25177c9787",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/resources/static/img/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "40705814200faa9a376de1c560cde19c4227574a75b6f8debc64f8ec154fd9ef",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/resources/static/img/db/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "33f9d63616c7b32643d17c779a109619fe6353f11f9670addf998697a1706e72",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/resources/static/img/flags/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "839a47432f8484731cb9f70e5844c999cbefcef0fbb0ba323400a966bc38260f",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/resources/static/img/icons/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "97b55fae97defddf04b61feb6523319c62603017c6e0b5165ee5b6573f8473e5",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/resources/static/img/secu/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "531f892a2697961fec6cb7a1cbd919e910dc0d8c4dfd55043849f05288c71639",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/resources/static/img/strategy/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "62771083eb161cf7c5ddc352d648e035e91e66de40c0c30cc1875abef8761518",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/resources/static/js/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e33d8d10315d40fa066ce4b1e3e0407471b966bd091fbe0508b494b641657a82",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/resources/static/js/jqplot/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "514b85feee5d382dc0528ff2cb6abe450b5b1ddd7f639f650b2cc055e003ed5e",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/resources/static/js/jqplot/plugins/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "464093b9ebf68067ea1e658c60daa3ed5670842ee37d70369416671c5ae2b5ca",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/resources/static/js/jquery/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "db9d0c1f735afccee8b2e237eeb3ae5651a54a4431066f93fad9ecaac2c90031",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/main/resources/views/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4e82cd6b6143db8d054386565d670f29a27f61f811528335d2c86c8014131c1f",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "110eba44d09e71368b5e2d9936ec9f959016ac905041002149b8f84c9289c035",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "89c988846f0faa2268292dbaf2bc501ef14c4a22cda874d1312a298a5a458bd1",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "b4625a8fae4c21f7966fad3e73672d92571148472a3f56c70a647de72032e29b",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ac7b5bcb5aa1f0a79220424ecca1f4bdf6edfe8dfddd81dae89d067a4e7f70e3",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/test/java/org/dragonrider/web/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "c9f4148683f34bfcf9762e46c549cb9ece9ad60dafcdb5746b72f3f483d6e410",
+                          "path":  "data/dragon-rider/dragon-rider-web/src/test/java/org/dragonrider/web/taglib/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "6576d9b9d0f329a8f84af9cd63c530b90b272b467650c48c3552425c58559d87",
+                          "path":  "data/dragon-rider/dragon-rider-webapi/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "3f038c261623f6d95801b11382dfdc21b87693a25627f34c2b709a702708deca",
+                          "path":  "data/dragon-rider/dragon-rider-webapi/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4f784294a7694acba8ac54bca5fe0da3f3a6ff1f1d24c072ec22cc728a488b15",
+                          "path":  "data/dragon-rider/dragon-rider-webapi/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4dbe29b83083b589ca6442a6acdd27c56e4a099764a8b484fa3c05b25c07b7b1",
+                          "path":  "data/dragon-rider/dragon-rider-webapi/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "488d109f0b894f00b2838c4d3681c4bb457023c18a32efaa551d41fb5e9dddc2",
+                          "path":  "data/dragon-rider/dragon-rider-webapi/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "aa0ae7dbe58bb6b9f1743d79c32fb8a8e346ad9616c7e3355fc209c3d9c9d6cd",
+                          "path":  "data/dragon-rider/dragon-rider-webapi/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "2d875d3c1f12c7ad6b0cf47eee1086aafb98b06860e555f376c3bca2bca23429",
+                          "path":  "data/dragon-rider/dragon-rider-webapi/src/main/java/org/dragonrider/web/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8268a5755d295fb4bda3be1c6640b6305cd00393240bc4dffcabd7a82f7a00e7",
+                          "path":  "data/dragon-rider/dragon-rider-webapi/src/main/java/org/dragonrider/web/api/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "d6257018f2ea455894bac33424f439450fc44bc20de8feaf198aa68e8ef7bc2a",
+                          "path":  "data/dragon-rider/dragon-rider-webapi/src/main/java/org/dragonrider/web/api/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e79d5d1cd0c68d7d54d2926ce042817ddb24d06635775220bfe056ae8fb66144",
+                          "path":  "data/dragon-rider/dragon-rider-webapi/src/main/java/org/dragonrider/web/api/resources/domain/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ed1db32e257343fa74a7d244c735f1d5093d61442359228de08d556c1958294b",
+                          "path":  "data/dragon-rider/dragon-rider-webapi/src/main/java/org/dragonrider/web/api/security/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "8978d0c2eb84047b35fb990f3e9b01ab69bf764ba85c0759c137c75d978de146",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "399c725a5a31ec912f17fb5a2ff1392625f4b36df4ad27c7af13c78d72710411",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "6e71813367e4caeeb4013a6fa710cbdfeb56418fe3e9d5ccf56a248c534b40ea",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/main/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "54b2c8232067be5ab1eb811fc8a9d2c3bc2659716128044f8471a3f81be9a7ad",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/main/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "eeb1c886c1c0e7489c69418d4292c59de48af068cbe61347eaead9be6805fd1e",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/main/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "f99f2128a8401049d17ba308ef5c75dd8f0011fd7f51922f6bdce46c92506c34",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "3ed944a4d02f352e8e3cdf0ea9aff65beb10cbfea7955c5404940a7e71a7f875",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "7bcf3bf155dff9e5cb4ffd9333f14b8ef0150f16482a441c9c1457e4cbdedb74",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web/api/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a30d03c0a6004f0ba41d30b5a4c226290b121bd08899ad86d1d2f0069cabde01",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web/api/filter/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "32c846fb67ca8ad6103eb9421d973eab5a5a90cc2a038a3f918a8bc98ed5e5b9",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web/api/security/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "998626e8a8e25d6f71e96488f46dd3206b6d3b0b6cb2070159febc807a566347",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web/api/utils/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "e147fde8a77663952bac71eb067254e8374a338a242698bf6ba15f75e1ae44e8",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web/jersey2/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a895ac18186e74e9ecac66c1a9aa4a33b50a4bb0fe108e250568fd945f3d1915",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web/jersey2/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "43b09c108e279463abbd607d99c9b54bcd0bfa292e771d5d3b40777951a8c6ac",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "18c93e0b852c05cee77c1214e237f9918e3ed99bca1b4e7e04afc3c5dc9ff2c9",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/test/java/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a2ba5fc3e309f8097cea803e51731f4c5953985def0b6186af60b25787ef66af",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/test/java/org/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "ab3ede7f147f031964037aac83ddd18e5492895406dcff17b40dc1bfa3bc339a",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "eb7a93c4758356625662ffaae13e24f1c943659a67abd68629abf3832c7b67d5",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "a679495834cdaf53fb38c2dcb74038556281ba322b8c46268f52b07352af97f3",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web/api/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "0da0fbdfbe7e27e3e2d5cf417007a47ddc8bcb653a593eac48b6e7761d9c7423",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web/api/test/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "3e0e01619836a06c6f3e9680c9aba40e6d89e3f0c4c7a6b7c68d2bb94310a163",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web/api/test/embedded/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "fac865735cda8d6d07cba6d78be7d5df0ec3471926f03cdfb81d092932deeedc",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web/api/test/filter/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "2b94b9dcf555834cbe60ef49cd91ab138fbfbe87c012522876c878211a9cae7e",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web/api/test/it/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "16557ccf17b36f177147456b5bde42d9d8455269ea6484933d5f510e69b438fa",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web/store/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "9002871d7f7abd8a5cb14768c0e5be17209bcf5135083b71ead48045eb8377d8",
+                          "path":  "data/dragon-rider/dragon-rider-webapi-gryphon-codex/src/test/resources/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "5e85564a4752d3b8075274041d61dd095bd39ad80e96d67678464b335d87ed32",
+                          "path":  "data/dragon-rider/src/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "4cdb2966360bca8fef112f65febf1696bc1f9cf4708f2e81cfa8bbae843c03a5",
+                          "path":  "data/dragon-rider/src/license/AGENTS.md"
+                      },
+                      {
+                          "sha256":  "fa8a9cabf36d7190019480f5faf92891e426e689f1e52121c2258681f5442e58",
+                          "path":  "data/dragon-rider/src/license/apache_v2/AGENTS.md"
+                      }
+                  ],
+    "prior_task_keys":  [
+                            "schema_version",
+                            "task_1",
+                            "task_2",
+                            "task_3"
+                        ]
+}

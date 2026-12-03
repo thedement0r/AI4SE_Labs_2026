@@ -1,0 +1,89 @@
+{
+    "answer":  "The configuration never requests SQL table creation. In this repository, autoCreate(true) enables creation of missing feature records when a feature lookup throws FeatureNotFoundException; it only sets a boolean. It does not create database tables or the MySQL database. audit(true) enables auditing and also does not create tables. A missing-table SQL error will not be repaired by autoCreate: TreasuryLedger only converts EmptyResultDataAccessException (no matching row) into FeatureNotFoundException, while SQL grammar errors propagate.\n\nCreate the schema explicitly before exposing the configured DragonRider instance to requests or audit writes. One clear Kotlin arrangement, keeping your existing DataSource construction, is:\n\nval featureStore = TreasuryLedger().apply { setDataSource(source) }\nval propertyStore = CustodyLedger().apply { setDataSource(source) }\nval auditStore = AuditLedger(source)\n\nfeatureStore.createSchema()\npropertyStore.createSchema()\nauditStore.createSchema()\n\nreturn DragonRider().apply {\n    relicVault = featureStore\n    propertiesStore = propertyStore\n    eventRepository = auditStore\n    audit(true)\n    autoCreate(true) // Optional policy for missing feature records.\n}\n\nAlternatively, after assigning all three stores, DragonRider.createSchema() delegates to their createSchema() methods. Run initialization before feature reads or other application traffic. The feature store creates FEATURES, CUSTOM_PROPERTIES and ROLES tables; the property store creates PROPERTIES; the audit store creates AUDIT. With the default query builder their full names are DRAGONRIDER_FEATURES, DRAGONRIDER_CUSTOM_PROPERTIES, DRAGONRIDER_ROLES, DRAGONRIDER_PROPERTIES and DRAGONRIDER_AUDIT. The methods check for table existence first; they are not schema-version migrations or a cross-instance startup coordination mechanism. For production, provision the matching schema once using reviewed database migrations and keep schema changes under version control.\n\nConfirm the URL in spring.dragon-rider.datasource.url points to the intended existing MySQL database, and that this DataSource\u0027s credentials have the required table-creation privileges if you initialize at runtime. Other application tables can use a different DataSource/database. The driverClass property in the supplied code is read but never used to configure anything: the code instantiates MysqlDataSource directly, so changing that property alone does not add table creation.\n\nThe repository also includes dragon-rider-core/src/main/resources/schema-ddl.sql as a schema reference. Do not execute it unchanged on an arbitrary MySQL configuration: it uses double-quoted identifiers and the generated JdbcQueryBuilder DDL itself warns it is not portable to every database. Adapt/validate the DDL for the target database and match the query builder\u0027s prefix, suffix and schema settings. The inspected createSchema tests use HSQLDB; they do not establish MySQL 8 compatibility.\n\nThe missing initialization call is established by the code, but the question does not supply the failing SQL or nested SQLException. Inspect those to confirm whether this particular BadSqlGrammarException means a missing table, a wrong database/table name or a DDL syntax issue. The source does not establish a Connector/J 8.0.30 bug, and there is no evidence here supporting a driver downgrade.",
+    "source_files":  [
+                         "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+                         "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java",
+                         "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/CustodyLedger.java",
+                         "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/AuditLedger.java",
+                         "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+                         "dragon-rider-core/src/main/resources/schema-ddl.sql",
+                         "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store/WillowLedgerStoresCreateSchema.java"
+                     ],
+    "evidence":  [
+                     {
+                         "path":  "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+                         "start_line":  521,
+                         "end_line":  540,
+                         "claim":  "autoCreate only sets policy for missing feature creation."
+                     },
+                     {
+                         "path":  "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+                         "start_line":  432,
+                         "end_line":  451,
+                         "claim":  "Lookup autocreation is triggered by FeatureNotFoundException and creates a disabled feature record."
+                     },
+                     {
+                         "path":  "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+                         "start_line":  561,
+                         "end_line":  563,
+                         "claim":  "audit(true) sets auditing policy, without creating tables."
+                     },
+                     {
+                         "path":  "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+                         "start_line":  774,
+                         "end_line":  783,
+                         "claim":  "Explicit facade createSchema delegates to feature/property/event storage."
+                     },
+                     {
+                         "path":  "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java",
+                         "start_line":  110,
+                         "end_line":  120,
+                         "claim":  "Only empty result errors are converted into feature-not-found; grammar exceptions are not caught here."
+                     },
+                     {
+                         "path":  "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java",
+                         "start_line":  403,
+                         "end_line":  414,
+                         "claim":  "Feature store explicitly creates missing feature/custom-property/role tables."
+                     },
+                     {
+                         "path":  "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/CustodyLedger.java",
+                         "start_line":  214,
+                         "end_line":  218,
+                         "claim":  "Property store explicitly creates missing properties table."
+                     },
+                     {
+                         "path":  "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/AuditLedger.java",
+                         "start_line":  83,
+                         "end_line":  93,
+                         "claim":  "Audit constructor assigns DataSource; separate createSchema creates audit table."
+                     },
+                     {
+                         "path":  "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+                         "start_line":  54,
+                         "end_line":  154,
+                         "claim":  "Default prefix and table-name methods yield DRAGONRIDER_ table names."
+                     },
+                     {
+                         "path":  "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+                         "start_line":  158,
+                         "end_line":  255,
+                         "claim":  "Generated DDL covers all five tables and comments explicitly limit database portability."
+                     },
+                     {
+                         "path":  "dragon-rider-core/src/main/resources/schema-ddl.sql",
+                         "start_line":  1,
+                         "end_line":  54,
+                         "claim":  "Reference SQL contains all five tables and uses double-quoted identifiers."
+                     },
+                     {
+                         "path":  "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store/WillowLedgerStoresCreateSchema.java",
+                         "start_line":  64,
+                         "end_line":  115,
+                         "claim":  "Inspected tests explicitly call createSchema and use HSQLDB, including an explicit schema case."
+                     }
+                 ],
+    "limitations":  [
+                        "No MySQL instance or complete nested SQL exception was supplied; the screenshot URL was not used as evidence. Diagnosis distinguishes a proven missing initialization step from the unconfirmed precise cause of the reported exception. Repository tests were inspected but not executed."
+                    ]
+}

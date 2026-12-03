@@ -1,0 +1,22 @@
+﻿[
+    {
+        "command":  "rg -n -H -C 1 \"style.css|bootstrap|DataTables|stylesheet\" data/dragon-rider/dragon-rider-web/src/main/resources/static/css/AGENTS.md",
+        "working_directory":  "C:\\Users\\Dima\\Desktop\\mAIN\\ZS\\SE4AI\\du9\\AI4SE_Labs_2026\\Week_09_LargeRepository",
+        "started_at_utc":  "2026-12-03T12:20:13.9067981+00:00",
+        "exit_code":  0,
+        "output":  [
+                       "data/dragon-rider/dragon-rider-web/src/main/resources/static/css/AGENTS.md-2-",
+                       "data/dragon-rider/dragon-rider-web/src/main/resources/static/css/AGENTS.md:3:Console styling and bundled Bootstrap, datetime picker, DataTables, and Font Awesome styles.",
+                       "data/dragon-rider/dragon-rider-web/src/main/resources/static/css/AGENTS.md-4-",
+                       "--",
+                       "data/dragon-rider/dragon-rider-web/src/main/resources/static/css/AGENTS.md-6-",
+                       "data/dragon-rider/dragon-rider-web/src/main/resources/static/css/AGENTS.md:7:- [bootstrap-datetimepicker.min.css](bootstrap-datetimepicker.min.css) — Packaged console/library stylesheet.",
+                       "data/dragon-rider/dragon-rider-web/src/main/resources/static/css/AGENTS.md:8:- [bootstrap-responsive.min.css](bootstrap-responsive.min.css) — Packaged console/library stylesheet.",
+                       "data/dragon-rider/dragon-rider-web/src/main/resources/static/css/AGENTS.md:9:- [bootstrap.min.css](bootstrap.min.css) — Packaged console/library stylesheet.",
+                       "data/dragon-rider/dragon-rider-web/src/main/resources/static/css/AGENTS.md:10:- [dashboard.css](dashboard.css) — Packaged console/library stylesheet.",
+                       "data/dragon-rider/dragon-rider-web/src/main/resources/static/css/AGENTS.md:11:- [font-awesome-3.2.1.css](font-awesome-3.2.1.css) — Packaged console/library stylesheet.",
+                       "data/dragon-rider/dragon-rider-web/src/main/resources/static/css/AGENTS.md:12:- [jquery.dataTables.min.css](jquery.dataTables.min.css) — Packaged console/library stylesheet.",
+                       "data/dragon-rider/dragon-rider-web/src/main/resources/static/css/AGENTS.md:13:- [style.css](style.css) — Packaged console/library stylesheet."
+                   ]
+    }
+]

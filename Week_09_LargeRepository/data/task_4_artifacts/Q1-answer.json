@@ -1,0 +1,44 @@
+{
+  "question_id": "Q1",
+  "csv_record_index": 1,
+  "answer": "HeraldServlet constructs the configured RuneProvider itself with Class.forName(className).newInstance(); it does not obtain the Spring-managed DragonRoost bean. Consequently, @Component and @Autowired on the separately created object do not cause its DragonRider field to be injected. Keep one Spring-managed DragonRider and supply that instance to the console. For example, create HeraldServlet as part of Spring configuration, call servlet.setDragonRider(dragonrider), and register that configured servlet at /dragon-rider-console with load-on-startup 1. Its init method skips provider construction when the field is already populated. Ensure the servlet container uses this configured instance, rather than also creating an independent instance through the old web.xml declaration. Alternatively, retain the provider configuration and explicitly bridge its getDragonRider() to the already initialized Spring application context. Changing only the DragonRider bean id will not solve the lifecycle mismatch. The other console class, DragonRiderServlet, uses a public static getInstance() provider convention; that convention should not be confused with HeraldServlet's no-argument construction in this snapshot.",
+  "evidence": [
+    {
+      "path": "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/HeraldServlet.java",
+      "start_line": 113,
+      "end_line": 138,
+      "claim": "Provider constructed reflectively only when no DragonRider has been supplied."
+    },
+    {
+      "path": "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/HeraldServlet.java",
+      "start_line": 394,
+      "end_line": 396,
+      "claim": "Public setter allows supplying the existing Spring-managed instance before initialization."
+    },
+    {
+      "path": "dragon-rider-core/src/main/java/org/dragonrider/web/RuneProvider.java",
+      "start_line": 30,
+      "end_line": 37,
+      "claim": "Provider contract returns a DragonRider instance."
+    },
+    {
+      "path": "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleConstants.java",
+      "start_line": 202,
+      "end_line": 206,
+      "claim": "Embedded provider init parameter is runeprovider."
+    },
+    {
+      "path": "dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderServlet.java",
+      "start_line": 144,
+      "end_line": 163,
+      "claim": "Other console uses static getInstance(), unlike HeraldServlet."
+    }
+  ],
+  "execution_started_at_utc": "2026-12-03T12:17:43.312Z",
+  "execution_finished_at_utc": "2026-12-03T12:18:27.713Z",
+  "execution_time_seconds": 44.401,
+  "limitations": [
+    "Spring lifecycle diagnosis and integration advice are inferred from the verified servlet construction and injection paths; no application was run.",
+    "One query used a nonexistent guessed module path; another had a regex escaping error. Both were retained in the command log and refined. One broad keyword result was truncated; decisive initialization/setter evidence was retrieved again with a focused query."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "question_id": "Q4",
+  "csv_record_index": 4,
+  "answer": "The shown configuration never calls the schema-creation API. autoCreate(true) enables creation of missing feature records; it does not create database tables. DragonRider.getFeature() first queries the store and handles FeatureNotFoundException by inserting a disabled feature when autocreate is enabled. Missing tables can fail at the SQL query before that mechanism can help. After assigning the feature, property and event stores, explicitly call dragonrider.createSchema() before returning the bean (or use @Bean(initMethod = \"createSchema\") on that factory method). The facade delegates to each configured store's createSchema(); TreasuryLedger creates the feature, custom-property and role tables, CustodyLedger creates the property table, and AuditLedger creates the audit table if absent. For example, the end of the factory can be: dragonrider.audit(true); dragonrider.autoCreate(true); dragonrider.createSchema(); return dragonrider. An alternative is to provision the matching tables through a database migration before the application uses the stores. schema-ddl.sql documents the structure, but its quoted identifiers and the generated DDL should be checked for the target MySQL configuration; the query-builder comments explicitly warn that generated CREATE TABLE SQL is not universal. The URL must select the intended existing database and the account needs the relevant privileges. Creating tables does not create the MySQL database itself. The driverClass field is read but never used by the shown factory, which directly constructs MysqlDataSource; this alone does not establish a driver fault. Without the failing SQL and nested SQLException/SQLState, BadSqlGrammarException cannot establish the exact database error. If it persists after provisioning, inspect those details to distinguish missing/wrongly named tables, the selected database and actual SQL syntax problems.",
+  "evidence": [
+    {
+      "path": "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+      "start_line": 527,
+      "end_line": 540,
+      "claim": "autoCreate only sets the feature-autocreation flag."
+    },
+    {
+      "path": "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+      "start_line": 432,
+      "end_line": 445,
+      "claim": "Missing-feature handling inserts a feature after a store read; it is not DDL."
+    },
+    {
+      "path": "dragon-rider-core/src/main/java/org/dragonrider/DragonRider.java",
+      "start_line": 774,
+      "end_line": 784,
+      "claim": "Explicit createSchema delegates to all three configured store types."
+    },
+    {
+      "path": "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/TreasuryLedger.java",
+      "start_line": 403,
+      "end_line": 415,
+      "claim": "Feature, custom-property and role tables are created if absent."
+    },
+    {
+      "path": "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/CustodyLedger.java",
+      "start_line": 214,
+      "end_line": 219,
+      "claim": "Property store creates its table."
+    },
+    {
+      "path": "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/AuditLedger.java",
+      "start_line": 83,
+      "end_line": 94,
+      "claim": "Datasource constructor only stores datasource; explicit createSchema creates the audit table."
+    },
+    {
+      "path": "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store/WillowLedgerStoresCreateSchema.java",
+      "start_line": 87,
+      "end_line": 99,
+      "claim": "Existing test explicitly invokes schema creation."
+    },
+    {
+      "path": "dragon-rider-core/src/main/java/org/dragonrider/store/JdbcQueryBuilder.java",
+      "start_line": 158,
+      "end_line": 174,
+      "claim": "Generated DDL is separate and documented as not portable to all databases."
+    },
+    {
+      "path": "dragon-rider-core/src/main/resources/schema-ddl.sql",
+      "start_line": 2,
+      "end_line": 42,
+      "claim": "DDL resource documents the five table names and quoted identifiers."
+    }
+  ],
+  "execution_started_at_utc": "2026-12-03T12:20:57.519Z",
+  "execution_finished_at_utc": "2026-12-03T12:21:57.040Z",
+  "execution_time_seconds": 59.521,
+  "limitations": [
+    "No MySQL instance or application was run, and the original question contains neither failing SQL nor nested database error. Missing explicit schema creation is verified; the exact exception cause remains unconfirmed.",
+    "Several combined search outputs were truncated; decisive facade, missing-feature and explicit-test-call evidence was retrieved again with focused queries."
+  ]
+}

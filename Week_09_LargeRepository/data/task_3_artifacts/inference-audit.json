@@ -1,0 +1,18 @@
+{
+    "session_id":  "01a23b86-062a-7072-a2d4-3b9df05e17cb",
+    "usage_payload_field_names":  [
+                                      "thread_id",
+                                      "turn_id",
+                                      "session_id",
+                                      "root_turn_id",
+                                      "response_id",
+                                      "usage",
+                                      "turn_token_usage",
+                                      "thread_token_usage"
+                                  ],
+    "timing_field_paths":  [
+
+                           ],
+    "inference_time_available":  false,
+    "check":  "Recursively inspected field names in current-session token_usage_record and whole-turn task timing events, without emitting message/reasoning text."
+}

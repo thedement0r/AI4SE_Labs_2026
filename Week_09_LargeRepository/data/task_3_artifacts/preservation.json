@@ -1,0 +1,9 @@
+{
+    "previous_task_serialization_sha256":  {
+                                               "task_1":  "509c15897a54a27b13eb10a09c2b5d2189184387f893728a433d2ef0bbeb88f9",
+                                               "task_2":  "edab629d0d8bf9ee56b31ac5a9572e6ba0c9a27b2913f431dbcfb768157e5f2b"
+                                           },
+    "results_sha256":  "C48D371547F6BACDC96D9F33221D384D9BFC26C476AAFB697AFEE4F0D1D607F8",
+    "questions_sha256":  "6FE5F541096BDDE5478A0DEE5DBF70E3DA899A463E0D6CEFCDA1DE00BC062597",
+    "extractor_sha256":  "A0B6EDA1C92CE96B8895D33E09DA6ECF30D9A1D1519C734CDD610755FC80A368"
+}

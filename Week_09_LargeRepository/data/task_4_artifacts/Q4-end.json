@@ -1,0 +1,55 @@
+﻿{
+    "captured_at_utc":  "2026-12-03T12:21:59.2086010+00:00",
+    "session_file":  "C:\\Users\\Dima\\.codex\\sessions\\2026\\12\\03\\rollout-2026-12-03T13-16-06-01a23bd5-5353-74e1-ab95-145d7434b2a0.jsonl",
+    "session_metadata":  {
+                             "session_id":  "01a23bd5-5353-74e1-ab95-145d7434b2a0",
+                             "model_provider":  "openai",
+                             "cli_version":  "0.173.0-alpha.4.1"
+                         },
+    "turn_models":  [
+                        {
+                            "timestamp":  "2026-12-03T12:16:10.348Z",
+                            "model":  "gpt-6.1-sol",
+                            "effort":  "high"
+                        }
+                    ],
+    "usage_record_count":  25,
+    "cumulative_counters_monotonic":  true,
+    "last_tool_call_accounted_for":  true,
+    "skipped_invalid_json_lines":  0,
+    "latest_usage_record":  {
+                                "timestamp":  "2026-12-03T12:21:57.487Z",
+                                "line_number":  149,
+                                "thread_id":  "01a23bd5-5353-74e1-ab95-145d7434b2a0",
+                                "turn_id":  "01a23bd5-61e0-7191-8481-f31415d97e44",
+                                "response_id":  "resp_032e4fc39677492b016b115ecc68f487d2845b733637d71842",
+                                "cumulative":  {
+                                                   "input_tokens":  1834784,
+                                                   "cached_input_tokens":  1698432,
+                                                   "cache_write_input_tokens":  0,
+                                                   "output_tokens":  11998,
+                                                   "reasoning_output_tokens":  1081,
+                                                   "total_tokens":  1846782
+                                               }
+                            },
+    "latest_token_count_event":  {
+                                     "timestamp":  "2026-12-03T12:21:32.058Z",
+                                     "line_number":  146,
+                                     "cumulative":  {
+                                                        "input_tokens":  1711570,
+                                                        "cached_input_tokens":  1577728,
+                                                        "cache_write_input_tokens":  0,
+                                                        "output_tokens":  10886,
+                                                        "reasoning_output_tokens":  1031,
+                                                        "total_tokens":  1722456
+                                                    }
+                                 },
+    "latest_tool_call":  {
+                             "timestamp":  "2026-12-03T12:21:56.849Z",
+                             "line_number":  148,
+                             "call_id":  "call_a97c486c57e14271a64591ccfa23042a"
+                         },
+    "per_response_duration_field_names":  [
+
+                                          ]
+}

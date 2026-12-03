@@ -1,0 +1,65 @@
+{
+    "json_valid":  true,
+    "previous_results_prefix_bytes_preserved":  100055,
+    "task_1_and_task_2_unchanged":  true,
+    "all_original_repository_files_unchanged":  true,
+    "all_agents_md_unchanged":  true,
+    "agents_md_count":  552,
+    "directory_coverage_percentage":  100,
+    "session_id":  "01a23b86-062a-7072-a2d4-3b9df05e17cb",
+    "model":  {
+                  "assistant":  "Codex",
+                  "model_family":  "GPT-6",
+                  "model_id":  "gpt-6.1-sol",
+                  "reasoning_effort":  "high",
+                  "model_information_source":  "Current-session turn_context metadata, verified against Task 2 model metadata without reading earlier answers.",
+                  "temperature":  null,
+                  "seed":  null
+              },
+    "questions":  [
+                      {
+                          "question_id":  "Q1",
+                          "input_tokens":  172386,
+                          "cached_input_tokens":  155008,
+                          "output_tokens":  1794,
+                          "reasoning_output_tokens":  206,
+                          "total_tokens":  174180,
+                          "execution_time_seconds":  55.773,
+                          "inference_time_seconds":  null,
+                          "agents_md_files_consulted_count":  16
+                      },
+                      {
+                          "question_id":  "Q2",
+                          "input_tokens":  323016,
+                          "cached_input_tokens":  302464,
+                          "output_tokens":  2108,
+                          "reasoning_output_tokens":  53,
+                          "total_tokens":  325124,
+                          "execution_time_seconds":  62.397,
+                          "inference_time_seconds":  null,
+                          "agents_md_files_consulted_count":  18
+                      },
+                      {
+                          "question_id":  "Q3",
+                          "input_tokens":  549686,
+                          "cached_input_tokens":  520704,
+                          "output_tokens":  3001,
+                          "reasoning_output_tokens":  176,
+                          "total_tokens":  552687,
+                          "execution_time_seconds":  92.514,
+                          "inference_time_seconds":  null,
+                          "agents_md_files_consulted_count":  16
+                      },
+                      {
+                          "question_id":  "Q4",
+                          "input_tokens":  401206,
+                          "cached_input_tokens":  381824,
+                          "output_tokens":  2519,
+                          "reasoning_output_tokens":  289,
+                          "total_tokens":  403725,
+                          "execution_time_seconds":  72.423,
+                          "inference_time_seconds":  null,
+                          "agents_md_files_consulted_count":  23
+                      }
+                  ]
+}

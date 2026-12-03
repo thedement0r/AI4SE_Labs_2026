@@ -1,0 +1,58 @@
+﻿[
+    {
+        "question_id":  "Q1",
+        "command":  "rg -n -i -C 1 \"HeraldServlet|RuneProvider|Spring|embedded|web console\" data/dragon-rider/AGENTS.md",
+        "tool_call_id":  "call_d0ab2b6c68934264a991b796dfe3659f",
+        "tool_call_timestamp":  "2026-12-03T12:17:43.136Z",
+        "command_index_in_tool_call":  0
+    },
+    {
+        "question_id":  "Q1",
+        "command":  "rg -n -i -C 1 --glob AGENTS.md \"HeraldServlet|RuneProvider|DragonRiderServlet|Spring.*context\" data/dragon-rider/dragon-rider-web data/dragon-rider/dragon-rider-core data/dragon-rider-spring",
+        "tool_call_id":  "call_d0ab2b6c68934264a991b796dfe3659f",
+        "tool_call_timestamp":  "2026-12-03T12:17:43.136Z",
+        "command_index_in_tool_call":  1
+    },
+    {
+        "question_id":  "Q1",
+        "command":  "rg -n -C 6 \"runeprovider|RuneProvider|newInstance|Class.forName|getDragonRider|setDragonRider|init\\\\(\" data/dragon-rider/dragon-rider-web/src/main/java/org/dragonrider/web/embedded/HeraldServlet.java data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/web/RuneProvider.java",
+        "tool_call_id":  "call_0e243ba4d7d8465590e2c820ff06f931",
+        "tool_call_timestamp":  "2026-12-03T12:17:51.626Z",
+        "command_index_in_tool_call":  0
+    },
+    {
+        "question_id":  "Q1",
+        "command":  "rg -n -C 5 \"RuneProvider|WebApplicationContext|Spring|newInstance|setDragonRider|getAttribute|runeprovider\" data/dragon-rider/dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderServlet.java data/dragon-rider/dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleConstants.java",
+        "tool_call_id":  "call_0e243ba4d7d8465590e2c820ff06f931",
+        "tool_call_timestamp":  "2026-12-03T12:17:51.626Z",
+        "command_index_in_tool_call":  1
+    },
+    {
+        "question_id":  "Q1",
+        "command":  "rg -n -C 6 \"runeprovider|RuneProvider|newInstance|Class.forName|getDragonRider|setDragonRider|getAttribute|void init\" data/dragon-rider/dragon-rider-web/src/main/java/org/dragonrider/web/embedded/HeraldServlet.java data/dragon-rider/dragon-rider-core/src/main/java/org/dragonrider/web/RuneProvider.java",
+        "tool_call_id":  "call_483e4ff8874c4e3695b96a909a5634e7",
+        "tool_call_timestamp":  "2026-12-03T12:18:00.363Z",
+        "command_index_in_tool_call":  0
+    },
+    {
+        "question_id":  "Q1",
+        "command":  "rg -n -C 8 \"if.*dragonrider|initDragonRider|initFF|initProvider|setDragonRider\" data/dragon-rider/dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderServlet.java",
+        "tool_call_id":  "call_483e4ff8874c4e3695b96a909a5634e7",
+        "tool_call_timestamp":  "2026-12-03T12:18:00.363Z",
+        "command_index_in_tool_call":  1
+    },
+    {
+        "question_id":  "Q1",
+        "command":  "rg -n -i -C 2 \"embedded|provider|servlet|Spring\" data/dragon-rider/dragon-rider-web/AGENTS.md data/dragon-rider/dragon-rider-core/AGENTS.md",
+        "tool_call_id":  "call_483e4ff8874c4e3695b96a909a5634e7",
+        "tool_call_timestamp":  "2026-12-03T12:18:00.363Z",
+        "command_index_in_tool_call":  2
+    },
+    {
+        "question_id":  "Q1",
+        "command":  "rg -n -H -C 3 \"public void setDragonRider|Object o = c.newInstance|String className =\" data/dragon-rider/dragon-rider-web/src/main/java/org/dragonrider/web/embedded/HeraldServlet.java",
+        "tool_call_id":  "call_0b67363d01b34fc9b0bbbf7793a3478b",
+        "tool_call_timestamp":  "2026-12-03T12:18:07.610Z",
+        "command_index_in_tool_call":  0
+    }
+]

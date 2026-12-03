@@ -1,0 +1,58 @@
+{
+    "wall_start_ms":  1796295265069,
+    "snapshot":  {
+                     "captured_at_utc":  "2026-12-03T10:54:28.5049222+00:00",
+                     "session_file":  "C:\\Users\\Dima\\.codex\\sessions\\2026\\12\\03\\rollout-2026-12-03T11-49-28-01a23b86-062a-7072-a2d4-3b9df05e17cb.jsonl",
+                     "session_metadata":  {
+                                              "session_id":  "01a23b86-062a-7072-a2d4-3b9df05e17cb",
+                                              "model_provider":  "openai",
+                                              "cli_version":  "0.173.0-alpha.4.1"
+                                          },
+                     "turn_models":  [
+                                         {
+                                             "timestamp":  "2026-12-03T10:49:33.872Z",
+                                             "model":  "gpt-6.1-sol",
+                                             "effort":  "high"
+                                         }
+                                     ],
+                     "usage_record_count":  18,
+                     "cumulative_counters_monotonic":  true,
+                     "last_tool_call_accounted_for":  true,
+                     "skipped_invalid_json_lines":  0,
+                     "latest_usage_record":  {
+                                                 "timestamp":  "2026-12-03T10:54:25.057Z",
+                                                 "line_number":  103,
+                                                 "thread_id":  "01a23b86-062a-7072-a2d4-3b9df05e17cb",
+                                                 "turn_id":  "01a23b86-1743-7851-9ee1-86a98c53263c",
+                                                 "response_id":  "resp_088fd834d9caaffe016b114a57bb6c87d28a3c77df7d0a1b1a",
+                                                 "cumulative":  {
+                                                                    "input_tokens":  974871,
+                                                                    "cached_input_tokens":  901248,
+                                                                    "cache_write_input_tokens":  0,
+                                                                    "output_tokens":  8843,
+                                                                    "reasoning_output_tokens":  819,
+                                                                    "total_tokens":  983714
+                                                                }
+                                             },
+                     "latest_token_count_event":  {
+                                                      "timestamp":  "2026-12-03T10:54:15.447Z",
+                                                      "line_number":  98,
+                                                      "cumulative":  {
+                                                                         "input_tokens":  888018,
+                                                                         "cached_input_tokens":  814720,
+                                                                         "cache_write_input_tokens":  0,
+                                                                         "output_tokens":  8458,
+                                                                         "reasoning_output_tokens":  781,
+                                                                         "total_tokens":  896476
+                                                                     }
+                                                  },
+                     "latest_tool_call":  {
+                                              "timestamp":  "2026-12-03T10:54:24.942Z",
+                                              "line_number":  102,
+                                              "call_id":  "call_77ce515a585444d19fe44ee49d923bc7"
+                                          },
+                     "per_response_duration_field_names":  [
+
+                                                           ]
+                 }
+}

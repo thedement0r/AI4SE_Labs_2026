@@ -1,0 +1,87 @@
+{
+  "question_id": "Q3",
+  "csv_record_index": 3,
+  "answer": "The console styles are packaged resources in the dragon-rider-web dependency. In IntelliJ, inspect that JAR under External Libraries (or attach its sources), then inspect the rendered table in browser developer tools to identify the relevant selector and clipping ancestor. For the Thymeleaf console, views/view-header.html loads static/css/style.css plus Bootstrap/dashboard CSS; views/view-features.html also loads static/css/jquery.dataTables.min.css and defines table#featureTable with table/table-striped/table-bordered classes. The library stylesheet contains .table cell rules. Put permanent overrides in an application-controlled stylesheet loaded after the table's existing styles, using a selector such as #featureTable td. For example, wrapping an oversized table in a container with overflow-x:auto can preserve access to all columns; wrapping long text is another option once the actual cause is known. Add the link through your own/overridden view, or rebuild a customized dragon-rider-web artifact with the stylesheet/template changes. Classpath resource replacement can also work if the deployment's class-loader precedence selects your replacement, but this must be verified; the loader tries its own class, its class loader, then the thread context loader, and StaticResourceController caches CSS content. Merely editing the local Maven-cache JAR is not a reproducible project change. Although customCSS is declared and stored as a servlet-context attribute, the targeted Java/HTML search finds no consumer that inserts it into the supplied views, so setting that parameter alone is not a verified injection mechanism here. The embedded HeraldServlet console uses a separate ?rsc=css resource path and renderer. Its constant names dragonrider-embedded.css, whereas the supplied resource guide lists dragon-rider-embedded.css; verify the deployed artifact's actual resource name before customizing that console. Without the rendered page/CSS, the precise clipping rule cannot be diagnosed from the question alone.",
+  "evidence": [
+    {
+      "path": "dragon-rider-web/src/main/resources/views/view-header.html",
+      "start_line": 20,
+      "end_line": 25,
+      "claim": "Default console stylesheet links."
+    },
+    {
+      "path": "dragon-rider-web/src/main/resources/views/view-features.html",
+      "start_line": 5,
+      "end_line": 7,
+      "claim": "Features page loads DataTables CSS."
+    },
+    {
+      "path": "dragon-rider-web/src/main/resources/views/view-features.html",
+      "start_line": 38,
+      "end_line": 39,
+      "claim": "Table identifier and classes for focused overrides."
+    },
+    {
+      "path": "dragon-rider-web/src/main/resources/static/css/style.css",
+      "start_line": 28,
+      "end_line": 57,
+      "claim": "Packaged stylesheet contains table cell and heading rules."
+    },
+    {
+      "path": "dragon-rider-web/src/main/java/org/dragonrider/web/controller/StaticResourceController.java",
+      "start_line": 109,
+      "end_line": 115,
+      "claim": "CSS resources are loaded from classpath and cached."
+    },
+    {
+      "path": "dragon-rider-web/src/main/java/org/dragonrider/web/utils/FileUtils.java",
+      "start_line": 91,
+      "end_line": 103,
+      "claim": "Actual classpath resource lookup order."
+    },
+    {
+      "path": "dragon-rider-web/src/main/java/org/dragonrider/web/DragonRiderServlet.java",
+      "start_line": 166,
+      "end_line": 169,
+      "claim": "customCSS parameter is stored as a context attribute; search found no Java/HTML consumer."
+    },
+    {
+      "path": "dragon-rider-web/src/main/java/org/dragonrider/web/bean/WebConstants.java",
+      "start_line": 341,
+      "end_line": 347,
+      "claim": "customCSS parameter and attribute names."
+    },
+    {
+      "path": "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleRenderer.java",
+      "start_line": 262,
+      "end_line": 269,
+      "claim": "Embedded console serves CSS through its resource parameter."
+    },
+    {
+      "path": "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleRenderer.java",
+      "start_line": 586,
+      "end_line": 590,
+      "claim": "Embedded CSS loads once through RESOURCE_CSS_FILE."
+    },
+    {
+      "path": "dragon-rider-web/src/main/java/org/dragonrider/web/embedded/ConsoleConstants.java",
+      "start_line": 51,
+      "end_line": 54,
+      "claim": "Embedded CSS constant spells resource dragonrider-embedded.css."
+    },
+    {
+      "path": "dragon-rider-web/src/main/resources/dragon-rider-template.html",
+      "start_line": 6,
+      "end_line": 7,
+      "claim": "Embedded template requests stylesheet through ?rsc=css."
+    }
+  ],
+  "execution_started_at_utc": "2026-12-03T12:19:49.983Z",
+  "execution_finished_at_utc": "2026-12-03T12:20:40.264Z",
+  "execution_time_seconds": 50.281,
+  "limitations": [
+    "No browser/application was run; proposed CSS remedies require inspection of the deployed DOM and computed styles.",
+    "A customCSS consumer was not found within the searched Java/HTML scope; this is bounded negative evidence, not proof about external integrations.",
+    "Broad CSS keywords produced truncated output; relevant selectors and loader/customization paths were subsequently retrieved with focused queries."
+  ]
+}
